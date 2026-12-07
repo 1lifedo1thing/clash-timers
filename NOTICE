@@ -35,6 +35,16 @@ https://github.com/chiefpansancolt/clash-of-clans-data
 That package is published under the MIT License,
 Copyright (c) 2026 Christopher Pezza.
 
+The widget trophy (app/src/main/res/drawable-nodpi/ic_trophy.webp, since 1.2) is
+that package's images/other/trophy.png (a WebP file despite its name).
+
+
+CLASH OF CLANS WIKI
+
+The widget shield (app/src/main/res/drawable-nodpi/ic_shield.png, since 1.2) is
+the game's Shield icon as hosted on the Clash of Clans Wiki (File:Shield.png),
+scaled to 96 px tall. Game art by Supercell, used under its Fan Content Policy.
+
 
 SUPERCELL FAN KIT
 

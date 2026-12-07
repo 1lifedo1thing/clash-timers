@@ -8,14 +8,7 @@ import android.os.Build
 import android.provider.Settings
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
-import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.width
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
-import androidx.compose.material3.Switch
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -24,32 +17,22 @@ import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
-import androidx.compose.ui.Alignment
-import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.unit.dp
 import com.kuswa.clashtimer.core.AppSettings
 import com.kuswa.clashtimer.core.BoostSettings
-import com.kuswa.clashtimer.core.CountdownStyle
-import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.selection.selectable
-import androidx.compose.material3.RadioButton
-import androidx.compose.ui.semantics.Role
 import com.kuswa.clashtimer.core.GameIds
 import com.kuswa.clashtimer.core.VillageExport
 import com.kuswa.clashtimer.notify.Notifier
+import com.kuswa.clashtimer.ui.theme.Wood
 
 private const val H = 3600L
 
 /**
- * Settings on the launcher screen: boost amounts, helper interval,
- * total builders, countdown style and notifications. Every change is saved at once and
- * the widget is redrawn by [onChange]'s caller.
+ * Settings: notifications, boost amounts, helpers and builders, in wood cards. Every change is saved at
+ * once and the widget is redrawn by [onChange]'s caller. Widget look and times are on the Widgets tab.
  */
 @Composable
-fun SettingsSection(
+fun SettingsTab(
     settings: AppSettings,
     export: VillageExport?,
     /** The screen's 1-second clock, so the notification permission state is re-read after a trip to settings. */
@@ -64,181 +47,142 @@ fun SettingsSection(
     var permissionTick by remember { mutableIntStateOf(0) }
     val askPermission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { permissionTick++ }
     val notificationsAllowed = remember(now, permissionTick) { Notifier.allowed(context) }
+    var confirmReset by remember { mutableStateOf(false) }
 
-    Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
-        Text("Settings", fontWeight = FontWeight.Bold, style = MaterialTheme.typography.titleMedium)
-
-        var editName by remember { mutableStateOf(false) }
-        Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.fillMaxWidth()) {
-            Column(Modifier.weight(1f)) {
-                Text("Player name")
-                Text(settings.displayName, style = MaterialTheme.typography.bodySmall)
-            }
-            TextButton(onClick = { editName = true }) { Text("Change") }
-        }
-        if (editName) {
-            PlayerNameDialog(
-                current = settings.playerName,
-                firstLaunch = false,
-                onDone = { name -> onChange { it.copy(playerName = name) }; editName = false },
-                onDismiss = { editName = false },
-            )
-        }
-
-        Text("Widget times", style = MaterialTheme.typography.labelLarge)
-        for ((style, label) in listOf(
-            CountdownStyle.TIME_LEFT to "Time left (10:57:12)",
-            CountdownStyle.FINISH_TIME to "Finish time (Thu 18:36)",
-            CountdownStyle.BOTH to "Both (1d 4h · Thu 18:36)",
-        )) {
-            Row(
-                verticalAlignment = Alignment.CenterVertically,
-                modifier = Modifier.fillMaxWidth().selectable(
-                    selected = settings.countdownStyle == style,
-                    onClick = { onChange { it.copy(countdownStyle = style) } },
-                    role = Role.RadioButton,
-                ),
-            ) {
-                RadioButton(selected = settings.countdownStyle == style, onClick = null)
-                Text(label, modifier = Modifier.padding(start = 8.dp))
-            }
-        }
-
-        Text("Potions and snacks: hours saved per hour of use", style = MaterialTheme.typography.labelLarge)
-        HoursStepper("Builder potion", b.builderPotionSavingSec, 1..47) { v -> boosts { it.copy(builderPotionSavingSec = v) } }
-        HoursStepper("Builder Bite", b.builderBiteSavingSec, 1..23) { v -> boosts { it.copy(builderBiteSavingSec = v) } }
-        HoursStepper("Research potion", b.researchPotionSavingSec, 1..47) { v -> boosts { it.copy(researchPotionSavingSec = v) } }
-        HoursStepper("Pet potion", b.petPotionSavingSec, 1..47) { v -> boosts { it.copy(petPotionSavingSec = v) } }
-        HoursStepper("Study Soup", b.studySoupSavingSec, 1..23) { v -> boosts { it.copy(studySoupSavingSec = v) } }
-        Text(
-            "Builder potion and Bite also speed up the Goblin Builder; research potion the Goblin Researcher; " +
-                "Study Soup the lab, the Goblin Researcher and the pet house. Helpers are never sped up by them.",
-            style = MaterialTheme.typography.bodySmall,
-        )
-
-        Text("Helpers", style = MaterialTheme.typography.labelLarge)
-        AutoHoursStepper(
-            "Builder's Apprentice saves per session",
-            b.apprenticeSavingSecOverride,
-            auto = export?.helper(GameIds.HELPER_BUILDERS_APPRENTICE)?.level?.times(H),
-            range = 1..24,
-        ) { v -> boosts { it.copy(apprenticeSavingSecOverride = v) } }
-        AutoHoursStepper(
-            "Lab Assistant saves per session",
-            b.labAssistantSavingSecOverride,
-            auto = export?.helper(GameIds.HELPER_LAB_ASSISTANT)?.level?.times(H),
-            range = 1..24,
-        ) { v -> boosts { it.copy(labAssistantSavingSecOverride = v) } }
-        Stepper(
-            label = "New helper session every",
-            value = "${b.helperPeriodSec / H} h",
-            hint = "23 h, as measured in game",
-            onMinus = (b.helperPeriodSec - H).takeIf { it >= 2 * H }?.let { v -> { boosts { it.copy(helperPeriodSec = v) } } },
-            onPlus = (b.helperPeriodSec + H).takeIf { it <= 48 * H }?.let { v -> { boosts { it.copy(helperPeriodSec = v) } } },
-        )
-
-        Text("Builders", style = MaterialTheme.typography.labelLarge)
-        val derived = export?.derivedTotalBuilders
-        val total = settings.totalBuildersOverride
-        Stepper(
-            label = "Total builders",
-            value = total?.toString() ?: "Auto (${derived ?: AppSettings.DEFAULT_TOTAL_BUILDERS})",
-            hint = if (total == null) "From Builder's Huts + B.O.B's Hut in the export" else null,
-            onMinus = ((total ?: derived ?: AppSettings.DEFAULT_TOTAL_BUILDERS) - 1).takeIf { it >= 1 }
-                ?.let { v -> { onChange { it.copy(totalBuildersOverride = v) } } },
-            onPlus = ((total ?: derived ?: AppSettings.DEFAULT_TOTAL_BUILDERS) + 1).takeIf { it <= 10 }
-                ?.let { v -> { onChange { it.copy(totalBuildersOverride = v) } } },
-            onAuto = if (total != null) ({ onChange { it.copy(totalBuildersOverride = null) } }) else null,
-        )
-
-        Text("Notifications", style = MaterialTheme.typography.labelLarge)
-        SwitchRow("Notify when a builder, the lab or the pet house is free", settings.notificationsEnabled) { on ->
+    WoodCard(title = "Notifications") {
+        SwitchLine("Builder, lab or pet house free", settings.notificationsEnabled, hint = "Also when a helper is ready", divider = false) { on ->
             onChange { it.copy(notificationsEnabled = on) }
             if (on && Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU && !Notifier.allowed(context)) {
                 askPermission.launch(Manifest.permission.POST_NOTIFICATIONS)
             }
         }
         if (settings.notificationsEnabled && !notificationsAllowed) {
-            Text(
-                "Notifications are blocked for this app, so nothing will be shown.",
-                color = MaterialTheme.colorScheme.error,
-                style = MaterialTheme.typography.bodySmall,
-            )
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            Note("Notifications are blocked for this app, so nothing will be shown.", color = Wood.Error)
+            ButtonRow {
                 if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
-                    OutlinedButton(onClick = { askPermission.launch(Manifest.permission.POST_NOTIFICATIONS) }) {
-                        Text("Allow")
-                    }
+                    SlotButton("Allow", tone = Tone.GOLD, onClick = { askPermission.launch(Manifest.permission.POST_NOTIFICATIONS) })
                 }
-                OutlinedButton(onClick = { openNotificationSettings(context); permissionTick++ }) { Text("Open settings") }
+                SlotButton("Open settings", onClick = { openNotificationSettings(context); permissionTick++ })
             }
         }
-        Text(
+        Groove()
+        Note(
             "If notifications arrive late or not after a reboot, allow Auto-start and set battery use to " +
-                "\"No restrictions\" for Clash Timers in the phone's app settings.",
-            style = MaterialTheme.typography.bodySmall,
+                "\"No restrictions\" for Clash Timers.",
         )
-        OutlinedButton(onClick = { openAppSettings(context) }) { Text("App settings (battery, auto-start)") }
-
-        TextButton(onClick = {
-            onChange { AppSettings(liveCountdown = it.liveCountdown, playerName = it.playerName) }
-        }) { Text("Reset settings to defaults") }
+        SlotButton("App settings (battery, auto-start)", onClick = { openAppSettings(context) })
     }
-}
 
-@Composable
-private fun HoursStepper(label: String, seconds: Long, range: IntRange, onSet: (Long) -> Unit) {
-    val h = (seconds / H).toInt()
-    Stepper(
-        label = label,
-        value = "$h h (${h + 1}x)",
-        onMinus = (h - 1).takeIf { it in range }?.let { v -> { onSet(v * H) } },
-        onPlus = (h + 1).takeIf { it in range }?.let { v -> { onSet(v * H) } },
-    )
-}
+    WoodCard(title = "Potions & snacks", trailing = { Note("hours saved per hour") }) {
+        HoursLine("Builder potion", "builder_potion", "All builders, Goblin too", b.builderPotionSavingSec, 1..47, divider = false) { v -> boosts { it.copy(builderPotionSavingSec = v) } }
+        HoursLine("Builder Bite", "builder_bite", "All builders", b.builderBiteSavingSec, 1..23) { v -> boosts { it.copy(builderBiteSavingSec = v) } }
+        HoursLine("Research potion", "research_potion", "Lab and Goblin Researcher", b.researchPotionSavingSec, 1..47) { v -> boosts { it.copy(researchPotionSavingSec = v) } }
+        HoursLine("Pet potion", "pet_potion", "Pet house", b.petPotionSavingSec, 1..47) { v -> boosts { it.copy(petPotionSavingSec = v) } }
+        HoursLine("Study Soup", "study_soup", "Lab, Goblin Researcher and pets", b.studySoupSavingSec, 1..23) { v -> boosts { it.copy(studySoupSavingSec = v) } }
+        Note("Potions and snacks stack with each other and with the helpers.")
+    }
 
-/** null = automatic (helper level in hours from the export). */
-@Composable
-private fun AutoHoursStepper(label: String, override: Long?, auto: Long?, range: IntRange, onSet: (Long?) -> Unit) {
-    val current = ((override ?: auto ?: 0L) / H).toInt()
-    Stepper(
-        label = label,
-        value = if (override == null) "Auto (${auto?.let { "${it / H} h" } ?: "level"})" else "$current h",
-        hint = if (override == null) "Helper level = hours saved" else null,
-        onMinus = (current - 1).takeIf { it in range }?.let { v -> { onSet(v * H) } },
-        onPlus = (current + 1).takeIf { it in range }?.let { v -> { onSet(v * H) } },
-        onAuto = if (override != null) ({ onSet(null) }) else null,
-    )
-}
-
-@Composable
-private fun Stepper(
-    label: String,
-    value: String,
-    onMinus: (() -> Unit)?,
-    onPlus: (() -> Unit)?,
-    hint: String? = null,
-    onAuto: (() -> Unit)? = null,
-) {
-    Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.fillMaxWidth()) {
-        Column(Modifier.weight(1f)) {
-            Text(label)
-            hint?.let { Text(it, style = MaterialTheme.typography.bodySmall) }
+    WoodCard(title = "Helpers & builders") {
+        AutoHoursLine(
+            "Builder's Apprentice",
+            "apprentice",
+            b.apprenticeSavingSecOverride,
+            auto = export?.helper(GameIds.HELPER_BUILDERS_APPRENTICE)?.level?.times(H),
+            range = 1..24,
+            divider = false,
+        ) { v -> boosts { it.copy(apprenticeSavingSecOverride = v) } }
+        AutoHoursLine(
+            "Lab Assistant",
+            "lab_assistant",
+            b.labAssistantSavingSecOverride,
+            auto = export?.helper(GameIds.HELPER_LAB_ASSISTANT)?.level?.times(H),
+            range = 1..24,
+        ) { v -> boosts { it.copy(labAssistantSavingSecOverride = v) } }
+        SettingLine("New helper session every", hint = "23 h, as measured in game") {
+            WoodStepper(
+                "${b.helperPeriodSec / H} h",
+                onMinus = (b.helperPeriodSec - H).takeIf { it >= 2 * H }?.let { v -> { boosts { it.copy(helperPeriodSec = v) } } },
+                onPlus = (b.helperPeriodSec + H).takeIf { it <= 48 * H }?.let { v -> { boosts { it.copy(helperPeriodSec = v) } } },
+            )
         }
-        if (onAuto != null) TextButton(onClick = onAuto) { Text("Auto") }
-        // ASCII "-" / "+": the phone's font mangles some symbols.
-        TextButton(onClick = { onMinus?.invoke() }, enabled = onMinus != null) { Text("-", fontWeight = FontWeight.Bold) }
-        Text(value, textAlign = TextAlign.Center, modifier = Modifier.width(96.dp))
-        TextButton(onClick = { onPlus?.invoke() }, enabled = onPlus != null) { Text("+", fontWeight = FontWeight.Bold) }
+        val derived = export?.derivedTotalBuilders
+        val total = settings.totalBuildersOverride
+        val shown = total ?: derived ?: AppSettings.DEFAULT_TOTAL_BUILDERS
+        SettingLine(
+            "Total builders",
+            hint = if (total == null) "Auto: Builder's Huts + B.O.B's Hut in the export" else "Set by hand",
+        ) {
+            if (total != null) AutoChip { onChange { it.copy(totalBuildersOverride = null) } }
+            WoodStepper(
+                if (total == null) "Auto $shown" else "$shown",
+                onMinus = (shown - 1).takeIf { it >= 1 }?.let { v -> { onChange { it.copy(totalBuildersOverride = v) } } },
+                onPlus = (shown + 1).takeIf { it <= 10 }?.let { v -> { onChange { it.copy(totalBuildersOverride = v) } } },
+            )
+        }
+    }
+
+    SlotButton("Reset settings to defaults", tone = Tone.RED, onClick = { confirmReset = true })
+
+    if (confirmReset) {
+        AlertDialog(
+            onDismissRequest = { confirmReset = false },
+            title = { Text("Reset settings?", style = lilita(20f, Wood.Gold)) },
+            text = { CardText("Potion, helper, builder, notification and widget look settings go back to their defaults. Villages and the API key stay.") },
+            confirmButton = {
+                TextButton(onClick = {
+                    confirmReset = false
+                    onChange { AppSettings(liveCountdown = it.liveCountdown, playerName = it.playerName) }
+                }) { Text("Reset") }
+            },
+            dismissButton = { TextButton(onClick = { confirmReset = false }) { Text("Cancel") } },
+        )
     }
 }
 
+/** A potion's saving per hour of use: icon, name, `9 h` stepper. */
 @Composable
-fun SwitchRow(label: String, checked: Boolean, onChange: (Boolean) -> Unit) {
-    Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.fillMaxWidth()) {
-        Text(label, modifier = Modifier.weight(1f))
-        Switch(checked = checked, onCheckedChange = onChange)
+private fun HoursLine(label: String, icon: String, hint: String, seconds: Long, range: IntRange, divider: Boolean = true, onSet: (Long) -> Unit) {
+    val h = (seconds / H).toInt()
+    SettingLine(label, hint = "$hint · ${h + 1}x", divider = divider, icon = icon) {
+        WoodStepper(
+            "$h h",
+            onMinus = (h - 1).takeIf { it in range }?.let { v -> { onSet(v * H) } },
+            onPlus = (h + 1).takeIf { it in range }?.let { v -> { onSet(v * H) } },
+        )
     }
+}
+
+/** Helper saving per session; null = automatic (helper level in hours from the export). */
+@Composable
+private fun AutoHoursLine(
+    label: String,
+    icon: String,
+    override: Long?,
+    auto: Long?,
+    range: IntRange,
+    divider: Boolean = true,
+    onSet: (Long?) -> Unit,
+) {
+    val current = ((override ?: auto ?: 0L) / H).toInt()
+    SettingLine(
+        label,
+        hint = if (override == null) "Saves its level in hours per session" else "Set by hand (hours per session)",
+        divider = divider,
+        icon = icon,
+    ) {
+        if (override != null) AutoChip { onSet(null) }
+        WoodStepper(
+            if (override == null) "Auto ${auto?.let { "${it / H} h" } ?: ""}".trim() else "$current h",
+            onMinus = (current - 1).takeIf { it in range }?.let { v -> { onSet(v * H) } },
+            onPlus = (current + 1).takeIf { it in range }?.let { v -> { onSet(v * H) } },
+        )
+    }
+}
+
+/** Back to automatic. */
+@Composable
+private fun AutoChip(onClick: () -> Unit) {
+    SlotButton("Auto", tone = Tone.GOLD, onClick = onClick)
 }
 
 private fun openNotificationSettings(context: Context) {

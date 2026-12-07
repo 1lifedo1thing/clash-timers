@@ -1,0 +1,1538 @@
+{
+ "state": "warEnded",
+ "teamSize": 30,
+ "preparationStartTime": "20261202T210138.000Z",
+ "startTime": "20261203T205939.000Z",
+ "endTime": "20261204T205939.000Z",
+ "clan": {
+  "tag": "#C0203",
+  "name": "Clan 203",
+  "badgeUrls": {
+   "small": "https://api-assets.clashofclans.com/badges/70/VHxuudLNFTvk9cY6IjIPQEeA65xnYv-zlVp8hmpwjcQ.png",
+   "large": "https://api-assets.clashofclans.com/badges/512/VHxuudLNFTvk9cY6IjIPQEeA65xnYv-zlVp8hmpwjcQ.png",
+   "medium": "https://api-assets.clashofclans.com/badges/200/VHxuudLNFTvk9cY6IjIPQEeA65xnYv-zlVp8hmpwjcQ.png"
+  },
+  "clanLevel": 29,
+  "attacks": 30,
+  "stars": 70,
+  "destructionPercentage": 89.16666666666667,
+  "members": [
+   {
+    "tag": "#P0325",
+    "name": "Player 325",
+    "townhallLevel": 19,
+    "mapPosition": 12,
+    "attacks": [
+     {
+      "attackerTag": "#P0325",
+      "defenderTag": "#P0238",
+      "stars": 2,
+      "destructionPercentage": 85,
+      "order": 3,
+      "duration": 180
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0238",
+     "defenderTag": "#P0325",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 20,
+     "duration": 131
+    }
+   },
+   {
+    "tag": "#P0330",
+    "name": "Player 330",
+    "townhallLevel": 19,
+    "mapPosition": 20,
+    "attacks": [
+     {
+      "attackerTag": "#P0330",
+      "defenderTag": "#P0221",
+      "stars": 2,
+      "destructionPercentage": 80,
+      "order": 28,
+      "duration": 180
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0221",
+     "defenderTag": "#P0330",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 51,
+     "duration": 133
+    }
+   },
+   {
+    "tag": "#P0314",
+    "name": "Player 314",
+    "townhallLevel": 19,
+    "mapPosition": 5,
+    "attacks": [
+     {
+      "attackerTag": "#P0314",
+      "defenderTag": "#P0232",
+      "stars": 2,
+      "destructionPercentage": 75,
+      "order": 25,
+      "duration": 147
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0232",
+     "defenderTag": "#P0314",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 8,
+     "duration": 117
+    }
+   },
+   {
+    "tag": "#P0344",
+    "name": "Player 344",
+    "townhallLevel": 19,
+    "mapPosition": 8,
+    "attacks": [
+     {
+      "attackerTag": "#P0344",
+      "defenderTag": "#P0227",
+      "stars": 1,
+      "destructionPercentage": 94,
+      "order": 22,
+      "duration": 120
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0227",
+     "defenderTag": "#P0344",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 23,
+     "duration": 115
+    }
+   },
+   {
+    "tag": "#P0338",
+    "name": "Player 338",
+    "townhallLevel": 18,
+    "mapPosition": 31,
+    "attacks": [
+     {
+      "attackerTag": "#P0338",
+      "defenderTag": "#P0246",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 58,
+      "duration": 176
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0253",
+     "defenderTag": "#P0338",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 12,
+     "duration": 142
+    }
+   },
+   {
+    "tag": "#P0315",
+    "name": "Player 315",
+    "townhallLevel": 19,
+    "mapPosition": 24,
+    "attacks": [
+     {
+      "attackerTag": "#P0315",
+      "defenderTag": "#P0239",
+      "stars": 2,
+      "destructionPercentage": 83,
+      "order": 32,
+      "duration": 180
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0239",
+     "defenderTag": "#P0315",
+     "stars": 2,
+     "destructionPercentage": 92,
+     "order": 13,
+     "duration": 180
+    }
+   },
+   {
+    "tag": "#P0340",
+    "name": "Player 340",
+    "townhallLevel": 19,
+    "mapPosition": 36,
+    "attacks": [
+     {
+      "attackerTag": "#P0340",
+      "defenderTag": "#P0250",
+      "stars": 2,
+      "destructionPercentage": 84,
+      "order": 16,
+      "duration": 131
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0245",
+     "defenderTag": "#P0340",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 59,
+     "duration": 170
+    }
+   },
+   {
+    "tag": "#P0343",
+    "name": "Player 343",
+    "townhallLevel": 19,
+    "mapPosition": 22,
+    "attacks": [
+     {
+      "attackerTag": "#P0343",
+      "defenderTag": "#P0249",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 29,
+      "duration": 122
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0246",
+     "defenderTag": "#P0343",
+     "stars": 2,
+     "destructionPercentage": 97,
+     "order": 9,
+     "duration": 180
+    }
+   },
+   {
+    "tag": "#P0345",
+    "name": "Player 345",
+    "townhallLevel": 19,
+    "mapPosition": 1,
+    "attacks": [
+     {
+      "attackerTag": "#P0345",
+      "defenderTag": "#P0225",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 55,
+      "duration": 124
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0225",
+     "defenderTag": "#P0345",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 11,
+     "duration": 135
+    }
+   },
+   {
+    "tag": "#P0349",
+    "name": "Player 349",
+    "townhallLevel": 19,
+    "mapPosition": 6,
+    "attacks": [
+     {
+      "attackerTag": "#P0349",
+      "defenderTag": "#P0237",
+      "stars": 2,
+      "destructionPercentage": 83,
+      "order": 21,
+      "duration": 111
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0237",
+     "defenderTag": "#P0349",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 15,
+     "duration": 152
+    }
+   },
+   {
+    "tag": "#P0318",
+    "name": "Player 318",
+    "townhallLevel": 18,
+    "mapPosition": 33,
+    "attacks": [
+     {
+      "attackerTag": "#P0318",
+      "defenderTag": "#P0257",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 41,
+      "duration": 90
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0257",
+     "defenderTag": "#P0318",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 53,
+     "duration": 117
+    }
+   },
+   {
+    "tag": "#P0339",
+    "name": "Player 339",
+    "townhallLevel": 19,
+    "mapPosition": 16,
+    "attacks": [
+     {
+      "attackerTag": "#P0339",
+      "defenderTag": "#P0247",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 17,
+      "duration": 146
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0247",
+     "defenderTag": "#P0339",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 37,
+     "duration": 87
+    }
+   },
+   {
+    "tag": "#P0347",
+    "name": "Player 347",
+    "townhallLevel": 19,
+    "mapPosition": 2,
+    "attacks": [
+     {
+      "attackerTag": "#P0347",
+      "defenderTag": "#P0231",
+      "stars": 2,
+      "destructionPercentage": 58,
+      "order": 42,
+      "duration": 140
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0231",
+     "defenderTag": "#P0347",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 45,
+     "duration": 77
+    }
+   },
+   {
+    "tag": "#P0311",
+    "name": "Player 311",
+    "townhallLevel": 19,
+    "mapPosition": 18,
+    "attacks": [
+     {
+      "attackerTag": "#P0311",
+      "defenderTag": "#TEST007",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 18,
+      "duration": 136
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#TEST007",
+     "defenderTag": "#P0311",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 6,
+     "duration": 89
+    }
+   },
+   {
+    "tag": "#P0351",
+    "name": "Player 351",
+    "townhallLevel": 19,
+    "mapPosition": 28,
+    "attacks": [
+     {
+      "attackerTag": "#P0351",
+      "defenderTag": "#P0245",
+      "stars": 2,
+      "destructionPercentage": 76,
+      "order": 2,
+      "duration": 139
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0250",
+     "defenderTag": "#P0351",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 60,
+     "duration": 136
+    }
+   },
+   {
+    "tag": "#P0308",
+    "name": "Player 308",
+    "townhallLevel": 19,
+    "mapPosition": 13,
+    "attacks": [
+     {
+      "attackerTag": "#P0308",
+      "defenderTag": "#P0224",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 35,
+      "duration": 129
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0224",
+     "defenderTag": "#P0308",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 46,
+     "duration": 146
+    }
+   },
+   {
+    "tag": "#P0319",
+    "name": "Player 319",
+    "townhallLevel": 19,
+    "mapPosition": 10,
+    "attacks": [
+     {
+      "attackerTag": "#P0319",
+      "defenderTag": "#P0226",
+      "stars": 2,
+      "destructionPercentage": 72,
+      "order": 31,
+      "duration": 139
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0226",
+     "defenderTag": "#P0319",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 54,
+     "duration": 119
+    }
+   },
+   {
+    "tag": "#P0350",
+    "name": "Player 350",
+    "townhallLevel": 19,
+    "mapPosition": 19,
+    "attacks": [
+     {
+      "attackerTag": "#P0350",
+      "defenderTag": "#P0230",
+      "stars": 2,
+      "destructionPercentage": 96,
+      "order": 33,
+      "duration": 148
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0230",
+     "defenderTag": "#P0350",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 40,
+     "duration": 118
+    }
+   },
+   {
+    "tag": "#P0337",
+    "name": "Player 337",
+    "townhallLevel": 19,
+    "mapPosition": 11,
+    "attacks": [
+     {
+      "attackerTag": "#P0337",
+      "defenderTag": "#P0228",
+      "stars": 2,
+      "destructionPercentage": 99,
+      "order": 26,
+      "duration": 179
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0228",
+     "defenderTag": "#P0337",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 7,
+     "duration": 133
+    }
+   },
+   {
+    "tag": "#P0313",
+    "name": "Player 313",
+    "townhallLevel": 19,
+    "mapPosition": 3,
+    "attacks": [
+     {
+      "attackerTag": "#P0313",
+      "defenderTag": "#P0236",
+      "stars": 2,
+      "destructionPercentage": 85,
+      "order": 52,
+      "duration": 126
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0222",
+     "defenderTag": "#P0313",
+     "stars": 2,
+     "destructionPercentage": 73,
+     "order": 47,
+     "duration": 143
+    }
+   },
+   {
+    "tag": "#P0328",
+    "name": "Player 328",
+    "townhallLevel": 19,
+    "mapPosition": 26,
+    "attacks": [
+     {
+      "attackerTag": "#P0328",
+      "defenderTag": "#P0234",
+      "stars": 2,
+      "destructionPercentage": 89,
+      "order": 43,
+      "duration": 180
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0234",
+     "defenderTag": "#P0328",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 19,
+     "duration": 115
+    }
+   },
+   {
+    "tag": "#P0322",
+    "name": "Player 322",
+    "townhallLevel": 19,
+    "mapPosition": 9,
+    "attacks": [
+     {
+      "attackerTag": "#P0322",
+      "defenderTag": "#P0235",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 24,
+      "duration": 146
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0235",
+     "defenderTag": "#P0322",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 4,
+     "duration": 144
+    }
+   },
+   {
+    "tag": "#P0309",
+    "name": "Player 309",
+    "townhallLevel": 19,
+    "mapPosition": 7,
+    "attacks": [
+     {
+      "attackerTag": "#P0309",
+      "defenderTag": "#P0233",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 36,
+      "duration": 170
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0233",
+     "defenderTag": "#P0309",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 44,
+     "duration": 107
+    }
+   },
+   {
+    "tag": "#P0335",
+    "name": "Player 335",
+    "townhallLevel": 19,
+    "mapPosition": 4,
+    "attacks": [
+     {
+      "attackerTag": "#P0335",
+      "defenderTag": "#P0229",
+      "stars": 2,
+      "destructionPercentage": 75,
+      "order": 10,
+      "duration": 171
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0229",
+     "defenderTag": "#P0335",
+     "stars": 1,
+     "destructionPercentage": 96,
+     "order": 39,
+     "duration": 106
+    }
+   },
+   {
+    "tag": "#P0317",
+    "name": "Player 317",
+    "townhallLevel": 19,
+    "mapPosition": 23,
+    "attacks": [
+     {
+      "attackerTag": "#P0317",
+      "defenderTag": "#P0242",
+      "stars": 2,
+      "destructionPercentage": 82,
+      "order": 34,
+      "duration": 132
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0242",
+     "defenderTag": "#P0317",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 57,
+     "duration": 143
+    }
+   },
+   {
+    "tag": "#P0352",
+    "name": "Player 352",
+    "townhallLevel": 18,
+    "mapPosition": 32,
+    "attacks": [
+     {
+      "attackerTag": "#P0352",
+      "defenderTag": "#P0240",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 1,
+      "duration": 157
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0240",
+     "defenderTag": "#P0352",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 48,
+     "duration": 153
+    }
+   },
+   {
+    "tag": "#P0346",
+    "name": "Player 346",
+    "townhallLevel": 19,
+    "mapPosition": 14,
+    "attacks": [
+     {
+      "attackerTag": "#P0346",
+      "defenderTag": "#P0253",
+      "stars": 2,
+      "destructionPercentage": 70,
+      "order": 56,
+      "duration": 112
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0249",
+     "defenderTag": "#P0346",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 14,
+     "duration": 144
+    }
+   },
+   {
+    "tag": "#P0312",
+    "name": "Player 312",
+    "townhallLevel": 19,
+    "mapPosition": 21,
+    "attacks": [
+     {
+      "attackerTag": "#P0312",
+      "defenderTag": "#P0223",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 27,
+      "duration": 119
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0223",
+     "defenderTag": "#P0312",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 49,
+     "duration": 124
+    }
+   },
+   {
+    "tag": "#P0320",
+    "name": "Player 320",
+    "townhallLevel": 18,
+    "mapPosition": 29,
+    "attacks": [
+     {
+      "attackerTag": "#P0320",
+      "defenderTag": "#P0243",
+      "stars": 1,
+      "destructionPercentage": 89,
+      "order": 5,
+      "duration": 180
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0243",
+     "defenderTag": "#P0320",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 38,
+     "duration": 138
+    }
+   },
+   {
+    "tag": "#P0326",
+    "name": "Player 326",
+    "townhallLevel": 19,
+    "mapPosition": 15,
+    "attacks": [
+     {
+      "attackerTag": "#P0326",
+      "defenderTag": "#P0222",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 30,
+      "duration": 143
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0236",
+     "defenderTag": "#P0326",
+     "stars": 2,
+     "destructionPercentage": 65,
+     "order": 50,
+     "duration": 110
+    }
+   }
+  ]
+ },
+ "opponent": {
+  "tag": "#C0001",
+  "name": "Clan 1",
+  "badgeUrls": {
+   "small": "https://api-assets.clashofclans.com/badges/70/Phrxy31wG91AMjULWTROgLCqFZMDTJiFVXq_KBmbSM0.png",
+   "large": "https://api-assets.clashofclans.com/badges/512/Phrxy31wG91AMjULWTROgLCqFZMDTJiFVXq_KBmbSM0.png",
+   "medium": "https://api-assets.clashofclans.com/badges/200/Phrxy31wG91AMjULWTROgLCqFZMDTJiFVXq_KBmbSM0.png"
+  },
+  "clanLevel": 26,
+  "attacks": 30,
+  "stars": 84,
+  "destructionPercentage": 97.43333333333334,
+  "members": [
+   {
+    "tag": "#P0246",
+    "name": "Player 246",
+    "townhallLevel": 18,
+    "mapPosition": 27,
+    "attacks": [
+     {
+      "attackerTag": "#P0246",
+      "defenderTag": "#P0343",
+      "stars": 2,
+      "destructionPercentage": 97,
+      "order": 9,
+      "duration": 180
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0338",
+     "defenderTag": "#P0246",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 58,
+     "duration": 176
+    }
+   },
+   {
+    "tag": "#P0228",
+    "name": "Player 228",
+    "townhallLevel": 19,
+    "mapPosition": 14,
+    "attacks": [
+     {
+      "attackerTag": "#P0228",
+      "defenderTag": "#P0337",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 7,
+      "duration": 133
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0337",
+     "defenderTag": "#P0228",
+     "stars": 2,
+     "destructionPercentage": 99,
+     "order": 26,
+     "duration": 179
+    }
+   },
+   {
+    "tag": "#P0229",
+    "name": "Player 229",
+    "townhallLevel": 19,
+    "mapPosition": 4,
+    "attacks": [
+     {
+      "attackerTag": "#P0229",
+      "defenderTag": "#P0335",
+      "stars": 1,
+      "destructionPercentage": 96,
+      "order": 39,
+      "duration": 106
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0335",
+     "defenderTag": "#P0229",
+     "stars": 2,
+     "destructionPercentage": 75,
+     "order": 10,
+     "duration": 171
+    }
+   },
+   {
+    "tag": "#P0247",
+    "name": "Player 247",
+    "townhallLevel": 19,
+    "mapPosition": 19,
+    "attacks": [
+     {
+      "attackerTag": "#P0247",
+      "defenderTag": "#P0339",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 37,
+      "duration": 87
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0339",
+     "defenderTag": "#P0247",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 17,
+     "duration": 146
+    }
+   },
+   {
+    "tag": "#P0238",
+    "name": "Player 238",
+    "townhallLevel": 19,
+    "mapPosition": 15,
+    "attacks": [
+     {
+      "attackerTag": "#P0238",
+      "defenderTag": "#P0325",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 20,
+      "duration": 131
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0325",
+     "defenderTag": "#P0238",
+     "stars": 2,
+     "destructionPercentage": 85,
+     "order": 3,
+     "duration": 180
+    }
+   },
+   {
+    "tag": "#P0250",
+    "name": "Player 250",
+    "townhallLevel": 17,
+    "mapPosition": 47,
+    "attacks": [
+     {
+      "attackerTag": "#P0250",
+      "defenderTag": "#P0351",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 60,
+      "duration": 136
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0340",
+     "defenderTag": "#P0250",
+     "stars": 2,
+     "destructionPercentage": 84,
+     "order": 16,
+     "duration": 131
+    }
+   },
+   {
+    "tag": "#P0249",
+    "name": "Player 249",
+    "townhallLevel": 19,
+    "mapPosition": 17,
+    "attacks": [
+     {
+      "attackerTag": "#P0249",
+      "defenderTag": "#P0346",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 14,
+      "duration": 144
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0343",
+     "defenderTag": "#P0249",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 29,
+     "duration": 122
+    }
+   },
+   {
+    "tag": "#P0224",
+    "name": "Player 224",
+    "townhallLevel": 19,
+    "mapPosition": 16,
+    "attacks": [
+     {
+      "attackerTag": "#P0224",
+      "defenderTag": "#P0308",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 46,
+      "duration": 146
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0308",
+     "defenderTag": "#P0224",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 35,
+     "duration": 129
+    }
+   },
+   {
+    "tag": "#P0222",
+    "name": "Player 222",
+    "townhallLevel": 19,
+    "mapPosition": 3,
+    "attacks": [
+     {
+      "attackerTag": "#P0222",
+      "defenderTag": "#P0313",
+      "stars": 2,
+      "destructionPercentage": 73,
+      "order": 47,
+      "duration": 143
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0326",
+     "defenderTag": "#P0222",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 30,
+     "duration": 143
+    }
+   },
+   {
+    "tag": "#P0245",
+    "name": "Player 245",
+    "townhallLevel": 18,
+    "mapPosition": 37,
+    "attacks": [
+     {
+      "attackerTag": "#P0245",
+      "defenderTag": "#P0340",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 59,
+      "duration": 170
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0351",
+     "defenderTag": "#P0245",
+     "stars": 2,
+     "destructionPercentage": 76,
+     "order": 2,
+     "duration": 139
+    }
+   },
+   {
+    "tag": "#P0226",
+    "name": "Player 226",
+    "townhallLevel": 19,
+    "mapPosition": 13,
+    "attacks": [
+     {
+      "attackerTag": "#P0226",
+      "defenderTag": "#P0319",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 54,
+      "duration": 119
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0319",
+     "defenderTag": "#P0226",
+     "stars": 2,
+     "destructionPercentage": 72,
+     "order": 31,
+     "duration": 139
+    }
+   },
+   {
+    "tag": "#P0227",
+    "name": "Player 227",
+    "townhallLevel": 19,
+    "mapPosition": 9,
+    "attacks": [
+     {
+      "attackerTag": "#P0227",
+      "defenderTag": "#P0344",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 23,
+      "duration": 115
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0344",
+     "defenderTag": "#P0227",
+     "stars": 1,
+     "destructionPercentage": 94,
+     "order": 22,
+     "duration": 120
+    }
+   },
+   {
+    "tag": "#P0231",
+    "name": "Player 231",
+    "townhallLevel": 19,
+    "mapPosition": 2,
+    "attacks": [
+     {
+      "attackerTag": "#P0231",
+      "defenderTag": "#P0347",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 45,
+      "duration": 77
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0347",
+     "defenderTag": "#P0231",
+     "stars": 2,
+     "destructionPercentage": 58,
+     "order": 42,
+     "duration": 140
+    }
+   },
+   {
+    "tag": "#P0242",
+    "name": "Player 242",
+    "townhallLevel": 19,
+    "mapPosition": 33,
+    "attacks": [
+     {
+      "attackerTag": "#P0242",
+      "defenderTag": "#P0317",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 57,
+      "duration": 143
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0317",
+     "defenderTag": "#P0242",
+     "stars": 2,
+     "destructionPercentage": 82,
+     "order": 34,
+     "duration": 132
+    }
+   },
+   {
+    "tag": "#TEST007",
+    "name": "Kuswa",
+    "townhallLevel": 19,
+    "mapPosition": 20,
+    "attacks": [
+     {
+      "attackerTag": "#TEST007",
+      "defenderTag": "#P0311",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 6,
+      "duration": 89
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0311",
+     "defenderTag": "#TEST007",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 18,
+     "duration": 136
+    }
+   },
+   {
+    "tag": "#P0233",
+    "name": "Player 233",
+    "townhallLevel": 19,
+    "mapPosition": 8,
+    "attacks": [
+     {
+      "attackerTag": "#P0233",
+      "defenderTag": "#P0309",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 44,
+      "duration": 107
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0309",
+     "defenderTag": "#P0233",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 36,
+     "duration": 170
+    }
+   },
+   {
+    "tag": "#P0234",
+    "name": "Player 234",
+    "townhallLevel": 18,
+    "mapPosition": 36,
+    "attacks": [
+     {
+      "attackerTag": "#P0234",
+      "defenderTag": "#P0328",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 19,
+      "duration": 115
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0328",
+     "defenderTag": "#P0234",
+     "stars": 2,
+     "destructionPercentage": 89,
+     "order": 43,
+     "duration": 180
+    }
+   },
+   {
+    "tag": "#P0235",
+    "name": "Player 235",
+    "townhallLevel": 19,
+    "mapPosition": 12,
+    "attacks": [
+     {
+      "attackerTag": "#P0235",
+      "defenderTag": "#P0322",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 4,
+      "duration": 144
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0322",
+     "defenderTag": "#P0235",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 24,
+     "duration": 146
+    }
+   },
+   {
+    "tag": "#P0240",
+    "name": "Player 240",
+    "townhallLevel": 19,
+    "mapPosition": 41,
+    "attacks": [
+     {
+      "attackerTag": "#P0240",
+      "defenderTag": "#P0352",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 48,
+      "duration": 153
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0352",
+     "defenderTag": "#P0240",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 1,
+     "duration": 157
+    }
+   },
+   {
+    "tag": "#P0239",
+    "name": "Player 239",
+    "townhallLevel": 19,
+    "mapPosition": 34,
+    "attacks": [
+     {
+      "attackerTag": "#P0239",
+      "defenderTag": "#P0315",
+      "stars": 2,
+      "destructionPercentage": 92,
+      "order": 13,
+      "duration": 180
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0315",
+     "defenderTag": "#P0239",
+     "stars": 2,
+     "destructionPercentage": 83,
+     "order": 32,
+     "duration": 180
+    }
+   },
+   {
+    "tag": "#P0221",
+    "name": "Player 221",
+    "townhallLevel": 19,
+    "mapPosition": 22,
+    "attacks": [
+     {
+      "attackerTag": "#P0221",
+      "defenderTag": "#P0330",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 51,
+      "duration": 133
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0330",
+     "defenderTag": "#P0221",
+     "stars": 2,
+     "destructionPercentage": 80,
+     "order": 28,
+     "duration": 180
+    }
+   },
+   {
+    "tag": "#P0225",
+    "name": "Player 225",
+    "townhallLevel": 19,
+    "mapPosition": 1,
+    "attacks": [
+     {
+      "attackerTag": "#P0225",
+      "defenderTag": "#P0345",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 11,
+      "duration": 135
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0345",
+     "defenderTag": "#P0225",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 55,
+     "duration": 124
+    }
+   },
+   {
+    "tag": "#P0236",
+    "name": "Player 236",
+    "townhallLevel": 19,
+    "mapPosition": 18,
+    "attacks": [
+     {
+      "attackerTag": "#P0236",
+      "defenderTag": "#P0326",
+      "stars": 2,
+      "destructionPercentage": 65,
+      "order": 50,
+      "duration": 110
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0313",
+     "defenderTag": "#P0236",
+     "stars": 2,
+     "destructionPercentage": 85,
+     "order": 52,
+     "duration": 126
+    }
+   },
+   {
+    "tag": "#P0237",
+    "name": "Player 237",
+    "townhallLevel": 19,
+    "mapPosition": 7,
+    "attacks": [
+     {
+      "attackerTag": "#P0237",
+      "defenderTag": "#P0349",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 15,
+      "duration": 152
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0349",
+     "defenderTag": "#P0237",
+     "stars": 2,
+     "destructionPercentage": 83,
+     "order": 21,
+     "duration": 111
+    }
+   },
+   {
+    "tag": "#P0257",
+    "name": "Player 257",
+    "townhallLevel": 19,
+    "mapPosition": 46,
+    "attacks": [
+     {
+      "attackerTag": "#P0257",
+      "defenderTag": "#P0318",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 53,
+      "duration": 117
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0318",
+     "defenderTag": "#P0257",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 41,
+     "duration": 90
+    }
+   },
+   {
+    "tag": "#P0253",
+    "name": "Player 253",
+    "townhallLevel": 18,
+    "mapPosition": 39,
+    "attacks": [
+     {
+      "attackerTag": "#P0253",
+      "defenderTag": "#P0338",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 12,
+      "duration": 142
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0346",
+     "defenderTag": "#P0253",
+     "stars": 2,
+     "destructionPercentage": 70,
+     "order": 56,
+     "duration": 112
+    }
+   },
+   {
+    "tag": "#P0230",
+    "name": "Player 230",
+    "townhallLevel": 19,
+    "mapPosition": 21,
+    "attacks": [
+     {
+      "attackerTag": "#P0230",
+      "defenderTag": "#P0350",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 40,
+      "duration": 118
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0350",
+     "defenderTag": "#P0230",
+     "stars": 2,
+     "destructionPercentage": 96,
+     "order": 33,
+     "duration": 148
+    }
+   },
+   {
+    "tag": "#P0223",
+    "name": "Player 223",
+    "townhallLevel": 19,
+    "mapPosition": 25,
+    "attacks": [
+     {
+      "attackerTag": "#P0223",
+      "defenderTag": "#P0312",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 49,
+      "duration": 124
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0312",
+     "defenderTag": "#P0223",
+     "stars": 3,
+     "destructionPercentage": 100,
+     "order": 27,
+     "duration": 119
+    }
+   },
+   {
+    "tag": "#P0243",
+    "name": "Player 243",
+    "townhallLevel": 18,
+    "mapPosition": 38,
+    "attacks": [
+     {
+      "attackerTag": "#P0243",
+      "defenderTag": "#P0320",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 38,
+      "duration": 138
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0320",
+     "defenderTag": "#P0243",
+     "stars": 1,
+     "destructionPercentage": 89,
+     "order": 5,
+     "duration": 180
+    }
+   },
+   {
+    "tag": "#P0232",
+    "name": "Player 232",
+    "townhallLevel": 19,
+    "mapPosition": 6,
+    "attacks": [
+     {
+      "attackerTag": "#P0232",
+      "defenderTag": "#P0314",
+      "stars": 3,
+      "destructionPercentage": 100,
+      "order": 8,
+      "duration": 117
+     }
+    ],
+    "opponentAttacks": 1,
+    "bestOpponentAttack": {
+     "attackerTag": "#P0314",
+     "defenderTag": "#P0232",
+     "stars": 2,
+     "destructionPercentage": 75,
+     "order": 25,
+     "duration": 147
+    }
+   }
+  ]
+ },
+ "warStartTime": "20261203T205939.000Z"
+}

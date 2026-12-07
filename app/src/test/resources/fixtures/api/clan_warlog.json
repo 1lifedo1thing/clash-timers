@@ -1,0 +1,174 @@
+{
+ "items": [
+  {
+   "result": "tie",
+   "endTime": "20261201T194320.000Z",
+   "teamSize": 35,
+   "attacksPerMember": 2,
+   "battleModifier": "none",
+   "clan": {
+    "tag": "#C0001",
+    "name": "Clan 1",
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/Phrxy31wG91AMjULWTROgLCqFZMDTJiFVXq_KBmbSM0.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/Phrxy31wG91AMjULWTROgLCqFZMDTJiFVXq_KBmbSM0.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/Phrxy31wG91AMjULWTROgLCqFZMDTJiFVXq_KBmbSM0.png"
+    },
+    "clanLevel": 26,
+    "attacks": 61,
+    "stars": 105,
+    "destructionPercentage": 100,
+    "expEarned": 557
+   },
+   "opponent": {
+    "tag": "#C0197",
+    "name": "Clan 197",
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/j7Hvc8K1J3ufyU-Fq9cai5VFk8lfI6sx6eN5I3zXFW4.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/j7Hvc8K1J3ufyU-Fq9cai5VFk8lfI6sx6eN5I3zXFW4.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/j7Hvc8K1J3ufyU-Fq9cai5VFk8lfI6sx6eN5I3zXFW4.png"
+    },
+    "clanLevel": 24,
+    "stars": 105,
+    "destructionPercentage": 100
+   }
+  },
+  {
+   "result": "win",
+   "endTime": "20261129T142551.000Z",
+   "teamSize": 30,
+   "attacksPerMember": 2,
+   "battleModifier": "none",
+   "clan": {
+    "tag": "#C0001",
+    "name": "Clan 1",
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/Phrxy31wG91AMjULWTROgLCqFZMDTJiFVXq_KBmbSM0.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/Phrxy31wG91AMjULWTROgLCqFZMDTJiFVXq_KBmbSM0.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/Phrxy31wG91AMjULWTROgLCqFZMDTJiFVXq_KBmbSM0.png"
+    },
+    "clanLevel": 26,
+    "attacks": 50,
+    "stars": 90,
+    "destructionPercentage": 100,
+    "expEarned": 533
+   },
+   "opponent": {
+    "tag": "#C0198",
+    "name": "Clan 198",
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/dnnmUUXr8OJqpOO-3kWex0aDYoIrZeNjL5Hp6lsIfHY.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/dnnmUUXr8OJqpOO-3kWex0aDYoIrZeNjL5Hp6lsIfHY.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/dnnmUUXr8OJqpOO-3kWex0aDYoIrZeNjL5Hp6lsIfHY.png"
+    },
+    "clanLevel": 24,
+    "stars": 83,
+    "destructionPercentage": 97.6
+   }
+  },
+  {
+   "result": "tie",
+   "endTime": "20261127T144740.000Z",
+   "teamSize": 20,
+   "attacksPerMember": 2,
+   "battleModifier": "none",
+   "clan": {
+    "tag": "#C0001",
+    "name": "Clan 1",
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/Phrxy31wG91AMjULWTROgLCqFZMDTJiFVXq_KBmbSM0.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/Phrxy31wG91AMjULWTROgLCqFZMDTJiFVXq_KBmbSM0.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/Phrxy31wG91AMjULWTROgLCqFZMDTJiFVXq_KBmbSM0.png"
+    },
+    "clanLevel": 26,
+    "attacks": 38,
+    "stars": 60,
+    "destructionPercentage": 100,
+    "expEarned": 334
+   },
+   "opponent": {
+    "tag": "#C0199",
+    "name": "Clan 199",
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/w5djVWSoyZ8vA8ALwectRnk5mCNlr8HLT6HJ7KRfUoU.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/w5djVWSoyZ8vA8ALwectRnk5mCNlr8HLT6HJ7KRfUoU.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/w5djVWSoyZ8vA8ALwectRnk5mCNlr8HLT6HJ7KRfUoU.png"
+    },
+    "clanLevel": 34,
+    "stars": 60,
+    "destructionPercentage": 100
+   }
+  },
+  {
+   "result": "tie",
+   "endTime": "20261125T154319.000Z",
+   "teamSize": 25,
+   "attacksPerMember": 2,
+   "battleModifier": "none",
+   "clan": {
+    "tag": "#C0001",
+    "name": "Clan 1",
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/Phrxy31wG91AMjULWTROgLCqFZMDTJiFVXq_KBmbSM0.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/Phrxy31wG91AMjULWTROgLCqFZMDTJiFVXq_KBmbSM0.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/Phrxy31wG91AMjULWTROgLCqFZMDTJiFVXq_KBmbSM0.png"
+    },
+    "clanLevel": 26,
+    "attacks": 38,
+    "stars": 75,
+    "destructionPercentage": 100,
+    "expEarned": 399
+   },
+   "opponent": {
+    "tag": "#C0200",
+    "name": "Clan 200",
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/kNYO7sunHDU8e5vAJ9x02TnNVv4dHHkKNjed-cWYKtY.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/kNYO7sunHDU8e5vAJ9x02TnNVv4dHHkKNjed-cWYKtY.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/kNYO7sunHDU8e5vAJ9x02TnNVv4dHHkKNjed-cWYKtY.png"
+    },
+    "clanLevel": 35,
+    "stars": 75,
+    "destructionPercentage": 100
+   }
+  },
+  {
+   "result": "lose",
+   "endTime": "20261123T134723.000Z",
+   "teamSize": 30,
+   "attacksPerMember": 2,
+   "battleModifier": "none",
+   "clan": {
+    "tag": "#C0001",
+    "name": "Clan 1",
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/Phrxy31wG91AMjULWTROgLCqFZMDTJiFVXq_KBmbSM0.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/Phrxy31wG91AMjULWTROgLCqFZMDTJiFVXq_KBmbSM0.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/Phrxy31wG91AMjULWTROgLCqFZMDTJiFVXq_KBmbSM0.png"
+    },
+    "clanLevel": 26,
+    "attacks": 49,
+    "stars": 87,
+    "destructionPercentage": 98.5,
+    "expEarned": 485
+   },
+   "opponent": {
+    "tag": "#C0201",
+    "name": "Clan 201",
+    "badgeUrls": {
+     "small": "https://api-assets.clashofclans.com/badges/70/j9jvABv726gFxuHnzIghhQHDO1HN5AgbZQDIt6yl37U.png",
+     "large": "https://api-assets.clashofclans.com/badges/512/j9jvABv726gFxuHnzIghhQHDO1HN5AgbZQDIt6yl37U.png",
+     "medium": "https://api-assets.clashofclans.com/badges/200/j9jvABv726gFxuHnzIghhQHDO1HN5AgbZQDIt6yl37U.png"
+    },
+    "clanLevel": 25,
+    "stars": 90,
+    "destructionPercentage": 100
+   }
+  }
+ ],
+ "paging": {
+  "cursors": {
+   "after": "eyJwb3MiOjV9"
+  }
+ }
+}

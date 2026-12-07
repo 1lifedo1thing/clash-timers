@@ -39,7 +39,12 @@ object Fallbacks {
 data class UserItems(
     val names: Map<Int, String> = emptyMap(),
     val icons: Set<Int> = emptySet(),
+    /** 1.2: names learned from the online API (TH19 squads, [SquadNames]); the player's own names win. */
+    val learned: Map<Int, String> = emptyMap(),
 ) {
+    /** Every name the app shows for an ID it has no bundled name for: learned, then the player's. */
+    val allNames: Map<Int, String> get() = learned + names
+
     fun withName(id: Int, name: String): UserItems {
         val clean = name.trim().take(MAX_NAME)
         return copy(names = if (clean.isEmpty()) names - id else names + (id to clean))
@@ -64,6 +69,8 @@ data class UnknownItem(
     val missingIcon: Boolean,
     val userName: String?,
     val hasUserIcon: Boolean,
+    /** Name learned from the online API (1.2, TH19 squads), shown until the player types their own. */
+    val learnedName: String? = null,
 )
 
 object UnknownItems {
@@ -86,7 +93,7 @@ object UnknownItems {
                 val missingName = !bundled.hasBundled(item.dataId)
                 val missingIcon = listOfNotNull(item.dataId, item.parentDataId).none(hasBundledIcon)
                 if (!missingName && !missingIcon) return@mapNotNull null
-                UnknownItem(item, missingName, missingIcon, user.names[item.dataId], item.dataId in user.icons)
+                UnknownItem(item, missingName, missingIcon, user.names[item.dataId], item.dataId in user.icons, user.learned[item.dataId])
             }
             .sortedWith(compareBy({ it.item.kind }, { it.item.dataId }))
 }

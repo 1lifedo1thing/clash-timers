@@ -1,0 +1,1915 @@
+{
+ "state": "inWar",
+ "season": "2026-12-01",
+ "clans": [
+  {
+   "tag": "#C0202",
+   "name": "Clan 202",
+   "clanLevel": 23,
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/KOtqyYKM_8rXYa4cxvZvsNezAnlouLBSU_mfU6Tj4oc.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/KOtqyYKM_8rXYa4cxvZvsNezAnlouLBSU_mfU6Tj4oc.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/KOtqyYKM_8rXYa4cxvZvsNezAnlouLBSU_mfU6Tj4oc.png"
+   },
+   "members": [
+    {
+     "tag": "#P0263",
+     "name": "Player 263",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0264",
+     "name": "Player 264",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0265",
+     "name": "Player 265",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0266",
+     "name": "Player 266",
+     "townHallLevel": 17
+    },
+    {
+     "tag": "#P0267",
+     "name": "Player 267",
+     "townHallLevel": 17
+    },
+    {
+     "tag": "#P0268",
+     "name": "Player 268",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0269",
+     "name": "Player 269",
+     "townHallLevel": 16
+    },
+    {
+     "tag": "#P0270",
+     "name": "Player 270",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0271",
+     "name": "Player 271",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0272",
+     "name": "Player 272",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0273",
+     "name": "Player 273",
+     "townHallLevel": 16
+    },
+    {
+     "tag": "#P0274",
+     "name": "Player 274",
+     "townHallLevel": 17
+    },
+    {
+     "tag": "#P0275",
+     "name": "Player 275",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0276",
+     "name": "Player 276",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0277",
+     "name": "Player 277",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0278",
+     "name": "Player 278",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0279",
+     "name": "Player 279",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0280",
+     "name": "Player 280",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0281",
+     "name": "Player 281",
+     "townHallLevel": 17
+    },
+    {
+     "tag": "#P0282",
+     "name": "Player 282",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0283",
+     "name": "Player 283",
+     "townHallLevel": 17
+    },
+    {
+     "tag": "#P0284",
+     "name": "Player 284",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0285",
+     "name": "Player 285",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0286",
+     "name": "Player 286",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0287",
+     "name": "Player 287",
+     "townHallLevel": 17
+    },
+    {
+     "tag": "#P0288",
+     "name": "Player 288",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0289",
+     "name": "Player 289",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0290",
+     "name": "Player 290",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0291",
+     "name": "Player 291",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0292",
+     "name": "Player 292",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0293",
+     "name": "Player 293",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0294",
+     "name": "Player 294",
+     "townHallLevel": 17
+    },
+    {
+     "tag": "#P0295",
+     "name": "Player 295",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0296",
+     "name": "Player 296",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0297",
+     "name": "Player 297",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0298",
+     "name": "Player 298",
+     "townHallLevel": 17
+    },
+    {
+     "tag": "#P0299",
+     "name": "Player 299",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0300",
+     "name": "Player 300",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0301",
+     "name": "Player 301",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0302",
+     "name": "Player 302",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0303",
+     "name": "Player 303",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0304",
+     "name": "Player 304",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0305",
+     "name": "Player 305",
+     "townHallLevel": 17
+    },
+    {
+     "tag": "#P0306",
+     "name": "Player 306",
+     "townHallLevel": 18
+    }
+   ]
+  },
+  {
+   "tag": "#C0203",
+   "name": "Clan 203",
+   "clanLevel": 29,
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/VHxuudLNFTvk9cY6IjIPQEeA65xnYv-zlVp8hmpwjcQ.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/VHxuudLNFTvk9cY6IjIPQEeA65xnYv-zlVp8hmpwjcQ.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/VHxuudLNFTvk9cY6IjIPQEeA65xnYv-zlVp8hmpwjcQ.png"
+   },
+   "members": [
+    {
+     "tag": "#P0307",
+     "name": "Player 307",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0308",
+     "name": "Player 308",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0309",
+     "name": "Player 309",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0310",
+     "name": "Player 310",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0311",
+     "name": "Player 311",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0312",
+     "name": "Player 312",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0313",
+     "name": "Player 313",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0314",
+     "name": "Player 314",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0315",
+     "name": "Player 315",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0316",
+     "name": "Player 316",
+     "townHallLevel": 15
+    },
+    {
+     "tag": "#P0317",
+     "name": "Player 317",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0318",
+     "name": "Player 318",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0319",
+     "name": "Player 319",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0320",
+     "name": "Player 320",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0321",
+     "name": "Player 321",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0322",
+     "name": "Player 322",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0323",
+     "name": "Player 323",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0324",
+     "name": "Player 324",
+     "townHallLevel": 17
+    },
+    {
+     "tag": "#P0325",
+     "name": "Player 325",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0326",
+     "name": "Player 326",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0327",
+     "name": "Player 327",
+     "townHallLevel": 16
+    },
+    {
+     "tag": "#P0328",
+     "name": "Player 328",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0329",
+     "name": "Player 329",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0330",
+     "name": "Player 330",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0331",
+     "name": "Player 331",
+     "townHallLevel": 15
+    },
+    {
+     "tag": "#P0332",
+     "name": "Player 332",
+     "townHallLevel": 15
+    },
+    {
+     "tag": "#P0333",
+     "name": "Player 333",
+     "townHallLevel": 15
+    },
+    {
+     "tag": "#P0334",
+     "name": "Player 334",
+     "townHallLevel": 15
+    },
+    {
+     "tag": "#P0335",
+     "name": "Player 335",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0336",
+     "name": "Player 336",
+     "townHallLevel": 17
+    },
+    {
+     "tag": "#P0337",
+     "name": "Player 337",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0338",
+     "name": "Player 338",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0339",
+     "name": "Player 339",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0340",
+     "name": "Player 340",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0341",
+     "name": "Player 341",
+     "townHallLevel": 15
+    },
+    {
+     "tag": "#P0342",
+     "name": "Player 342",
+     "townHallLevel": 16
+    },
+    {
+     "tag": "#P0343",
+     "name": "Player 343",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0344",
+     "name": "Player 344",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0345",
+     "name": "Player 345",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0346",
+     "name": "Player 346",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0347",
+     "name": "Player 347",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0348",
+     "name": "Player 348",
+     "townHallLevel": 16
+    },
+    {
+     "tag": "#P0349",
+     "name": "Player 349",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0350",
+     "name": "Player 350",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0351",
+     "name": "Player 351",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0352",
+     "name": "Player 352",
+     "townHallLevel": 18
+    }
+   ]
+  },
+  {
+   "tag": "#C0204",
+   "name": "Clan 204",
+   "clanLevel": 11,
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/vIY8CnLYOHK2h_GvUEfjHVnneKZVDc3eYdiYigoMpRE.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/vIY8CnLYOHK2h_GvUEfjHVnneKZVDc3eYdiYigoMpRE.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/vIY8CnLYOHK2h_GvUEfjHVnneKZVDc3eYdiYigoMpRE.png"
+   },
+   "members": [
+    {
+     "tag": "#P0353",
+     "name": "Player 353",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0354",
+     "name": "Player 354",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0355",
+     "name": "Player 355",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0356",
+     "name": "Player 356",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0357",
+     "name": "Player 357",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0358",
+     "name": "Player 358",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0359",
+     "name": "Player 359",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0360",
+     "name": "Player 360",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0361",
+     "name": "Player 361",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0362",
+     "name": "Player 362",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0363",
+     "name": "Player 363",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0364",
+     "name": "Player 364",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0365",
+     "name": "Player 365",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0366",
+     "name": "Player 366",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0367",
+     "name": "Player 367",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0368",
+     "name": "Player 368",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0369",
+     "name": "Player 369",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0370",
+     "name": "Player 370",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0371",
+     "name": "Player 371",
+     "townHallLevel": 8
+    },
+    {
+     "tag": "#P0372",
+     "name": "Player 372",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0373",
+     "name": "Player 373",
+     "townHallLevel": 12
+    },
+    {
+     "tag": "#P0374",
+     "name": "Player 374",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0375",
+     "name": "Player 375",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0376",
+     "name": "Player 376",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0377",
+     "name": "Player 377",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0378",
+     "name": "Player 378",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0379",
+     "name": "Player 379",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0380",
+     "name": "Player 380",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0381",
+     "name": "Player 381",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0382",
+     "name": "Player 382",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0383",
+     "name": "Player 383",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0384",
+     "name": "Player 384",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0385",
+     "name": "Player 385",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0386",
+     "name": "Player 386",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0387",
+     "name": "Player 387",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0388",
+     "name": "Player 388",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0389",
+     "name": "Player 389",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0390",
+     "name": "Player 390",
+     "townHallLevel": 3
+    },
+    {
+     "tag": "#P0391",
+     "name": "Player 391",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0392",
+     "name": "Player 392",
+     "townHallLevel": 19
+    }
+   ]
+  },
+  {
+   "tag": "#C0001",
+   "name": "Clan 1",
+   "clanLevel": 26,
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/Phrxy31wG91AMjULWTROgLCqFZMDTJiFVXq_KBmbSM0.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/Phrxy31wG91AMjULWTROgLCqFZMDTJiFVXq_KBmbSM0.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/Phrxy31wG91AMjULWTROgLCqFZMDTJiFVXq_KBmbSM0.png"
+   },
+   "members": [
+    {
+     "tag": "#P0248",
+     "name": "Player 248",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0238",
+     "name": "Player 238",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0239",
+     "name": "Player 239",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0393",
+     "name": "Player 393",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0257",
+     "name": "Player 257",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0253",
+     "name": "Player 253",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0243",
+     "name": "Player 243",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0394",
+     "name": "Player 394",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0233",
+     "name": "Player 233",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#TEST007",
+     "name": "Kuswa",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0223",
+     "name": "Player 223",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0232",
+     "name": "Player 232",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0225",
+     "name": "Player 225",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0244",
+     "name": "Player 244",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0262",
+     "name": "Player 262",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0228",
+     "name": "Player 228",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0259",
+     "name": "Player 259",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0261",
+     "name": "Player 261",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0251",
+     "name": "Player 251",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0249",
+     "name": "Player 249",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0242",
+     "name": "Player 242",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0231",
+     "name": "Player 231",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0254",
+     "name": "Player 254",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0255",
+     "name": "Player 255",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0234",
+     "name": "Player 234",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0236",
+     "name": "Player 236",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0224",
+     "name": "Player 224",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0395",
+     "name": "Player 395",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0250",
+     "name": "Player 250",
+     "townHallLevel": 17
+    },
+    {
+     "tag": "#P0252",
+     "name": "Player 252",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0227",
+     "name": "Player 227",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0240",
+     "name": "Player 240",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0245",
+     "name": "Player 245",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0221",
+     "name": "Player 221",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0235",
+     "name": "Player 235",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0237",
+     "name": "Player 237",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0222",
+     "name": "Player 222",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0258",
+     "name": "Player 258",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0247",
+     "name": "Player 247",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0260",
+     "name": "Player 260",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0230",
+     "name": "Player 230",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0396",
+     "name": "Player 396",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0246",
+     "name": "Player 246",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0229",
+     "name": "Player 229",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0397",
+     "name": "Player 397",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0226",
+     "name": "Player 226",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0241",
+     "name": "Player 241",
+     "townHallLevel": 18
+    }
+   ]
+  },
+  {
+   "tag": "#C0205",
+   "name": "Clan 205",
+   "clanLevel": 23,
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/C_dq8IIaLNH6jWDWtxRMxAj9QgldC1m5NOzNGBVhRxA.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/C_dq8IIaLNH6jWDWtxRMxAj9QgldC1m5NOzNGBVhRxA.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/C_dq8IIaLNH6jWDWtxRMxAj9QgldC1m5NOzNGBVhRxA.png"
+   },
+   "members": [
+    {
+     "tag": "#P0398",
+     "name": "Player 398",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0399",
+     "name": "Player 399",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0400",
+     "name": "Player 400",
+     "townHallLevel": 17
+    },
+    {
+     "tag": "#P0401",
+     "name": "Player 401",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0402",
+     "name": "Player 402",
+     "townHallLevel": 17
+    },
+    {
+     "tag": "#P0403",
+     "name": "Player 403",
+     "townHallLevel": 13
+    },
+    {
+     "tag": "#P0404",
+     "name": "Player 404",
+     "townHallLevel": 17
+    },
+    {
+     "tag": "#P0405",
+     "name": "Player 405",
+     "townHallLevel": 16
+    },
+    {
+     "tag": "#P0406",
+     "name": "Player 406",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0407",
+     "name": "Player 407",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0408",
+     "name": "Player 408",
+     "townHallLevel": 17
+    },
+    {
+     "tag": "#P0409",
+     "name": "Player 409",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0410",
+     "name": "Player 410",
+     "townHallLevel": 17
+    },
+    {
+     "tag": "#P0411",
+     "name": "Player 411",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0412",
+     "name": "Player 412",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0413",
+     "name": "Player 413",
+     "townHallLevel": 16
+    },
+    {
+     "tag": "#P0414",
+     "name": "Player 414",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0415",
+     "name": "Player 415",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0416",
+     "name": "Player 416",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0417",
+     "name": "Player 417",
+     "townHallLevel": 17
+    },
+    {
+     "tag": "#P0418",
+     "name": "Player 418",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0419",
+     "name": "Player 419",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0420",
+     "name": "Player 420",
+     "townHallLevel": 17
+    },
+    {
+     "tag": "#P0421",
+     "name": "Player 421",
+     "townHallLevel": 16
+    },
+    {
+     "tag": "#P0422",
+     "name": "Player 422",
+     "townHallLevel": 17
+    },
+    {
+     "tag": "#P0423",
+     "name": "Player 423",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0424",
+     "name": "Player 424",
+     "townHallLevel": 13
+    },
+    {
+     "tag": "#P0425",
+     "name": "Player 425",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0426",
+     "name": "Player 426",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0427",
+     "name": "Player 427",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0428",
+     "name": "Player 428",
+     "townHallLevel": 15
+    },
+    {
+     "tag": "#P0429",
+     "name": "Player 429",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0430",
+     "name": "Player 430",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0431",
+     "name": "Player 431",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0432",
+     "name": "Player 432",
+     "townHallLevel": 16
+    },
+    {
+     "tag": "#P0433",
+     "name": "Player 433",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0434",
+     "name": "Player 434",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0435",
+     "name": "Player 435",
+     "townHallLevel": 16
+    },
+    {
+     "tag": "#P0436",
+     "name": "Player 436",
+     "townHallLevel": 17
+    },
+    {
+     "tag": "#P0437",
+     "name": "Player 437",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0438",
+     "name": "Player 438",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0439",
+     "name": "Player 439",
+     "townHallLevel": 17
+    },
+    {
+     "tag": "#P0440",
+     "name": "Player 440",
+     "townHallLevel": 17
+    },
+    {
+     "tag": "#P0441",
+     "name": "Player 441",
+     "townHallLevel": 19
+    }
+   ]
+  },
+  {
+   "tag": "#C0206",
+   "name": "Clan 206",
+   "clanLevel": 21,
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/awUK61zxYqmZHT_5UA4n1f98rULFJLV3AIGvy674fa4.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/awUK61zxYqmZHT_5UA4n1f98rULFJLV3AIGvy674fa4.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/awUK61zxYqmZHT_5UA4n1f98rULFJLV3AIGvy674fa4.png"
+   },
+   "members": [
+    {
+     "tag": "#P0442",
+     "name": "Player 442",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0443",
+     "name": "Player 443",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0444",
+     "name": "Player 444",
+     "townHallLevel": 17
+    },
+    {
+     "tag": "#P0445",
+     "name": "Player 445",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0446",
+     "name": "Player 446",
+     "townHallLevel": 17
+    },
+    {
+     "tag": "#P0447",
+     "name": "Player 447",
+     "townHallLevel": 17
+    },
+    {
+     "tag": "#P0448",
+     "name": "Player 448",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0449",
+     "name": "Player 449",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0450",
+     "name": "Player 450",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0451",
+     "name": "Player 451",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0452",
+     "name": "Player 452",
+     "townHallLevel": 17
+    },
+    {
+     "tag": "#P0453",
+     "name": "Player 453",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0454",
+     "name": "Player 454",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0455",
+     "name": "Player 455",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0456",
+     "name": "Player 456",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0457",
+     "name": "Player 457",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0458",
+     "name": "Player 458",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0459",
+     "name": "Player 459",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0460",
+     "name": "Player 460",
+     "townHallLevel": 17
+    },
+    {
+     "tag": "#P0461",
+     "name": "Player 461",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0462",
+     "name": "Player 462",
+     "townHallLevel": 16
+    },
+    {
+     "tag": "#P0463",
+     "name": "Player 463",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0464",
+     "name": "Player 464",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0465",
+     "name": "Player 465",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0466",
+     "name": "Player 466",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0467",
+     "name": "Player 467",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0468",
+     "name": "Player 468",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0469",
+     "name": "Player 469",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0470",
+     "name": "Player 470",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0471",
+     "name": "Player 471",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0472",
+     "name": "Player 472",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0473",
+     "name": "Player 473",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0474",
+     "name": "Player 474",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0475",
+     "name": "Player 475",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0476",
+     "name": "Player 476",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0477",
+     "name": "Player 477",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0478",
+     "name": "Player 478",
+     "townHallLevel": 17
+    },
+    {
+     "tag": "#P0479",
+     "name": "Player 479",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0480",
+     "name": "Player 480",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0481",
+     "name": "Player 481",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0482",
+     "name": "Player 482",
+     "townHallLevel": 17
+    },
+    {
+     "tag": "#P0483",
+     "name": "Player 483",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0484",
+     "name": "Player 484",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0485",
+     "name": "Player 485",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0486",
+     "name": "Player 486",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0487",
+     "name": "Player 487",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0488",
+     "name": "Player 488",
+     "townHallLevel": 17
+    },
+    {
+     "tag": "#P0489",
+     "name": "Player 489",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0490",
+     "name": "Player 490",
+     "townHallLevel": 19
+    }
+   ]
+  },
+  {
+   "tag": "#C0207",
+   "name": "Clan 207",
+   "clanLevel": 22,
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/CqX6wtGBHfwxRQpC_osQky6r07ogSmMyuFRrdq_D6So.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/CqX6wtGBHfwxRQpC_osQky6r07ogSmMyuFRrdq_D6So.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/CqX6wtGBHfwxRQpC_osQky6r07ogSmMyuFRrdq_D6So.png"
+   },
+   "members": [
+    {
+     "tag": "#P0491",
+     "name": "Player 491",
+     "townHallLevel": 17
+    },
+    {
+     "tag": "#P0492",
+     "name": "Player 492",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0493",
+     "name": "Player 493",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0494",
+     "name": "Player 494",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0495",
+     "name": "Player 495",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0496",
+     "name": "Player 496",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0497",
+     "name": "Player 497",
+     "townHallLevel": 17
+    },
+    {
+     "tag": "#P0498",
+     "name": "Player 498",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0499",
+     "name": "Player 499",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0500",
+     "name": "Player 500",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0501",
+     "name": "Player 501",
+     "townHallLevel": 17
+    },
+    {
+     "tag": "#P0502",
+     "name": "Player 502",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0503",
+     "name": "Player 503",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0504",
+     "name": "Player 504",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0505",
+     "name": "Player 505",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0506",
+     "name": "Player 506",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0507",
+     "name": "Player 507",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0508",
+     "name": "Player 508",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0509",
+     "name": "Player 509",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0510",
+     "name": "Player 510",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0511",
+     "name": "Player 511",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0512",
+     "name": "Player 512",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0513",
+     "name": "Player 513",
+     "townHallLevel": 17
+    },
+    {
+     "tag": "#P0514",
+     "name": "Player 514",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0515",
+     "name": "Player 515",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0516",
+     "name": "Player 516",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0517",
+     "name": "Player 517",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0518",
+     "name": "Player 518",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0519",
+     "name": "Player 519",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0520",
+     "name": "Player 520",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0521",
+     "name": "Player 521",
+     "townHallLevel": 19
+    }
+   ]
+  },
+  {
+   "tag": "#C0208",
+   "name": "Clan 208",
+   "clanLevel": 35,
+   "badgeUrls": {
+    "small": "https://api-assets.clashofclans.com/badges/70/kNYO7sunHDU8e5vAJ9x02TnNVv4dHHkKNjed-cWYKtY.png",
+    "large": "https://api-assets.clashofclans.com/badges/512/kNYO7sunHDU8e5vAJ9x02TnNVv4dHHkKNjed-cWYKtY.png",
+    "medium": "https://api-assets.clashofclans.com/badges/200/kNYO7sunHDU8e5vAJ9x02TnNVv4dHHkKNjed-cWYKtY.png"
+   },
+   "members": [
+    {
+     "tag": "#P0522",
+     "name": "Player 522",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0523",
+     "name": "Player 523",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0524",
+     "name": "Player 524",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0525",
+     "name": "Player 525",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0526",
+     "name": "Player 526",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0527",
+     "name": "Player 527",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0528",
+     "name": "Player 528",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0529",
+     "name": "Player 529",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0530",
+     "name": "Player 530",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0531",
+     "name": "Player 531",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0532",
+     "name": "Player 532",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0533",
+     "name": "Player 533",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0534",
+     "name": "Player 534",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0535",
+     "name": "Player 535",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0536",
+     "name": "Player 536",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0537",
+     "name": "Player 537",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0538",
+     "name": "Player 538",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0539",
+     "name": "Player 539",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0540",
+     "name": "Player 540",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0541",
+     "name": "Player 541",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0542",
+     "name": "Player 542",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0543",
+     "name": "Player 543",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0544",
+     "name": "Player 544",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0545",
+     "name": "Player 545",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0546",
+     "name": "Player 546",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0547",
+     "name": "Player 547",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0548",
+     "name": "Player 548",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0549",
+     "name": "Player 549",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0550",
+     "name": "Player 550",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0551",
+     "name": "Player 551",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0552",
+     "name": "Player 552",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0553",
+     "name": "Player 553",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0554",
+     "name": "Player 554",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0555",
+     "name": "Player 555",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0556",
+     "name": "Player 556",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0557",
+     "name": "Player 557",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0558",
+     "name": "Player 558",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0559",
+     "name": "Player 559",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0560",
+     "name": "Player 560",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0561",
+     "name": "Player 561",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0562",
+     "name": "Player 562",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0563",
+     "name": "Player 563",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0564",
+     "name": "Player 564",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0565",
+     "name": "Player 565",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0566",
+     "name": "Player 566",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0567",
+     "name": "Player 567",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0568",
+     "name": "Player 568",
+     "townHallLevel": 18
+    },
+    {
+     "tag": "#P0569",
+     "name": "Player 569",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0570",
+     "name": "Player 570",
+     "townHallLevel": 19
+    },
+    {
+     "tag": "#P0571",
+     "name": "Player 571",
+     "townHallLevel": 18
+    }
+   ]
+  }
+ ],
+ "rounds": [
+  {
+   "warTags": [
+    "#W0001",
+    "#W0002",
+    "#W0003",
+    "#W0004"
+   ]
+  },
+  {
+   "warTags": [
+    "#W0005",
+    "#W0006",
+    "#W0007",
+    "#W0008"
+   ]
+  },
+  {
+   "warTags": [
+    "#W0009",
+    "#W0010",
+    "#W0011",
+    "#W0012"
+   ]
+  },
+  {
+   "warTags": [
+    "#W0013",
+    "#W0014",
+    "#W0015",
+    "#W0016"
+   ]
+  },
+  {
+   "warTags": [
+    "#W0017",
+    "#W0018",
+    "#W0019",
+    "#W0020"
+   ]
+  },
+  {
+   "warTags": [
+    "#0",
+    "#0",
+    "#0",
+    "#0"
+   ]
+  },
+  {
+   "warTags": [
+    "#0",
+    "#0",
+    "#0",
+    "#0"
+   ]
+  }
+ ]
+}

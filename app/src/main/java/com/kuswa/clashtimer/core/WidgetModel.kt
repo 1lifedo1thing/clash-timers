@@ -55,6 +55,8 @@ data class WidgetModel(
     val nextChangeAt: Long?,
     /** The event Goblin Researcher's research while it runs (GOBLIN row under the lab row); null when done. */
     val labGoblinRow: WidgetRow? = null,
+    /** This widget follows the last synced account (header `· auto`); false when pinned to one account. */
+    val following: Boolean = false,
 ) {
     val buildersLabel: String get() = "BUILDERS $buildersBusy/$buildersTotal"
     val title: String get() = townHall?.let { "$playerName TH$it" } ?: playerName
@@ -190,6 +192,10 @@ object WidgetModelBuilder {
         now: Long,
         /** For clock times on the widget (helper `next 20:49`, finish times). */
         zone: ZoneId = ZoneId.systemDefault(),
+        /** Header name of the account shown ([Accounts.displayName]). */
+        playerName: String = AppSettings.DEFAULT_PLAYER_NAME,
+        /** The widget follows the last synced account: the header says `· auto`. */
+        following: Boolean = false,
     ): WidgetModel {
         val export = state.export
         val pills = { type: BoostType ->
@@ -197,7 +203,7 @@ object WidgetModelBuilder {
         }
         if (export == null) {
             return WidgetModel(
-                hasData = false, playerName = settings.displayName, townHall = null,
+                hasData = false, playerName = playerName, following = following, townHall = null,
                 buildersBusy = 0, buildersTotal = settings.totalBuilders(null), goblinWorking = false,
                 bite = pills(BoostType.BUILDER_BITE), builderPotion = pills(BoostType.BUILDER_POTION),
                 researchPotion = pills(BoostType.RESEARCH_POTION), petPotion = pills(BoostType.PET_POTION),
@@ -289,7 +295,7 @@ object WidgetModelBuilder {
 
         return WidgetModel(
             hasData = true,
-            playerName = settings.displayName,
+            playerName = playerName, following = following,
             townHall = export.townHallLevel,
             buildersBusy = export.regularBuilderJobs.count(::running),
             buildersTotal = settings.totalBuilders(export),
@@ -420,6 +426,8 @@ enum class LayoutMode {
     NORMAL,
     /** 25 dp rows. */
     COMPACT,
+    /** 22 dp rows without section lines: every job of a short widget (1.2). */
+    DENSE,
     /** One 25 dp row per section (next finish only), no section lines or footer. */
     SUMMARY,
 }

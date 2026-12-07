@@ -1,0 +1,7704 @@
+{
+ "items": [
+  {
+   "battleType": "homeVillage",
+   "attack": false,
+   "armyShareCode": "h0p1e8_14-2m1p16e34_4-6p4e49_35-7p17e59_52i1x0-3x53d2x2u10x59-10x5-1x75-2x0s1x2-6x5-1x98-1x9",
+   "opponentPlayerTag": "#P0003",
+   "opponentName": "Player 3",
+   "opponentTownHallLevel": 18,
+   "stars": 3,
+   "destructionPercentage": 100,
+   "lootedResources": [
+    {
+     "name": "DarkElixir",
+     "amount": 10633
+    },
+    {
+     "name": "Gold",
+     "amount": 2131827
+    },
+    {
+     "name": "Elixir",
+     "amount": 2131827
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "DarkElixir",
+     "amount": 21266
+    },
+    {
+     "name": "Gold",
+     "amount": 4263654
+    },
+    {
+     "name": "Elixir",
+     "amount": 4263654
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 2131827
+    },
+    {
+     "name": "Elixir",
+     "amount": 2131827
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10633
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 69,
+   "battleTimestamp": "20261201T034813.000Z"
+  },
+  {
+   "battleType": "homeVillage",
+   "attack": true,
+   "armyShareCode": "h1p9e48_17-2m1p16e4_5-6p11e49_43-7p4e52_53i1x188-1x63-1x76d4x11u16x199-1x76-3x63-1x10-3x1s3x10-1x9-1x70-2x120-3x5",
+   "opponentPlayerTag": "#P0004",
+   "opponentName": "Player 4",
+   "opponentTownHallLevel": 18,
+   "stars": 3,
+   "destructionPercentage": 100,
+   "lootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 1781224
+    },
+    {
+     "name": "Gold",
+     "amount": 1962371
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 13880
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 0
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 1962371
+    },
+    {
+     "name": "Elixir",
+     "amount": 1781224
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 13880
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 110,
+   "battleTimestamp": "20261201T095131.000Z"
+  },
+  {
+   "battleType": "homeVillage",
+   "attack": false,
+   "armyShareCode": "h0p10e14_8-1p9e48_17u36x55",
+   "opponentPlayerTag": "#P0005",
+   "opponentName": "Player 5",
+   "opponentTownHallLevel": 18,
+   "stars": 1,
+   "destructionPercentage": 37,
+   "lootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 1856021
+    },
+    {
+     "name": "Gold",
+     "amount": 1856021
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 985
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 0
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 1856021
+    },
+    {
+     "name": "Elixir",
+     "amount": 1856021
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 985
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 18,
+   "battleTimestamp": "20261201T115259.000Z"
+  },
+  {
+   "battleType": "homeVillage",
+   "attack": true,
+   "armyShareCode": "h1p9e48_17-2m1p16e4_5-6p11e49_43-7p4e52_53d4x11u16x199-1x76-3x63-1x10-3x1s3x10-3x5-2x120-1x9",
+   "opponentPlayerTag": "#P0005",
+   "opponentName": "Player 5",
+   "opponentTownHallLevel": 18,
+   "stars": 3,
+   "destructionPercentage": 100,
+   "lootedResources": [
+    {
+     "name": "Gold",
+     "amount": 1856021
+    },
+    {
+     "name": "Elixir",
+     "amount": 1856021
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 1210
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Gold",
+     "amount": 0
+    },
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 1856021
+    },
+    {
+     "name": "Elixir",
+     "amount": 1856021
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 1210
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 80,
+   "battleTimestamp": "20261201T161251.000Z"
+  },
+  {
+   "battleType": "homeVillage",
+   "attack": true,
+   "armyShareCode": "h1p9e48_17-2m1p16e4_5-6p11e49_43-7p4e52_53i1x188-1x8-1x76u16x199-1x76-3x63-1x10-3x1s3x10-1x70-2x120-1x9-3x5",
+   "opponentPlayerTag": "#P0006",
+   "opponentName": "Player 6",
+   "opponentTownHallLevel": 18,
+   "stars": 3,
+   "destructionPercentage": 100,
+   "lootedResources": [
+    {
+     "name": "DarkElixir",
+     "amount": 10977
+    },
+    {
+     "name": "Elixir",
+     "amount": 1970639
+    },
+    {
+     "name": "Gold",
+     "amount": 1970646
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 1970646
+    },
+    {
+     "name": "Elixir",
+     "amount": 1970639
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10977
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 128,
+   "battleTimestamp": "20261201T161955.000Z"
+  },
+  {
+   "battleType": "homeVillage",
+   "attack": true,
+   "armyShareCode": "h1p9e48_17-2m1p16e4_5-6p11e49_43-7p4e52_53i1x188u16x199-1x76-3x63-1x10-3x1s3x10-2x120-1x70-3x5-1x9",
+   "opponentPlayerTag": "#P0007",
+   "opponentName": "Player 7",
+   "opponentTownHallLevel": 18,
+   "stars": 2,
+   "destructionPercentage": 99,
+   "lootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 2557659
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 19100
+    },
+    {
+     "name": "Gold",
+     "amount": 2522941
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 2522941
+    },
+    {
+     "name": "Elixir",
+     "amount": 2557659
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 19100
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 180,
+   "battleTimestamp": "20261201T172825.000Z"
+  },
+  {
+   "battleType": "homeVillage",
+   "attack": false,
+   "armyShareCode": "u54x55",
+   "opponentPlayerTag": "#P0008",
+   "opponentName": "Player 8",
+   "opponentTownHallLevel": 17,
+   "stars": 1,
+   "destructionPercentage": 25,
+   "lootedResources": [
+    {
+     "name": "DarkElixir",
+     "amount": 1801
+    },
+    {
+     "name": "Elixir",
+     "amount": 166578
+    },
+    {
+     "name": "Gold",
+     "amount": 261982
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 335613
+    },
+    {
+     "name": "Elixir",
+     "amount": 251632
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 4289
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 22,
+   "battleTimestamp": "20261201T200848.000Z"
+  },
+  {
+   "battleType": "homeVillage",
+   "attack": false,
+   "armyShareCode": "h0p16e8_10-1p17e17_20-4p4e40_6-7p2e53_60i1x1-1x24-6x12d3x120-1x9u1x75-11x132-5x7-5x110s1x2-4x98-1x120",
+   "opponentPlayerTag": "#P0006",
+   "opponentName": "Player 6",
+   "opponentTownHallLevel": 18,
+   "stars": 2,
+   "destructionPercentage": 82,
+   "lootedResources": [
+    {
+     "name": "Gold",
+     "amount": 1970646
+    },
+    {
+     "name": "Elixir",
+     "amount": 1970639
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10977
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Gold",
+     "amount": 0
+    },
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 1970646
+    },
+    {
+     "name": "Elixir",
+     "amount": 1970639
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10977
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 96,
+   "battleTimestamp": "20261201T204213.000Z"
+  },
+  {
+   "battleType": "homeVillage",
+   "attack": false,
+   "armyShareCode": "h0p0e0_1-1p9e2_3-4p3e6_7-6p4e49_35i2x1-1x3-4x15u10x15-2x12",
+   "opponentPlayerTag": "#P0009",
+   "opponentName": "Player 9",
+   "opponentTownHallLevel": 18,
+   "stars": 2,
+   "destructionPercentage": 77,
+   "lootedResources": [
+    {
+     "name": "DarkElixir",
+     "amount": 6677
+    },
+    {
+     "name": "Elixir",
+     "amount": 402855
+    },
+    {
+     "name": "Gold",
+     "amount": 466384
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 466384
+    },
+    {
+     "name": "Elixir",
+     "amount": 402855
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 6677
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 117,
+   "battleTimestamp": "20261202T042726.000Z"
+  },
+  {
+   "battleType": "homeVillage",
+   "attack": true,
+   "armyShareCode": "h1p9e48_17-2m1p16e4_5-6p11e49_43-7p4e52_53u16x199-1x76-3x63s3x10-1x70-3x5-2x120",
+   "opponentPlayerTag": "#P0009",
+   "opponentName": "Player 9",
+   "opponentTownHallLevel": 18,
+   "stars": 3,
+   "destructionPercentage": 100,
+   "lootedResources": [
+    {
+     "name": "Gold",
+     "amount": 1782487
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10009
+    },
+    {
+     "name": "Elixir",
+     "amount": 402855
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Gold",
+     "amount": 0
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "Elixir",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 1782487
+    },
+    {
+     "name": "Elixir",
+     "amount": 402855
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10009
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 88,
+   "battleTimestamp": "20261202T062056.000Z"
+  },
+  {
+   "battleType": "homeVillage",
+   "attack": false,
+   "armyShareCode": "h0p4e11_14-1p3e15_20-2m1p16e24_34-4p10e40_6u9x59-4x8-1x10s4x2-3x5",
+   "opponentPlayerTag": "#P0010",
+   "opponentName": "Player 10",
+   "opponentTownHallLevel": 18,
+   "stars": 3,
+   "destructionPercentage": 100,
+   "lootedResources": [
+    {
+     "name": "DarkElixir",
+     "amount": 2666
+    },
+    {
+     "name": "Elixir",
+     "amount": 419622
+    },
+    {
+     "name": "Gold",
+     "amount": 616066
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 616066
+    },
+    {
+     "name": "Elixir",
+     "amount": 419622
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 2666
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 102,
+   "battleTimestamp": "20261202T122948.000Z"
+  },
+  {
+   "battleType": "homeVillage",
+   "attack": false,
+   "armyShareCode": "u76x55",
+   "opponentPlayerTag": "#P0011",
+   "opponentName": "Player 11",
+   "opponentTownHallLevel": 18,
+   "stars": 1,
+   "destructionPercentage": 29,
+   "lootedResources": [
+    {
+     "name": "Gold",
+     "amount": 713169
+    },
+    {
+     "name": "Elixir",
+     "amount": 545504
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 5346
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Gold",
+     "amount": 0
+    },
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 713169
+    },
+    {
+     "name": "Elixir",
+     "amount": 545504
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 5346
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 17,
+   "battleTimestamp": "20261202T203305.000Z"
+  },
+  {
+   "battleType": "homeVillage",
+   "attack": false,
+   "armyShareCode": "h1p3e20_17-2m1p2e4_22-4p10e13_40-6p4e42_43u11x59-4x5-1x75-2x1s3x2-1x9-1x5-3x35",
+   "opponentPlayerTag": "#P0012",
+   "opponentName": "Player 12",
+   "opponentTownHallLevel": 18,
+   "stars": 0,
+   "destructionPercentage": 30,
+   "lootedResources": [
+    {
+     "name": "DarkElixir",
+     "amount": 5255
+    },
+    {
+     "name": "Elixir",
+     "amount": 512383
+    },
+    {
+     "name": "Gold",
+     "amount": 129909
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 274414
+    },
+    {
+     "name": "Elixir",
+     "amount": 575039
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 5629
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 15,
+   "battleTimestamp": "20261203T050646.000Z"
+  },
+  {
+   "battleType": "ranked",
+   "attack": false,
+   "armyShareCode": "h1p3e20_17-2p4e4_24-6p9e43_35-7p10e60_59i1x188-2x1-1x26-6x12d2x120-1x98u2x58-7x110-5x7-2x5-3x10-12x12s1x2-2x5-2x98-1x120-1x1",
+   "opponentPlayerTag": "#P0013",
+   "opponentName": "Player 13",
+   "opponentTownHallLevel": 17,
+   "stars": 3,
+   "destructionPercentage": 100,
+   "lootedResources": [
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Gold",
+     "amount": 0
+    },
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 119,
+   "battleTimestamp": "20261203T112636.000Z"
+  },
+  {
+   "battleType": "ranked",
+   "attack": true,
+   "armyShareCode": "h1p9e48_17-2m1p16e4_5-6p11e49_43-7p4e52_53i1x188-1x8-1x76d4x11u16x199-1x76-3x63-1x10-3x1s3x10-3x5-1x70-2x120",
+   "opponentPlayerTag": "#P0014",
+   "opponentName": "Player 14",
+   "opponentTownHallLevel": 18,
+   "stars": 3,
+   "destructionPercentage": 100,
+   "lootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 0
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 106,
+   "battleTimestamp": "20261203T114655.000Z"
+  },
+  {
+   "battleType": "ranked",
+   "attack": true,
+   "armyShareCode": "h1p9e48_17-2m1p16e4_5-6p11e49_43-7p4e52_53i1x188-1x8-1x76d4x11u16x199-1x76-3x63-1x10-3x1s3x10-1x70-1x9-2x120-3x5",
+   "opponentPlayerTag": "#P0015",
+   "opponentName": "Player 15",
+   "opponentTownHallLevel": 18,
+   "stars": 3,
+   "destructionPercentage": 100,
+   "lootedResources": [
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Gold",
+     "amount": 2050000
+    },
+    {
+     "name": "Elixir",
+     "amount": 2050000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 20640
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 106,
+   "battleTimestamp": "20261203T122714.000Z"
+  },
+  {
+   "battleType": "ranked",
+   "attack": true,
+   "armyShareCode": "h1p9e48_17-2m1p16e4_5-6p11e49_43-7p4e52_53i1x188-1x8-1x76d4x11u16x199-1x76-3x63-1x10-3x1s3x5-1x70-3x10-2x120-1x9",
+   "opponentPlayerTag": "#P0016",
+   "opponentName": "Player 16",
+   "opponentTownHallLevel": 17,
+   "stars": 3,
+   "destructionPercentage": 100,
+   "lootedResources": [
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 0
+    },
+    {
+     "name": "Elixir",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 107,
+   "battleTimestamp": "20261203T123102.000Z"
+  },
+  {
+   "battleType": "ranked",
+   "attack": false,
+   "armyShareCode": "h1p3e17_48-2m1p8e22_34-6p10e44_42-7p4e53_60i1x63-1x81d1x2-1x98u7x8-6x65-7x12-1x188-1x24s2x70-5x120-1x98",
+   "opponentPlayerTag": "#P0017",
+   "opponentName": "Player 17",
+   "opponentTownHallLevel": 17,
+   "stars": 2,
+   "destructionPercentage": 90,
+   "lootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 793154
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 162,
+   "battleTimestamp": "20261203T125501.000Z"
+  },
+  {
+   "battleType": "homeVillage",
+   "attack": false,
+   "armyShareCode": "h1p4e16_39-2m1p11e41_22-4p10e40_50-7p17e60_53u8x81-1x59-1x10s5x2-1x5",
+   "opponentPlayerTag": "#P0018",
+   "opponentName": "Player 18",
+   "opponentTownHallLevel": 18,
+   "stars": 2,
+   "destructionPercentage": 76,
+   "lootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 1979910
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 8992
+    },
+    {
+     "name": "Gold",
+     "amount": 1865319
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 1865319
+    },
+    {
+     "name": "Elixir",
+     "amount": 1979910
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 8992
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 42,
+   "battleTimestamp": "20261203T130807.000Z"
+  },
+  {
+   "battleType": "ranked",
+   "attack": true,
+   "armyShareCode": "h1p9e48_17-2m1p16e4_5-6p11e49_43-7p4e52_53i1x188-1x8-1x76d4x11u16x199-1x76-3x63-1x10-3x1s3x10-2x120-1x70-3x5-1x9",
+   "opponentPlayerTag": "#P0019",
+   "opponentName": "Player 19",
+   "opponentTownHallLevel": 17,
+   "stars": 3,
+   "destructionPercentage": 100,
+   "lootedResources": [
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 133,
+   "battleTimestamp": "20261203T143245.000Z"
+  },
+  {
+   "battleType": "ranked",
+   "attack": false,
+   "armyShareCode": "h0p10e14_51-1p9e17_48-2p17e24_22-7p4e53_52i1x26-1x64-1x147d1x53-1x120u5x7-3x150-9x57-1x91-1x58-2x123-5x84-6x4-1x53-2x10-2x82s4x35-5x10-1x9",
+   "opponentPlayerTag": "#P0020",
+   "opponentName": "Player 20",
+   "opponentTownHallLevel": 18,
+   "stars": 3,
+   "destructionPercentage": 100,
+   "lootedResources": [
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Gold",
+     "amount": 0
+    },
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 145,
+   "battleTimestamp": "20261203T155557.000Z"
+  },
+  {
+   "battleType": "ranked",
+   "attack": true,
+   "armyShareCode": "h1p9e48_17-2m1p16e4_5-6p11e49_43-7p4e52_53i1x188-1x8-1x76d4x11u1x76-16x199-3x63-1x10-3x1s3x10-3x5-2x120-1x9-1x70",
+   "opponentPlayerTag": "#P0021",
+   "opponentName": "Player 21",
+   "opponentTownHallLevel": 17,
+   "stars": 3,
+   "destructionPercentage": 100,
+   "lootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 0
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 113,
+   "battleTimestamp": "20261203T190717.000Z"
+  },
+  {
+   "battleType": "ranked",
+   "attack": false,
+   "armyShareCode": "h1p10e39_48-2m1p16e4_34-6p4e49_43-7p11e52_60i1x188-1x63-1x76d1x2-1x98u7x8-1x10-6x65-7x57-1x1s4x109-1x10-1x0-1x120-1x70",
+   "opponentPlayerTag": "#P0022",
+   "opponentName": "Player 22",
+   "opponentTownHallLevel": 18,
+   "stars": 1,
+   "destructionPercentage": 96,
+   "lootedResources": [
+    {
+     "name": "DarkElixir",
+     "amount": 8256
+    },
+    {
+     "name": "Elixir",
+     "amount": 820000
+    },
+    {
+     "name": "Gold",
+     "amount": 820000
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 180,
+   "battleTimestamp": "20261203T210737.000Z"
+  },
+  {
+   "battleType": "homeVillage",
+   "attack": false,
+   "armyShareCode": "h0p8e10_14-1p9e17_39-4p10e13_6-7p4e53_60u18x195s11x10",
+   "opponentPlayerTag": "#P0023",
+   "opponentName": "Player 23",
+   "opponentTownHallLevel": 18,
+   "stars": 2,
+   "destructionPercentage": 51,
+   "lootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 2061118
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 9952
+    },
+    {
+     "name": "Gold",
+     "amount": 2061118
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 2061118
+    },
+    {
+     "name": "Elixir",
+     "amount": 2061118
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 9952
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 19,
+   "battleTimestamp": "20261203T211236.000Z"
+  },
+  {
+   "battleType": "ranked",
+   "attack": true,
+   "armyShareCode": "h1p9e48_17-2m1p16e4_5-6p11e49_43-7p4e52_53i1x188-1x8-1x76d4x11u16x199-1x76-3x63-3x1-1x10s3x10-2x120-1x70-3x5-1x9",
+   "opponentPlayerTag": "#P0024",
+   "opponentName": "Player 24",
+   "opponentTownHallLevel": 18,
+   "stars": 3,
+   "destructionPercentage": 100,
+   "lootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 0
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 126,
+   "battleTimestamp": "20261204T001703.000Z"
+  },
+  {
+   "battleType": "ranked",
+   "attack": true,
+   "armyShareCode": "h1p9e48_17-2m1p16e4_5-6p11e49_43-7p4e52_53i1x188-1x8-1x76d4x11u16x199-1x76-3x63-1x10-3x1s3x10-1x9-2x120-3x5-1x70",
+   "opponentPlayerTag": "#P0025",
+   "opponentName": "Player 25",
+   "opponentTownHallLevel": 17,
+   "stars": 3,
+   "destructionPercentage": 100,
+   "lootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 0
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 125,
+   "battleTimestamp": "20261204T002028.000Z"
+  },
+  {
+   "battleType": "ranked",
+   "attack": true,
+   "armyShareCode": "h1p9e48_17-2m1p16e4_5-6p11e49_43-7p4e52_53i1x188-1x8-1x76d4x11u16x199-1x76-3x63-1x10-3x1s3x10-1x120-3x5-1x70-1x9",
+   "opponentPlayerTag": "#P0017",
+   "opponentName": "Player 17",
+   "opponentTownHallLevel": 17,
+   "stars": 3,
+   "destructionPercentage": 100,
+   "lootedResources": [
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Gold",
+     "amount": 0
+    },
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 106,
+   "battleTimestamp": "20261204T002421.000Z"
+  },
+  {
+   "battleType": "ranked",
+   "attack": true,
+   "armyShareCode": "h1p9e48_17-2m1p16e4_5-6p11e49_43-7p4e52_53i1x188-1x8-1x76d4x11u16x199-1x76-3x63-1x10-3x1s1x70-3x10-3x5-2x120",
+   "opponentPlayerTag": "#P0026",
+   "opponentName": "Player 26",
+   "opponentTownHallLevel": 18,
+   "stars": 3,
+   "destructionPercentage": 100,
+   "lootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 0
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 91,
+   "battleTimestamp": "20261204T002825.000Z"
+  },
+  {
+   "battleType": "ranked",
+   "attack": true,
+   "armyShareCode": "h1p9e48_17-2m1p16e4_5-6p11e49_43-7p4e52_53i1x188-1x8-1x76d4x11u16x199-1x76-3x63-1x10-3x1s1x70-3x10-2x120-3x5-1x9",
+   "opponentPlayerTag": "#P0027",
+   "opponentName": "Player 27",
+   "opponentTownHallLevel": 18,
+   "stars": 1,
+   "destructionPercentage": 83,
+   "lootedResources": [
+    {
+     "name": "Gold",
+     "amount": 615000
+    },
+    {
+     "name": "Elixir",
+     "amount": 615000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 8256
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Gold",
+     "amount": 0
+    },
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 135,
+   "battleTimestamp": "20261204T003340.000Z"
+  },
+  {
+   "battleType": "homeVillage",
+   "attack": false,
+   "armyShareCode": "h2m1p16e4_34-6p17e43_49-7p4e60_52u8x8-1x188-6x65-1x10s1x5-1x120",
+   "opponentPlayerTag": "#P0028",
+   "opponentName": "Player 28",
+   "opponentTownHallLevel": 18,
+   "stars": 1,
+   "destructionPercentage": 46,
+   "lootedResources": [
+    {
+     "name": "Gold",
+     "amount": 2126568
+    },
+    {
+     "name": "Elixir",
+     "amount": 2126561
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 12284
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Gold",
+     "amount": 2126568
+    },
+    {
+     "name": "Elixir",
+     "amount": 2126561
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 12284
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 2126568
+    },
+    {
+     "name": "Elixir",
+     "amount": 2126561
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 12284
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 52,
+   "battleTimestamp": "20261204T052217.000Z"
+  },
+  {
+   "battleType": "homeVillage",
+   "attack": true,
+   "armyShareCode": "h1p9e48_17-2m1p16e4_5-6p11e49_43-7p4e52_53u16x199-1x76-30x208-3x63-1x10-3x1s3x10-3x5-1x9-2x120",
+   "opponentPlayerTag": "#P0028",
+   "opponentName": "Player 28",
+   "opponentTownHallLevel": 18,
+   "stars": 3,
+   "destructionPercentage": 100,
+   "lootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 2126561
+    },
+    {
+     "name": "Gold",
+     "amount": 2126568
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 12284
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 0
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 2126568
+    },
+    {
+     "name": "Elixir",
+     "amount": 2126561
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 12284
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 116,
+   "battleTimestamp": "20261204T090020.000Z"
+  },
+  {
+   "battleType": "ranked",
+   "attack": true,
+   "armyShareCode": "h1p9e48_17-2m1p16e4_5-6p11e49_43-7p4e52_53i1x188-1x8-1x76d4x11u16x199-1x76-3x63-3x1-1x10s3x10-1x70-2x120-1x9-3x5",
+   "opponentPlayerTag": "#P0029",
+   "opponentName": "Player 29",
+   "opponentTownHallLevel": 17,
+   "stars": 2,
+   "destructionPercentage": 95,
+   "lootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 0
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 139,
+   "battleTimestamp": "20261204T110923.000Z"
+  },
+  {
+   "battleType": "ranked",
+   "attack": true,
+   "armyShareCode": "h1p9e48_17-2m1p16e4_5-6p11e49_43-7p4e52_53i1x188-1x8-1x76d4x11u16x199-1x76-3x63-1x10-3x1s3x10-1x70-1x9-2x120-3x5",
+   "opponentPlayerTag": "#P0030",
+   "opponentName": "Player 30",
+   "opponentTownHallLevel": 18,
+   "stars": 3,
+   "destructionPercentage": 100,
+   "lootedResources": [
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Gold",
+     "amount": 0
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "Elixir",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 108,
+   "battleTimestamp": "20261204T111939.000Z"
+  },
+  {
+   "battleType": "ranked",
+   "attack": true,
+   "armyShareCode": "h1p9e48_17-2m1p16e4_5-6p11e49_43-7p4e52_53i1x188-1x8-1x76d4x11u16x199-1x76-3x63-3x1-1x10s3x10-1x70-1x9-2x120-3x5",
+   "opponentPlayerTag": "#P0031",
+   "opponentName": "Player 31",
+   "opponentTownHallLevel": 17,
+   "stars": 3,
+   "destructionPercentage": 100,
+   "lootedResources": [
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 128,
+   "battleTimestamp": "20261204T130540.000Z"
+  },
+  {
+   "battleType": "homeVillage",
+   "attack": false,
+   "armyShareCode": "h0e0_1-1e2_3-4p0e6_7u14x9-30x208",
+   "opponentPlayerTag": "#P0032",
+   "opponentName": "Player 32",
+   "opponentTownHallLevel": 17,
+   "stars": 1,
+   "destructionPercentage": 46,
+   "lootedResources": [
+    {
+     "name": "Gold",
+     "amount": 2282165
+    },
+    {
+     "name": "Elixir",
+     "amount": 296945
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 11112
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Gold",
+     "amount": 0
+    },
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 2282165
+    },
+    {
+     "name": "Elixir",
+     "amount": 296945
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 11112
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 37,
+   "battleTimestamp": "20261204T132301.000Z"
+  },
+  {
+   "battleType": "ranked",
+   "attack": false,
+   "armyShareCode": "h0p10e14_32-1p3e48_39-2p16e5_24-7p4e52_60i1x135-2x10-2x57-1x58-1x110d2x5-1x70u1x58-9x132-4x7-3x28-1x3-1x5-2x109-3x57-1x123-2x10-1x1s3x120-1x9-2x98-1x17-1x109",
+   "opponentPlayerTag": "#P0033",
+   "opponentName": "Player 33",
+   "opponentTownHallLevel": 18,
+   "stars": 3,
+   "destructionPercentage": 100,
+   "lootedResources": [
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Gold",
+     "amount": 0
+    },
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 170,
+   "battleTimestamp": "20261204T140235.000Z"
+  },
+  {
+   "battleType": "ranked",
+   "attack": true,
+   "armyShareCode": "h1p9e48_17-2m1p16e4_5-6p11e49_43-7p4e52_53i1x188-1x8-1x76d4x11u16x199-1x76-3x63-1x10-3x1s3x10-1x70-2x120-1x9-3x5",
+   "opponentPlayerTag": "#P0034",
+   "opponentName": "Player 34",
+   "opponentTownHallLevel": 17,
+   "stars": 3,
+   "destructionPercentage": 100,
+   "lootedResources": [
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 100,
+   "battleTimestamp": "20261204T163532.000Z"
+  },
+  {
+   "battleType": "ranked",
+   "attack": false,
+   "armyShareCode": "h0p1e10_1-1p3e15_39-2p4e4_5-4p10e40_9i1x75-1x1-2x12-1x53-1x9d3x5-1x9u1x5-6x7-3x53-1x9-4x110-13x12s1x5-5x2",
+   "opponentPlayerTag": "#P0014",
+   "opponentName": "Player 14",
+   "opponentTownHallLevel": 18,
+   "stars": 1,
+   "destructionPercentage": 68,
+   "lootedResources": [
+    {
+     "name": "Gold",
+     "amount": 615000
+    },
+    {
+     "name": "Elixir",
+     "amount": 410000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 2594
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Gold",
+     "amount": 0
+    },
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 140,
+   "battleTimestamp": "20261204T165602.000Z"
+  },
+  {
+   "battleType": "ranked",
+   "attack": true,
+   "armyShareCode": "h1p9e48_17-2m1p16e4_5-6p11e49_43-7p4e52_53i1x188-1x8-1x76d4x11u16x199-1x76-3x63-1x10-3x1s3x10-1x9-3x5-2x120-1x70",
+   "opponentPlayerTag": "#P0035",
+   "opponentName": "Player 35",
+   "opponentTownHallLevel": 17,
+   "stars": 3,
+   "destructionPercentage": 100,
+   "lootedResources": [
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 98,
+   "battleTimestamp": "20261204T174831.000Z"
+  },
+  {
+   "battleType": "ranked",
+   "attack": true,
+   "armyShareCode": "h1p9e48_17-2m1p16e4_5-6p11e49_43-7p4e52_53i1x188-1x8-1x76d4x11u3x63-16x199-1x76-3x1-1x10s3x10-2x120-1x9-3x5",
+   "opponentPlayerTag": "#P0036",
+   "opponentName": "Player 36",
+   "opponentTownHallLevel": 17,
+   "stars": 3,
+   "destructionPercentage": 100,
+   "lootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 134,
+   "battleTimestamp": "20261204T175504.000Z"
+  },
+  {
+   "battleType": "homeVillage",
+   "attack": false,
+   "armyShareCode": "h1p8e15_48-2p9e4_24-4p4e40_13-7p10e59_60u30x208",
+   "opponentPlayerTag": "#P0037",
+   "opponentName": "Player 37",
+   "opponentTownHallLevel": 17,
+   "stars": 3,
+   "destructionPercentage": 100,
+   "lootedResources": [
+    {
+     "name": "Gold",
+     "amount": 2417056
+    },
+    {
+     "name": "Elixir",
+     "amount": 1348650
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 13578
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Gold",
+     "amount": 2417056
+    },
+    {
+     "name": "Elixir",
+     "amount": 1348650
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 13578
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 2417056
+    },
+    {
+     "name": "Elixir",
+     "amount": 1348650
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 13578
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 95,
+   "battleTimestamp": "20261204T212502.000Z"
+  },
+  {
+   "battleType": "homeVillage",
+   "attack": false,
+   "armyShareCode": "h1p8e17_20-2p17e22_34-7p4e59_56u27x208-5x132-6x59",
+   "opponentPlayerTag": "#P0038",
+   "opponentName": "Player 38",
+   "opponentTownHallLevel": 18,
+   "stars": 3,
+   "destructionPercentage": 100,
+   "lootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 1244530
+    },
+    {
+     "name": "Gold",
+     "amount": 2294855
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 14744
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 0
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 2294855
+    },
+    {
+     "name": "Elixir",
+     "amount": 1244530
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 14744
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 46,
+   "battleTimestamp": "20261205T052613.000Z"
+  },
+  {
+   "battleType": "ranked",
+   "attack": false,
+   "armyShareCode": "h0p3e14_32-1p1e17_20-2p16e24_4-7p4e59_53i1x29-3x58d1x120-1x9-1x98u1x23-1x75-1x58-5x110-5x7-4x53-1x97-2x109-1x1s3x10-2x120-1x70-2x98",
+   "opponentPlayerTag": "#P0039",
+   "opponentName": "Player 39",
+   "opponentTownHallLevel": 17,
+   "stars": 3,
+   "destructionPercentage": 100,
+   "lootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 144,
+   "battleTimestamp": "20261205T113502.000Z"
+  },
+  {
+   "battleType": "homeVillage",
+   "attack": true,
+   "armyShareCode": "h1p9e48_17-2m1p16e4_5-6p11e49_43-7p4e52_53i1x188u16x199-1x76-3x63-1x10-3x1s3x10-2x120-1x9-1x70-3x5",
+   "opponentPlayerTag": "#P0038",
+   "opponentName": "Player 38",
+   "opponentTownHallLevel": 18,
+   "stars": 2,
+   "destructionPercentage": 83,
+   "lootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 1244530
+    },
+    {
+     "name": "Gold",
+     "amount": 2294855
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 11504
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 0
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 2294855
+    },
+    {
+     "name": "Elixir",
+     "amount": 1244530
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 14744
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 145,
+   "battleTimestamp": "20261205T123435.000Z"
+  },
+  {
+   "battleType": "homeVillage",
+   "attack": true,
+   "armyShareCode": "h1p9e48_17-2m1p16e4_5-6p11e49_43-7p4e52_53i1x188-1x8u16x199-1x76-1x10-3x63-3x1s3x10-1x70-3x5-2x120",
+   "opponentPlayerTag": "#P0040",
+   "opponentName": "Player 40",
+   "opponentTownHallLevel": 18,
+   "stars": 3,
+   "destructionPercentage": 100,
+   "lootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 1637180
+    },
+    {
+     "name": "Gold",
+     "amount": 453600
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 12809
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 1637180
+    },
+    {
+     "name": "Gold",
+     "amount": 453600
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 12809
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 453600
+    },
+    {
+     "name": "Elixir",
+     "amount": 1637180
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 12809
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 104,
+   "battleTimestamp": "20261205T123815.000Z"
+  },
+  {
+   "battleType": "ranked",
+   "attack": false,
+   "armyShareCode": "h0p4e32_14-1p7e48_17-2p16e19_4-7p10e52_59i1x188-1x64-1x147d1x70-1x98u3x58-5x80-1x97-2x5-5x7-3x28-2x6-2x10-1x2s4x35-2x120-2x2-1x9",
+   "opponentPlayerTag": "#P0019",
+   "opponentName": "Player 19",
+   "opponentTownHallLevel": 17,
+   "stars": 3,
+   "destructionPercentage": 100,
+   "lootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Elixir",
+     "amount": 0
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 156,
+   "battleTimestamp": "20261205T130249.000Z"
+  },
+  {
+   "battleType": "homeVillage",
+   "attack": false,
+   "armyShareCode": "h1p9e17_48-2m1p16e4_34-6p17e49_43-7p4e60_53u2x1-1x76-8x8-6x65s2x5-1x2-1x98-5x120",
+   "opponentPlayerTag": "#P0041",
+   "opponentName": "Player 41",
+   "opponentTownHallLevel": 18,
+   "stars": 3,
+   "destructionPercentage": 100,
+   "lootedResources": [
+    {
+     "name": "DarkElixir",
+     "amount": 8489
+    },
+    {
+     "name": "Gold",
+     "amount": 2112031
+    },
+    {
+     "name": "Elixir",
+     "amount": 2017596
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 0
+    },
+    {
+     "name": "Elixir",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 2112031
+    },
+    {
+     "name": "Elixir",
+     "amount": 2017596
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 8489
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 112,
+   "battleTimestamp": "20261205T132911.000Z"
+  },
+  {
+   "battleType": "ranked",
+   "attack": false,
+   "armyShareCode": "h1p9e48_17-2m1p16e34_4-6p2e44_49-7p4e60_53i1x188-1x8-1x76d1x120-1x98-1x9u2x63-7x8-6x65-3x23-1x10s1x2-2x70-2x98-1x109",
+   "opponentPlayerTag": "#P0042",
+   "opponentName": "Player 42",
+   "opponentTownHallLevel": 18,
+   "stars": 2,
+   "destructionPercentage": 93,
+   "lootedResources": [
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "Elixir",
+     "amount": 767284
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "Elixir",
+     "amount": 767284
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 1025000
+    },
+    {
+     "name": "Elixir",
+     "amount": 1025000
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 10320
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 160,
+   "battleTimestamp": "20261205T183656.000Z"
+  },
+  {
+   "battleType": "homeVillage",
+   "attack": false,
+   "armyShareCode": "h0p11e10_14-1p3e39_17-2p16e22_24-7p4e59_57u23x195-1x135s11x10",
+   "opponentPlayerTag": "#P0043",
+   "opponentName": "Player 43",
+   "opponentTownHallLevel": 18,
+   "stars": 2,
+   "destructionPercentage": 57,
+   "lootedResources": [
+    {
+     "name": "Gold",
+     "amount": 1067483
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 7041
+    },
+    {
+     "name": "Elixir",
+     "amount": 1803906
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "Gold",
+     "amount": 0
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "Elixir",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 2091913
+    },
+    {
+     "name": "Elixir",
+     "amount": 2040752
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 8400
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 40,
+   "battleTimestamp": "20261205T213158.000Z"
+  },
+  {
+   "battleType": "homeVillage",
+   "attack": false,
+   "armyShareCode": "h1p3e20_3-2p16e19_22-4p10e13_9-7p4e52_56d1x120u14x132-2x1-5x7-2x150-1x110s6x120-1x5-1x2",
+   "opponentPlayerTag": "#P0044",
+   "opponentName": "Player 44",
+   "opponentTownHallLevel": 18,
+   "stars": 2,
+   "destructionPercentage": 59,
+   "lootedResources": [
+    {
+     "name": "DarkElixir",
+     "amount": 11666
+    },
+    {
+     "name": "Gold",
+     "amount": 2304214
+    },
+    {
+     "name": "Elixir",
+     "amount": 2253106
+    }
+   ],
+   "extraLootedResources": [
+    {
+     "name": "DarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 0
+    },
+    {
+     "name": "Elixir",
+     "amount": 0
+    }
+   ],
+   "availableLoot": [
+    {
+     "name": "Diamonds",
+     "amount": 0
+    },
+    {
+     "name": "Gold",
+     "amount": 2304214
+    },
+    {
+     "name": "Elixir",
+     "amount": 2253106
+    },
+    {
+     "name": "DarkElixir",
+     "amount": 11666
+    },
+    {
+     "name": "Gold2",
+     "amount": 0
+    },
+    {
+     "name": "Elixir2",
+     "amount": 0
+    },
+    {
+     "name": "Medals",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir",
+     "amount": 0
+    },
+    {
+     "name": "BankedDarkElixir",
+     "amount": 0
+    },
+    {
+     "name": "CapitalResource",
+     "amount": 0
+    },
+    {
+     "name": "CapitalReward",
+     "amount": 0
+    },
+    {
+     "name": "BankedGold2",
+     "amount": 0
+    },
+    {
+     "name": "BankedElixir2",
+     "amount": 0
+    },
+    {
+     "name": "SourElixir",
+     "amount": 0
+    },
+    {
+     "name": "EventTokens",
+     "amount": 0
+    },
+    {
+     "name": "CommonOre",
+     "amount": 0
+    },
+    {
+     "name": "RareOre",
+     "amount": 0
+    },
+    {
+     "name": "EpicOre",
+     "amount": 0
+    },
+    {
+     "name": "ClanEventResource",
+     "amount": 0
+    },
+    {
+     "name": "SparkyStone",
+     "amount": 0
+    },
+    {
+     "name": "Stars",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource3",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource1",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource4",
+     "amount": 0
+    },
+    {
+     "name": "CraftingResource2",
+     "amount": 0
+    },
+    {
+     "name": "CraftingCurrency",
+     "amount": 0
+    },
+    {
+     "name": "RankedPrestige",
+     "amount": 0
+    }
+   ],
+   "battleTime": 95,
+   "battleTimestamp": "20261206T053859.000Z"
+  }
+ ]
+}

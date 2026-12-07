@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Themed-icon layer, same shapes in one colour; tracks at 40 % alpha so the fills still read (1.2): ring with a 75 % arc and three progress bars, centred on (54, 54). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- ring track -->
+    <path android:pathData="M54,31A23,23 0,1 1,54,77A23,23 0,1 1,54,31" android:strokeColor="#66FFFFFF" android:strokeWidth="6" />
+    <!-- progress arc: from 12 o'clock, clockwise, 75 % -->
+    <path android:pathData="M54,31A23,23 0,1 1,54,77A23,23 0,1 1,54,31" android:strokeColor="#FFFFFF" android:strokeWidth="6"
+        android:strokeLineCap="round" android:trimPathEnd="0.75" />
+    <path android:pathData="M44.5,44h19a2.5,2.5 0,0 1,0 5h-19a2.5,2.5 0,0 1,0 -5z" android:fillColor="#66FFFFFF" />
+    <path android:pathData="M44.5,44h14a2.5,2.5 0,0 1,0 5h-14a2.5,2.5 0,0 1,0 -5z" android:fillColor="#FFFFFF" />
+    <path android:pathData="M44.5,51.5h19a2.5,2.5 0,0 1,0 5h-19a2.5,2.5 0,0 1,0 -5z" android:fillColor="#66FFFFFF" />
+    <path android:pathData="M44.5,51.5h7a2.5,2.5 0,0 1,0 5h-7a2.5,2.5 0,0 1,0 -5z" android:fillColor="#FFFFFF" />
+    <path android:pathData="M44.5,59h19a2.5,2.5 0,0 1,0 5h-19a2.5,2.5 0,0 1,0 -5z" android:fillColor="#66FFFFFF" />
+    <path android:pathData="M44.5,59h17a2.5,2.5 0,0 1,0 5h-17a2.5,2.5 0,0 1,0 -5z" android:fillColor="#FFFFFF" />
+</vector>

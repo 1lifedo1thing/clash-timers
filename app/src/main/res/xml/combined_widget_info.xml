@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.2: "Everything" (CombinedRenderer): the timer, war and ranked panels stacked, for a whole screen (4×7 on
+     the owner's phone). Shorter than about 490 dp, or without an API key, it is the timer widget alone.
+     The preview image is a screenshot test render with demo data (recorded with -Precord=true). -->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/widget_description_combined"
+    android:initialLayout="@layout/widget_preview_loading"
+    android:previewImage="@drawable/widget_preview_combined"
+    android:previewLayout="@layout/widget_preview_combined"
+    android:minWidth="250dp"
+    android:minHeight="490dp"
+    android:minResizeWidth="220dp"
+    android:minResizeHeight="180dp"
+    android:targetCellWidth="4"
+    android:targetCellHeight="7"
+    android:resizeMode="horizontal|vertical"
+    android:updatePeriodMillis="1800000"
+    android:widgetCategory="home_screen" />

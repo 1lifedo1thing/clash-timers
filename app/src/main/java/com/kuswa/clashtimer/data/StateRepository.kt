@@ -14,6 +14,9 @@ import com.kuswa.clashtimer.core.SyncLog
 import com.kuswa.clashtimer.core.SyncLogEntry
 import com.kuswa.clashtimer.core.UpgradeTimes
 import com.kuswa.clashtimer.core.UserItems
+import com.kuswa.clashtimer.core.WidgetBindings
+import com.kuswa.clashtimer.BuildConfig
+import com.kuswa.clashtimer.online.OnlineStore
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.first
@@ -46,21 +49,71 @@ class StateRepository(context: Context) {
             val (next, r) = transform(accountsOf(prefs))
             prefs[ACCOUNTS] = next.encode()
             prefs.remove(STATE) // migrated (1.0.x single state)
+            prefs[NAMES_MIGRATED] = "1" // the old global name is now stored in each account (1.2)
             result = r
         }
         @Suppress("UNCHECKED_CAST")
         return result as R
     }
 
-    /** Atomically read-modify-write the shown account's state; returns the value [transform] produced. */
-    suspend fun <R> updateState(transform: (AppState) -> Pair<AppState, R>): R = updateAccounts { accounts ->
+    /**
+     * Atomically read-modify-write one account's state ([tag]; null or unknown = the unsynced state);
+     * returns the value [transform] produced. Widget taps use the tapped widget's account.
+     */
+    suspend fun <R> updateAccount(tag: String?, transform: (AppState) -> Pair<AppState, R>): R = updateAccounts { accounts ->
         var r: R? = null
-        val next = accounts.updateCurrent { state -> transform(state).also { r = it.second }.first }
+        val next = accounts.updateTag(tag) { state -> transform(state).also { r = it.second }.first }
         @Suppress("UNCHECKED_CAST")
         next to (r as R)
     }
 
-    private fun accountsOf(prefs: Preferences): Accounts = Accounts.load(prefs[ACCOUNTS], prefs[STATE])
+    /**
+     * Stored accounts. Until the first write under 1.2, every account without a name of its own shows the
+     * old global name (1.0–1.1 had one name for the whole app); the first write stores it per account.
+     */
+    private fun accountsOf(prefs: Preferences): Accounts {
+        val accounts = Accounts.load(prefs[ACCOUNTS], prefs[STATE])
+        return if (prefs[NAMES_MIGRATED] == "1") accounts
+        else accounts.withLegacyName(AppSettings.decode(prefs[SETTINGS]).playerName)
+    }
+
+    /** Online data per account (1.2 part 3). */
+    val online: Flow<OnlineStore> = store.data.map { OnlineStore.decode(it[ONLINE]) }.distinctUntilChanged()
+
+    suspend fun currentOnline(): OnlineStore = online.first()
+
+    suspend fun updateOnline(transform: (OnlineStore) -> OnlineStore) {
+        store.edit { prefs -> prefs[ONLINE] = transform(OnlineStore.decode(prefs[ONLINE])).encode() }
+    }
+
+    /**
+     * The Clash of Clans API key: the one saved on the settings screen, else (debug builds only) the
+     * `COC_API_KEY` from local.properties. Kept apart from the settings JSON so it never shows up in a log.
+     */
+    val apiKey: Flow<String?> = store.data.map { it[API_KEY]?.takeIf(String::isNotBlank) }.distinctUntilChanged()
+
+    suspend fun savedApiKey(): String? = apiKey.first()
+
+    suspend fun setApiKey(key: String?) {
+        store.edit { prefs -> if (key.isNullOrBlank()) prefs.remove(API_KEY) else prefs[API_KEY] = key.trim() }
+    }
+
+    /** The key the client uses (saved, else the debug build's). */
+    suspend fun effectiveApiKey(): String? = savedApiKey() ?: BuildConfig.DEV_COC_API_KEY.takeIf { it.isNotBlank() }
+
+    /** For the HTTP client's key provider (called on an IO thread). */
+    fun apiKeyBlocking(): String? = kotlinx.coroutines.runBlocking { effectiveApiKey() }
+
+    /** Which account each placed widget shows (1.2). */
+    val bindings: Flow<WidgetBindings> = store.data.map { WidgetBindings.decode(it[BINDINGS]) }.distinctUntilChanged()
+
+    suspend fun currentBindings(): WidgetBindings = bindings.first()
+
+    suspend fun updateBindings(transform: (WidgetBindings) -> WidgetBindings): WidgetBindings {
+        var out = WidgetBindings()
+        store.edit { prefs -> out = transform(WidgetBindings.decode(prefs[BINDINGS])); prefs[BINDINGS] = out.encode() }
+        return out
+    }
 
     /** Appends to the on-screen sync log; never throws (it is diagnostics only). */
     suspend fun log(source: String, ok: Boolean?, message: String) {
@@ -92,6 +145,10 @@ class StateRepository(context: Context) {
         val SETTINGS = stringPreferencesKey("settings_json")
         val SYNC_LOG = stringPreferencesKey("sync_log_json")
         val USER_ITEMS = stringPreferencesKey("user_items_json")
+        val BINDINGS = stringPreferencesKey("widget_bindings_json")
+        val NAMES_MIGRATED = stringPreferencesKey("names_migrated")
+        val ONLINE = stringPreferencesKey("online_json")
+        val API_KEY = stringPreferencesKey("coc_api_key")
     }
 }
 
@@ -112,7 +169,7 @@ object Names {
 
     /** What the widget shows: bundled names with the player's own names on top. */
     suspend fun load(context: Context): NameMap =
-        get(context).withUser(StateRepository(context).currentUserItems().names)
+        get(context).withUser(StateRepository(context).currentUserItems().allNames)
 }
 
 /** Bundled `assets/upgrade_times.json` (full upgrade durations for the progress bars), loaded once. */

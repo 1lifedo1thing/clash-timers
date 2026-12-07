@@ -1,0 +1,1492 @@
+{
+ "members": [
+  {
+   "playerTag": "#P0122",
+   "playerName": "Player 122",
+   "clanTag": "#C0100",
+   "clanName": "Clan 100",
+   "leagueTrophies": 1292,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 1,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0123",
+   "playerName": "Player 123",
+   "clanTag": "#C0101",
+   "clanName": "Clan 101",
+   "leagueTrophies": 1287,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 1,
+   "defenseLoseCount": 22
+  },
+  {
+   "playerTag": "#P0124",
+   "playerName": "Player 124",
+   "clanTag": "#C0102",
+   "clanName": "Clan 102",
+   "leagueTrophies": 1257,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 1,
+   "defenseLoseCount": 22
+  },
+  {
+   "playerTag": "#P0125",
+   "playerName": "Player 125",
+   "clanTag": "#C0103",
+   "clanName": "Clan 103",
+   "leagueTrophies": 1237,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 24
+  },
+  {
+   "playerTag": "#P0126",
+   "playerName": "Player 126",
+   "clanTag": "#C0104",
+   "clanName": "Clan 104",
+   "leagueTrophies": 1236,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 24
+  },
+  {
+   "playerTag": "#P0127",
+   "playerName": "Player 127",
+   "clanTag": "#C0105",
+   "clanName": "Clan 105",
+   "leagueTrophies": 1236,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 1,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0128",
+   "playerName": "Player 128",
+   "clanTag": "#C0106",
+   "clanName": "Clan 106",
+   "leagueTrophies": 1209,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 1,
+   "defenseLoseCount": 22
+  },
+  {
+   "playerTag": "#P0129",
+   "playerName": "Player 129",
+   "clanTag": "#C0107",
+   "clanName": "Clan 107",
+   "leagueTrophies": 1191,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 2,
+   "defenseLoseCount": 21
+  },
+  {
+   "playerTag": "#P0130",
+   "playerName": "Player 130",
+   "clanTag": "#C0108",
+   "clanName": "Clan 108",
+   "leagueTrophies": 1185,
+   "attackWinCount": 23,
+   "attackLoseCount": 1,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0131",
+   "playerName": "Player 131",
+   "clanTag": "#C0109",
+   "clanName": "Clan 109",
+   "leagueTrophies": 1172,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 1,
+   "defenseLoseCount": 22
+  },
+  {
+   "playerTag": "#P0132",
+   "playerName": "Player 132",
+   "clanTag": "#C0110",
+   "clanName": "Clan 110",
+   "leagueTrophies": 1162,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 24
+  },
+  {
+   "playerTag": "#P0133",
+   "playerName": "Player 133",
+   "clanTag": "#C0111",
+   "clanName": "Clan 111",
+   "leagueTrophies": 1155,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 1,
+   "defenseLoseCount": 22
+  },
+  {
+   "playerTag": "#P0134",
+   "playerName": "Player 134",
+   "clanTag": "#C0112",
+   "clanName": "Clan 112",
+   "leagueTrophies": 1144,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 24
+  },
+  {
+   "playerTag": "#P0135",
+   "playerName": "Player 135",
+   "clanTag": "#C0113",
+   "clanName": "Clan 113",
+   "leagueTrophies": 1142,
+   "attackWinCount": 23,
+   "attackLoseCount": 1,
+   "defenseWinCount": 1,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0136",
+   "playerName": "Player 136",
+   "clanTag": "#C0114",
+   "clanName": "Clan 114",
+   "leagueTrophies": 1139,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0137",
+   "playerName": "Player 137",
+   "clanTag": "#C0115",
+   "clanName": "Clan 115",
+   "leagueTrophies": 1136,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 1,
+   "defenseLoseCount": 22
+  },
+  {
+   "playerTag": "#P0138",
+   "playerName": "Player 138",
+   "clanTag": "#C0116",
+   "clanName": "Clan 116",
+   "leagueTrophies": 1131,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 24
+  },
+  {
+   "playerTag": "#P0139",
+   "playerName": "Player 139",
+   "clanTag": "#C0117",
+   "clanName": "Clan 117",
+   "leagueTrophies": 1122,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 1,
+   "defenseLoseCount": 22
+  },
+  {
+   "playerTag": "#P0140",
+   "playerName": "Player 140",
+   "clanTag": "#C0118",
+   "clanName": "Clan 118",
+   "leagueTrophies": 1116,
+   "attackWinCount": 22,
+   "attackLoseCount": 2,
+   "defenseWinCount": 1,
+   "defenseLoseCount": 22
+  },
+  {
+   "playerTag": "#P0141",
+   "playerName": "Player 141",
+   "clanTag": "#C0119",
+   "clanName": "Clan 119",
+   "leagueTrophies": 1115,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0142",
+   "playerName": "Player 142",
+   "clanTag": "#C0120",
+   "clanName": "Clan 120",
+   "leagueTrophies": 1114,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0143",
+   "playerName": "Player 143",
+   "clanTag": "#C0121",
+   "clanName": "Clan 121",
+   "leagueTrophies": 1092,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0144",
+   "playerName": "Player 144",
+   "clanTag": "#C0122",
+   "clanName": "Clan 122",
+   "leagueTrophies": 1077,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 24
+  },
+  {
+   "playerTag": "#P0145",
+   "playerName": "Player 145",
+   "clanTag": "#C0123",
+   "clanName": "Clan 123",
+   "leagueTrophies": 1066,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0146",
+   "playerName": "Player 146",
+   "clanTag": "#C0117",
+   "clanName": "Clan 117",
+   "leagueTrophies": 1065,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0147",
+   "playerName": "Player 147",
+   "clanTag": "#C0124",
+   "clanName": "Clan 124",
+   "leagueTrophies": 1056,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0148",
+   "playerName": "Player 148",
+   "clanTag": "#C0125",
+   "clanName": "Clan 125",
+   "leagueTrophies": 1056,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0149",
+   "playerName": "Player 149",
+   "clanTag": "#C0126",
+   "clanName": "Clan 126",
+   "leagueTrophies": 1050,
+   "attackWinCount": 19,
+   "attackLoseCount": 0,
+   "defenseWinCount": 1,
+   "defenseLoseCount": 22
+  },
+  {
+   "playerTag": "#P0150",
+   "playerName": "Player 150",
+   "clanTag": "#C0127",
+   "clanName": "Clan 127",
+   "leagueTrophies": 1048,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 24
+  },
+  {
+   "playerTag": "#P0151",
+   "playerName": "Player 151",
+   "clanTag": "#C0128",
+   "clanName": "Clan 128",
+   "leagueTrophies": 1045,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 1,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0152",
+   "playerName": "Player 152",
+   "clanTag": "#C0129",
+   "clanName": "Clan 129",
+   "leagueTrophies": 1040,
+   "attackWinCount": 23,
+   "attackLoseCount": 0,
+   "defenseWinCount": 1,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0153",
+   "playerName": "Player 153",
+   "clanTag": "#C0130",
+   "clanName": "Clan 130",
+   "leagueTrophies": 1035,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 1,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0154",
+   "playerName": "Player 154",
+   "clanTag": "#C0131",
+   "clanName": "Clan 131",
+   "leagueTrophies": 1029,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0155",
+   "playerName": "Player 155",
+   "clanTag": "#C0132",
+   "clanName": "Clan 132",
+   "leagueTrophies": 1029,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0156",
+   "playerName": "Player 156",
+   "clanTag": "#C0133",
+   "clanName": "Clan 133",
+   "leagueTrophies": 1028,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0157",
+   "playerName": "Player 157",
+   "clanTag": "#C0134",
+   "clanName": "Clan 134",
+   "leagueTrophies": 1019,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 24
+  },
+  {
+   "playerTag": "#P0158",
+   "playerName": "Player 158",
+   "clanTag": "#C0135",
+   "clanName": "Clan 135",
+   "leagueTrophies": 1011,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 24
+  },
+  {
+   "playerTag": "#P0159",
+   "playerName": "Player 159",
+   "clanTag": "#C0136",
+   "clanName": "Clan 136",
+   "leagueTrophies": 1005,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0160",
+   "playerName": "Player 160",
+   "clanTag": "#C0137",
+   "clanName": "Clan 137",
+   "leagueTrophies": 1001,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 1,
+   "defenseLoseCount": 22
+  },
+  {
+   "playerTag": "#P0161",
+   "playerName": "Player 161",
+   "clanTag": "#C0138",
+   "clanName": "Clan 138",
+   "leagueTrophies": 997,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 24
+  },
+  {
+   "playerTag": "#P0162",
+   "playerName": "Player 162",
+   "clanTag": "#C0139",
+   "clanName": "Clan 139",
+   "leagueTrophies": 988,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 2,
+   "defenseLoseCount": 21
+  },
+  {
+   "playerTag": "#P0163",
+   "playerName": "Player 163",
+   "clanTag": "#C0140",
+   "clanName": "Clan 140",
+   "leagueTrophies": 986,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0164",
+   "playerName": "Player 164",
+   "clanTag": "#C0141",
+   "clanName": "Clan 141",
+   "leagueTrophies": 986,
+   "attackWinCount": 23,
+   "attackLoseCount": 1,
+   "defenseWinCount": 1,
+   "defenseLoseCount": 22
+  },
+  {
+   "playerTag": "#P0165",
+   "playerName": "Player 165",
+   "clanTag": "#C0142",
+   "clanName": "Clan 142",
+   "leagueTrophies": 979,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0166",
+   "playerName": "Player 166",
+   "clanTag": "#C0143",
+   "clanName": "Clan 143",
+   "leagueTrophies": 973,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0167",
+   "playerName": "Player 167",
+   "clanTag": "#C0144",
+   "clanName": "Clan 144",
+   "leagueTrophies": 969,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0168",
+   "playerName": "Player 168",
+   "clanTag": "#C0145",
+   "clanName": "Clan 145",
+   "leagueTrophies": 968,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0169",
+   "playerName": "Player 169",
+   "clanTag": "#C0146",
+   "clanName": "Clan 146",
+   "leagueTrophies": 968,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0170",
+   "playerName": "Player 170",
+   "clanTag": "#C0147",
+   "clanName": "Clan 147",
+   "leagueTrophies": 963,
+   "attackWinCount": 23,
+   "attackLoseCount": 1,
+   "defenseWinCount": 1,
+   "defenseLoseCount": 22
+  },
+  {
+   "playerTag": "#P0171",
+   "playerName": "Player 171",
+   "clanTag": "#C0148",
+   "clanName": "Clan 148",
+   "leagueTrophies": 952,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 24
+  },
+  {
+   "playerTag": "#P0172",
+   "playerName": "Player 172",
+   "clanTag": "#C0149",
+   "clanName": "Clan 149",
+   "leagueTrophies": 946,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 24
+  },
+  {
+   "playerTag": "#P0173",
+   "playerName": "Player 173",
+   "clanTag": "#C0150",
+   "clanName": "Clan 150",
+   "leagueTrophies": 943,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 1,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0174",
+   "playerName": "Player 174",
+   "clanTag": "#C0151",
+   "clanName": "Clan 151",
+   "leagueTrophies": 941,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 24
+  },
+  {
+   "playerTag": "#P0175",
+   "playerName": "Player 175",
+   "clanTag": "#C0152",
+   "clanName": "Clan 152",
+   "leagueTrophies": 940,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0176",
+   "playerName": "Player 176",
+   "clanTag": "#C0153",
+   "clanName": "Clan 153",
+   "leagueTrophies": 937,
+   "attackWinCount": 23,
+   "attackLoseCount": 1,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0177",
+   "playerName": "Player 177",
+   "clanTag": "#C0154",
+   "clanName": "Clan 154",
+   "leagueTrophies": 937,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0178",
+   "playerName": "Player 178",
+   "clanTag": "#C0155",
+   "clanName": "Clan 155",
+   "leagueTrophies": 932,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0179",
+   "playerName": "Player 179",
+   "clanTag": "#C0156",
+   "clanName": "Clan 156",
+   "leagueTrophies": 926,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0180",
+   "playerName": "Player 180",
+   "clanTag": "#C0157",
+   "clanName": "Clan 157",
+   "leagueTrophies": 916,
+   "attackWinCount": 23,
+   "attackLoseCount": 1,
+   "defenseWinCount": 1,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0181",
+   "playerName": "Player 181",
+   "clanTag": "#C0158",
+   "clanName": "Clan 158",
+   "leagueTrophies": 914,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 24
+  },
+  {
+   "playerTag": "#P0182",
+   "playerName": "Player 182",
+   "clanTag": "#C0159",
+   "clanName": "Clan 159",
+   "leagueTrophies": 913,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 1,
+   "defenseLoseCount": 22
+  },
+  {
+   "playerTag": "#P0183",
+   "playerName": "Player 183",
+   "clanTag": "#C0160",
+   "clanName": "Clan 160",
+   "leagueTrophies": 908,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0184",
+   "playerName": "Player 184",
+   "clanTag": "#C0161",
+   "clanName": "Clan 161",
+   "leagueTrophies": 904,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 24
+  },
+  {
+   "playerTag": "#P0185",
+   "playerName": "Player 185",
+   "clanTag": "#C0162",
+   "clanName": "Clan 162",
+   "leagueTrophies": 901,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 24
+  },
+  {
+   "playerTag": "#P0186",
+   "playerName": "Player 186",
+   "clanTag": "#C0163",
+   "clanName": "Clan 163",
+   "leagueTrophies": 897,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 1,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0187",
+   "playerName": "Player 187",
+   "clanTag": "#C0164",
+   "clanName": "Clan 164",
+   "leagueTrophies": 883,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 24
+  },
+  {
+   "playerTag": "#P0188",
+   "playerName": "Player 188",
+   "clanTag": "#C0165",
+   "clanName": "Clan 165",
+   "leagueTrophies": 879,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0189",
+   "playerName": "Player 189",
+   "clanTag": "#C0166",
+   "clanName": "Clan 166",
+   "leagueTrophies": 871,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 24
+  },
+  {
+   "playerTag": "#P0190",
+   "playerName": "Player 190",
+   "clanTag": "#C0167",
+   "clanName": "Clan 167",
+   "leagueTrophies": 871,
+   "attackWinCount": 23,
+   "attackLoseCount": 1,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 24
+  },
+  {
+   "playerTag": "#P0191",
+   "playerName": "Player 191",
+   "clanTag": "#C0168",
+   "clanName": "Clan 168",
+   "leagueTrophies": 864,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 24
+  },
+  {
+   "playerTag": "#P0192",
+   "playerName": "Player 192",
+   "clanTag": "#C0169",
+   "clanName": "Clan 169",
+   "leagueTrophies": 860,
+   "attackWinCount": 23,
+   "attackLoseCount": 1,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 24
+  },
+  {
+   "playerTag": "#P0193",
+   "playerName": "Player 193",
+   "clanTag": "#C0170",
+   "clanName": "Clan 170",
+   "leagueTrophies": 855,
+   "attackWinCount": 23,
+   "attackLoseCount": 1,
+   "defenseWinCount": 1,
+   "defenseLoseCount": 22
+  },
+  {
+   "playerTag": "#P0194",
+   "playerName": "Player 194",
+   "clanTag": "#C0171",
+   "clanName": "Clan 171",
+   "leagueTrophies": 852,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0195",
+   "playerName": "Player 195",
+   "clanTag": "#C0172",
+   "clanName": "Clan 172",
+   "leagueTrophies": 852,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 1,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0196",
+   "playerName": "Player 196",
+   "clanTag": "#C0173",
+   "clanName": "Clan 173",
+   "leagueTrophies": 852,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 24
+  },
+  {
+   "playerTag": "#P0197",
+   "playerName": "Player 197",
+   "clanTag": "#C0174",
+   "clanName": "Clan 174",
+   "leagueTrophies": 850,
+   "attackWinCount": 17,
+   "attackLoseCount": 0,
+   "defenseWinCount": 1,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0198",
+   "playerName": "Player 198",
+   "clanTag": "#C0175",
+   "clanName": "Clan 175",
+   "leagueTrophies": 835,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0199",
+   "playerName": "Player 199",
+   "clanTag": "#C0176",
+   "clanName": "Clan 176",
+   "leagueTrophies": 835,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 1,
+   "defenseLoseCount": 22
+  },
+  {
+   "playerTag": "#P0200",
+   "playerName": "Player 200",
+   "clanTag": "#C0177",
+   "clanName": "Clan 177",
+   "leagueTrophies": 832,
+   "attackWinCount": 17,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0201",
+   "playerName": "Player 201",
+   "clanTag": "#C0178",
+   "clanName": "Clan 178",
+   "leagueTrophies": 819,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0202",
+   "playerName": "Player 202",
+   "clanTag": "#C0179",
+   "clanName": "Clan 179",
+   "leagueTrophies": 814,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0203",
+   "playerName": "Player 203",
+   "clanTag": "#C0180",
+   "clanName": "Clan 180",
+   "leagueTrophies": 813,
+   "attackWinCount": 23,
+   "attackLoseCount": 1,
+   "defenseWinCount": 1,
+   "defenseLoseCount": 22
+  },
+  {
+   "playerTag": "#P0204",
+   "playerName": "Player 204",
+   "clanTag": "#C0181",
+   "clanName": "Clan 181",
+   "leagueTrophies": 804,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 2,
+   "defenseLoseCount": 21
+  },
+  {
+   "playerTag": "#P0205",
+   "playerName": "Player 205",
+   "clanTag": "#C0182",
+   "clanName": "Clan 182",
+   "leagueTrophies": 803,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 24
+  },
+  {
+   "playerTag": "#P0206",
+   "playerName": "Player 206",
+   "clanTag": "#C0183",
+   "clanName": "Clan 183",
+   "leagueTrophies": 801,
+   "attackWinCount": 22,
+   "attackLoseCount": 0,
+   "defenseWinCount": 1,
+   "defenseLoseCount": 22
+  },
+  {
+   "playerTag": "#P0207",
+   "playerName": "Player 207",
+   "clanTag": "#C0184",
+   "clanName": "Clan 184",
+   "leagueTrophies": 790,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 24
+  },
+  {
+   "playerTag": "#P0208",
+   "playerName": "Player 208",
+   "clanTag": "#C0185",
+   "clanName": "Clan 185",
+   "leagueTrophies": 764,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0209",
+   "playerName": "Player 209",
+   "clanTag": "#C0186",
+   "clanName": "Clan 186",
+   "leagueTrophies": 756,
+   "attackWinCount": 23,
+   "attackLoseCount": 1,
+   "defenseWinCount": 1,
+   "defenseLoseCount": 22
+  },
+  {
+   "playerTag": "#P0210",
+   "playerName": "Player 210",
+   "clanTag": "#C0187",
+   "clanName": "Clan 187",
+   "leagueTrophies": 728,
+   "attackWinCount": 23,
+   "attackLoseCount": 1,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#TEST007",
+   "playerName": "Kuswa",
+   "clanTag": "#C0001",
+   "clanName": "Clan 1",
+   "leagueTrophies": 727,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 24
+  },
+  {
+   "playerTag": "#P0211",
+   "playerName": "Player 211",
+   "clanTag": "#C0188",
+   "clanName": "Clan 188",
+   "leagueTrophies": 727,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0212",
+   "playerName": "Player 212",
+   "clanTag": "#C0189",
+   "clanName": "Clan 189",
+   "leagueTrophies": 708,
+   "attackWinCount": 22,
+   "attackLoseCount": 2,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 24
+  },
+  {
+   "playerTag": "#P0213",
+   "playerName": "Player 213",
+   "clanTag": "#C0190",
+   "clanName": "Clan 190",
+   "leagueTrophies": 672,
+   "attackWinCount": 15,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 24
+  },
+  {
+   "playerTag": "#P0214",
+   "playerName": "Player 214",
+   "clanTag": "#C0191",
+   "clanName": "Clan 191",
+   "leagueTrophies": 668,
+   "attackWinCount": 22,
+   "attackLoseCount": 2,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 24
+  },
+  {
+   "playerTag": "#P0215",
+   "playerName": "Player 215",
+   "clanTag": "#C0192",
+   "clanName": "Clan 192",
+   "leagueTrophies": 630,
+   "attackWinCount": 23,
+   "attackLoseCount": 1,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0216",
+   "playerName": "Player 216",
+   "clanTag": "#C0193",
+   "clanName": "Clan 193",
+   "leagueTrophies": 566,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0217",
+   "playerName": "Player 217",
+   "clanTag": null,
+   "clanName": null,
+   "leagueTrophies": 515,
+   "attackWinCount": 24,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 24
+  },
+  {
+   "playerTag": "#P0218",
+   "playerName": "Player 218",
+   "clanTag": "#C0194",
+   "clanName": "Clan 194",
+   "leagueTrophies": 412,
+   "attackWinCount": 13,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 23
+  },
+  {
+   "playerTag": "#P0219",
+   "playerName": "Player 219",
+   "clanTag": "#C0195",
+   "clanName": "Clan 195",
+   "leagueTrophies": 362,
+   "attackWinCount": 8,
+   "attackLoseCount": 16,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 24
+  },
+  {
+   "playerTag": "#P0220",
+   "playerName": "Player 220",
+   "clanTag": "#C0196",
+   "clanName": "Clan 196",
+   "leagueTrophies": 358,
+   "attackWinCount": 8,
+   "attackLoseCount": 0,
+   "defenseWinCount": 0,
+   "defenseLoseCount": 24
+  }
+ ],
+ "attackLogs": [
+  {
+   "opponentPlayerTag": "#P0122",
+   "opponentName": "Player 122",
+   "stars": 2,
+   "destructionPercentage": 51,
+   "trophies": 16,
+   "creationTime": "2026-11-17T21:24:02Z"
+  },
+  {
+   "opponentPlayerTag": "#P0178",
+   "opponentName": "Player 178",
+   "stars": 1,
+   "destructionPercentage": 89,
+   "trophies": 14,
+   "creationTime": "2026-11-17T21:27:19Z"
+  },
+  {
+   "opponentPlayerTag": "#P0187",
+   "opponentName": "Player 187",
+   "stars": 3,
+   "destructionPercentage": 100,
+   "trophies": 40,
+   "creationTime": "2026-11-17T21:30:27Z"
+  },
+  {
+   "opponentPlayerTag": "#P0139",
+   "opponentName": "Player 139",
+   "stars": 1,
+   "destructionPercentage": 91,
+   "trophies": 15,
+   "creationTime": "2026-11-17T21:33:58Z"
+  },
+  {
+   "opponentPlayerTag": "#P0170",
+   "opponentName": "Player 170",
+   "stars": 2,
+   "destructionPercentage": 92,
+   "trophies": 30,
+   "creationTime": "2026-11-17T21:37:16Z"
+  },
+  {
+   "opponentPlayerTag": "#P0125",
+   "opponentName": "Player 125",
+   "stars": 2,
+   "destructionPercentage": 85,
+   "trophies": 27,
+   "creationTime": "2026-11-18T10:25:17Z"
+  },
+  {
+   "opponentPlayerTag": "#P0205",
+   "opponentName": "Player 205",
+   "stars": 2,
+   "destructionPercentage": 99,
+   "trophies": 32,
+   "creationTime": "2026-11-18T14:19:36Z"
+  },
+  {
+   "opponentPlayerTag": "#P0204",
+   "opponentName": "Player 204",
+   "stars": 1,
+   "destructionPercentage": 82,
+   "trophies": 14,
+   "creationTime": "2026-11-18T14:24:04Z"
+  },
+  {
+   "opponentPlayerTag": "#P0180",
+   "opponentName": "Player 180",
+   "stars": 2,
+   "destructionPercentage": 75,
+   "trophies": 24,
+   "creationTime": "2026-11-18T14:33:35Z"
+  },
+  {
+   "opponentPlayerTag": "#P0157",
+   "opponentName": "Player 157",
+   "stars": 3,
+   "destructionPercentage": 100,
+   "trophies": 40,
+   "creationTime": "2026-11-19T14:25:45Z"
+  },
+  {
+   "opponentPlayerTag": "#P0208",
+   "opponentName": "Player 208",
+   "stars": 2,
+   "destructionPercentage": 87,
+   "trophies": 28,
+   "creationTime": "2026-11-19T18:03:19Z"
+  },
+  {
+   "opponentPlayerTag": "#P0192",
+   "opponentName": "Player 192",
+   "stars": 2,
+   "destructionPercentage": 92,
+   "trophies": 30,
+   "creationTime": "2026-11-19T18:43:20Z"
+  },
+  {
+   "opponentPlayerTag": "#P0212",
+   "opponentName": "Player 212",
+   "stars": 1,
+   "destructionPercentage": 94,
+   "trophies": 15,
+   "creationTime": "2026-11-19T22:06:01Z"
+  },
+  {
+   "opponentPlayerTag": "#P0218",
+   "opponentName": "Player 218",
+   "stars": 3,
+   "destructionPercentage": 100,
+   "trophies": 40,
+   "creationTime": "2026-11-20T08:51:16Z"
+  },
+  {
+   "opponentPlayerTag": "#P0153",
+   "opponentName": "Player 153",
+   "stars": 2,
+   "destructionPercentage": 84,
+   "trophies": 27,
+   "creationTime": "2026-11-20T09:09:04Z"
+  },
+  {
+   "opponentPlayerTag": "#P0206",
+   "opponentName": "Player 206",
+   "stars": 1,
+   "destructionPercentage": 75,
+   "trophies": 13,
+   "creationTime": "2026-11-20T09:18:33Z"
+  },
+  {
+   "opponentPlayerTag": "#P0133",
+   "opponentName": "Player 133",
+   "stars": 2,
+   "destructionPercentage": 85,
+   "trophies": 27,
+   "creationTime": "2026-11-20T09:25:25Z"
+  },
+  {
+   "opponentPlayerTag": "#P0147",
+   "opponentName": "Player 147",
+   "stars": 2,
+   "destructionPercentage": 88,
+   "trophies": 28,
+   "creationTime": "2026-11-20T09:29:33Z"
+  },
+  {
+   "opponentPlayerTag": "#P0214",
+   "opponentName": "Player 214",
+   "stars": 2,
+   "destructionPercentage": 73,
+   "trophies": 23,
+   "creationTime": "2026-11-20T10:53:32Z"
+  },
+  {
+   "opponentPlayerTag": "#P0150",
+   "opponentName": "Player 150",
+   "stars": 2,
+   "destructionPercentage": 91,
+   "trophies": 29,
+   "creationTime": "2026-11-20T10:56:39Z"
+  },
+  {
+   "opponentPlayerTag": "#P0167",
+   "opponentName": "Player 167",
+   "stars": 2,
+   "destructionPercentage": 81,
+   "trophies": 26,
+   "creationTime": "2026-11-20T11:00:10Z"
+  },
+  {
+   "opponentPlayerTag": "#P0171",
+   "opponentName": "Player 171",
+   "stars": 1,
+   "destructionPercentage": 88,
+   "trophies": 14,
+   "creationTime": "2026-11-20T11:05:31Z"
+  },
+  {
+   "opponentPlayerTag": "#P0142",
+   "opponentName": "Player 142",
+   "stars": 2,
+   "destructionPercentage": 85,
+   "trophies": 27,
+   "creationTime": "2026-11-20T11:13:03Z"
+  },
+  {
+   "opponentPlayerTag": "#P0185",
+   "opponentName": "Player 185",
+   "stars": 2,
+   "destructionPercentage": 97,
+   "trophies": 31,
+   "creationTime": "2026-11-20T13:51:27Z"
+  }
+ ],
+ "defenseLogs": [
+  {
+   "opponentPlayerTag": "#P0178",
+   "opponentName": "Player 178",
+   "stars": 3,
+   "destructionPercentage": 100,
+   "trophies": 0,
+   "creationTime": "2026-11-17T16:22:56Z"
+  },
+  {
+   "opponentPlayerTag": "#P0202",
+   "opponentName": "Player 202",
+   "stars": 1,
+   "destructionPercentage": 90,
+   "trophies": 26,
+   "creationTime": "2026-11-17T16:59:45Z"
+  },
+  {
+   "opponentPlayerTag": "#P0180",
+   "opponentName": "Player 180",
+   "stars": 3,
+   "destructionPercentage": 100,
+   "trophies": 0,
+   "creationTime": "2026-11-17T17:41:34Z"
+  },
+  {
+   "opponentPlayerTag": "#P0214",
+   "opponentName": "Player 214",
+   "stars": 3,
+   "destructionPercentage": 100,
+   "trophies": 0,
+   "creationTime": "2026-11-17T19:18:15Z"
+  },
+  {
+   "opponentPlayerTag": "#P0196",
+   "opponentName": "Player 196",
+   "stars": 2,
+   "destructionPercentage": 79,
+   "trophies": 15,
+   "creationTime": "2026-11-17T20:41:28Z"
+  },
+  {
+   "opponentPlayerTag": "#P0132",
+   "opponentName": "Player 132",
+   "stars": 3,
+   "destructionPercentage": 100,
+   "trophies": 0,
+   "creationTime": "2026-11-18T00:58:45Z"
+  },
+  {
+   "opponentPlayerTag": "#P0129",
+   "opponentName": "Player 129",
+   "stars": 3,
+   "destructionPercentage": 100,
+   "trophies": 0,
+   "creationTime": "2026-11-18T05:43:31Z"
+  },
+  {
+   "opponentPlayerTag": "#P0135",
+   "opponentName": "Player 135",
+   "stars": 3,
+   "destructionPercentage": 100,
+   "trophies": 0,
+   "creationTime": "2026-11-18T06:31:57Z"
+  },
+  {
+   "opponentPlayerTag": "#P0140",
+   "opponentName": "Player 140",
+   "stars": 3,
+   "destructionPercentage": 100,
+   "trophies": 0,
+   "creationTime": "2026-11-18T10:35:30Z"
+  },
+  {
+   "opponentPlayerTag": "#P0142",
+   "opponentName": "Player 142",
+   "stars": 3,
+   "destructionPercentage": 100,
+   "trophies": 0,
+   "creationTime": "2026-11-18T15:51:47Z"
+  },
+  {
+   "opponentPlayerTag": "#P0218",
+   "opponentName": "Player 218",
+   "stars": 2,
+   "destructionPercentage": 95,
+   "trophies": 9,
+   "creationTime": "2026-11-18T20:27:13Z"
+  },
+  {
+   "opponentPlayerTag": "#P0133",
+   "opponentName": "Player 133",
+   "stars": 3,
+   "destructionPercentage": 100,
+   "trophies": 0,
+   "creationTime": "2026-11-18T23:30:17Z"
+  },
+  {
+   "opponentPlayerTag": "#P0151",
+   "opponentName": "Player 151",
+   "stars": 3,
+   "destructionPercentage": 100,
+   "trophies": 0,
+   "creationTime": "2026-11-19T07:58:11Z"
+  },
+  {
+   "opponentPlayerTag": "#P0163",
+   "opponentName": "Player 163",
+   "stars": 3,
+   "destructionPercentage": 100,
+   "trophies": 0,
+   "creationTime": "2026-11-19T10:36:08Z"
+  },
+  {
+   "opponentPlayerTag": "#P0124",
+   "opponentName": "Player 124",
+   "stars": 2,
+   "destructionPercentage": 97,
+   "trophies": 9,
+   "creationTime": "2026-11-19T21:12:30Z"
+  },
+  {
+   "opponentPlayerTag": "#P0191",
+   "opponentName": "Player 191",
+   "stars": 2,
+   "destructionPercentage": 53,
+   "trophies": 23,
+   "creationTime": "2026-11-20T03:25:40Z"
+  },
+  {
+   "opponentPlayerTag": "#P0172",
+   "opponentName": "Player 172",
+   "stars": 3,
+   "destructionPercentage": 100,
+   "trophies": 0,
+   "creationTime": "2026-11-20T08:33:26Z"
+  },
+  {
+   "opponentPlayerTag": "#P0160",
+   "opponentName": "Player 160",
+   "stars": 3,
+   "destructionPercentage": 100,
+   "trophies": 0,
+   "creationTime": "2026-11-20T15:50:20Z"
+  },
+  {
+   "opponentPlayerTag": "#P0165",
+   "opponentName": "Player 165",
+   "stars": 3,
+   "destructionPercentage": 100,
+   "trophies": 0,
+   "creationTime": "2026-11-20T20:18:16Z"
+  },
+  {
+   "opponentPlayerTag": "#P0187",
+   "opponentName": "Player 187",
+   "stars": 2,
+   "destructionPercentage": 74,
+   "trophies": 16,
+   "creationTime": "2026-11-21T00:29:52Z"
+  },
+  {
+   "opponentPlayerTag": "#P0134",
+   "opponentName": "Player 134",
+   "stars": 3,
+   "destructionPercentage": 100,
+   "trophies": 0,
+   "creationTime": "2026-11-21T23:10:03Z"
+  },
+  {
+   "opponentPlayerTag": "#P0149",
+   "opponentName": "Player 149",
+   "stars": 2,
+   "destructionPercentage": 91,
+   "trophies": 11,
+   "creationTime": "2026-11-22T14:33:40Z"
+  },
+  {
+   "opponentPlayerTag": "#P0164",
+   "opponentName": "Player 164",
+   "stars": 2,
+   "destructionPercentage": 98,
+   "trophies": 8,
+   "creationTime": "2026-11-22T18:40:49Z"
+  },
+  {
+   "opponentPlayerTag": "#P0122",
+   "opponentName": "Player 122",
+   "stars": 3,
+   "destructionPercentage": 100,
+   "trophies": 0,
+   "creationTime": "2026-11-23T04:26:57Z"
+  }
+ ]
+}

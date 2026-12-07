@@ -1,58 +1,43 @@
 package com.kuswa.clashtimer.ui.theme
 
-import android.app.Activity
-import android.os.Build
-import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.darkColorScheme
-import androidx.compose.material3.dynamicDarkColorScheme
-import androidx.compose.material3.dynamicLightColorScheme
-import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.platform.LocalContext
 
-private val DarkColorScheme = darkColorScheme(
-    primary = Purple80,
-    secondary = PurpleGrey80,
-    tertiary = Pink80
-)
-
-private val LightColorScheme = lightColorScheme(
-    primary = Purple40,
-    secondary = PurpleGrey40,
-    tertiary = Pink40
-
-    /* Other default colors to override
-    background = Color(0xFFFFFBFE),
-    surface = Color(0xFFFFFBFE),
-    onPrimary = Color.White,
-    onSecondary = Color.White,
-    onTertiary = Color.White,
-    onBackground = Color(0xFF1C1B1F),
-    onSurface = Color(0xFF1C1B1F),
-    */
+/**
+ * One fixed dark wood theme (1.2), no dynamic colour: the app looks like the widget on every phone.
+ * Material parts that are still used as they are (text fields, sliders, radio buttons, dialogs,
+ * menus, the snackbar) take these colours.
+ */
+private val WoodScheme = darkColorScheme(
+    primary = Wood.Gold,
+    onPrimary = Wood.GoldInk,
+    primaryContainer = Wood.GoldLo,
+    onPrimaryContainer = Wood.GoldInk,
+    secondary = Wood.GreenHi,
+    onSecondary = Wood.GreenEdge,
+    tertiary = Wood.Idle,
+    background = Wood.BgLo,
+    onBackground = Wood.Text,
+    surface = Wood.Lo,
+    onSurface = Wood.Text,
+    surfaceVariant = Wood.Well,
+    onSurfaceVariant = Wood.Sub,
+    surfaceContainerLowest = Wood.BgLo,
+    surfaceContainerLow = Wood.Edge,
+    surfaceContainer = Wood.Button,
+    surfaceContainerHigh = Wood.Lo,
+    surfaceContainerHighest = Wood.Mid,
+    outline = Wood.Dim,
+    outlineVariant = Wood.Edge,
+    error = Wood.Error,
+    onError = Wood.Snack,
+    inverseSurface = Wood.Snack,
+    inverseOnSurface = Wood.Text,
+    inversePrimary = Wood.Gold,
 )
 
 @Composable
-fun ClashTimerTheme(
-    darkTheme: Boolean = isSystemInDarkTheme(),
-    // Dynamic color is available on Android 12+
-    dynamicColor: Boolean = true,
-    content: @Composable () -> Unit
-) {
-    val colorScheme = when {
-        dynamicColor && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S -> {
-            val context = LocalContext.current
-            if (darkTheme) dynamicDarkColorScheme(context) else dynamicLightColorScheme(context)
-        }
-
-        darkTheme -> DarkColorScheme
-        else -> LightColorScheme
-    }
-
-    MaterialTheme(
-        colorScheme = colorScheme,
-        typography = Typography,
-        content = content
-    )
+fun ClashTimerTheme(content: @Composable () -> Unit) {
+    MaterialTheme(colorScheme = WoodScheme, typography = Typography, content = content)
 }

@@ -46,4 +46,11 @@ class ReceiverTest {
         assertTrue(codes.all { it >= 1000 }) // clear of the alarms (1, 2) and the Sync intent (0)
         assertEquals(codes, taps.map { (a, b) -> TapCodes.requestCode(a, b) }) // stable between renders
     }
+
+    @Test fun `the same button on two widgets gets two request codes`() {
+        val a = TapCodes.requestCode(WidgetActions.ADD_BOOST, BoostType.BUILDER_POTION.name, 11)
+        val b = TapCodes.requestCode(WidgetActions.ADD_BOOST, BoostType.BUILDER_POTION.name, 12)
+        assertTrue(a != b)
+        assertTrue(TapCodes.requestCode(WidgetActions.ACCOUNT, "next", 11) >= 1000)
+    }
 }

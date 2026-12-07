@@ -10,6 +10,8 @@
     <!-- "Builder free" notifications and rescheduling the alarms after a reboot. -->
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <!-- 1.2: war and ranked data from the Clash of Clans API (RoyaleAPI proxy). -->
+    <uses-permission android:name="android.permission.INTERNET" />
 
     <!-- Lets a notification tap open Clash of Clans (package visibility, Android 11+). -->
     <queries>
@@ -93,6 +95,78 @@
             <meta-data
                 android:name="android.appwidget.provider"
                 android:resource="@xml/clash_widget_info" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.BuildersWidgetReceiver"
+            android:exported="true"
+            android:label="@string/widget_name_builders">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/builders_widget_info" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.RankedWidgetReceiver"
+            android:exported="true"
+            android:label="@string/widget_name_ranked">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/ranked_widget_info" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.WarWidgetReceiver"
+            android:exported="true"
+            android:label="@string/widget_name_war">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/war_widget_info" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.CombinedWidgetReceiver"
+            android:exported="true"
+            android:label="@string/widget_name_combined">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/combined_widget_info" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.LabPetsWidgetReceiver"
+            android:exported="true"
+            android:label="@string/widget_name_labpets">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/labpets_widget_info" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.NextBuilderWidgetReceiver"
+            android:exported="true"
+            android:label="@string/widget_name_next">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/nextbuilder_widget_info" />
         </receiver>
     </application>
 

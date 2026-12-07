@@ -1,0 +1,2398 @@
+{
+ "tag": "#C0001",
+ "name": "Clan 1",
+ "type": "inviteOnly",
+ "description": "Clan 1 description",
+ "location": {
+  "id": 32000006,
+  "name": "International",
+  "isCountry": false
+ },
+ "isFamilyFriendly": false,
+ "badgeUrls": {
+  "small": "https://api-assets.clashofclans.com/badges/70/Phrxy31wG91AMjULWTROgLCqFZMDTJiFVXq_KBmbSM0.png",
+  "large": "https://api-assets.clashofclans.com/badges/512/Phrxy31wG91AMjULWTROgLCqFZMDTJiFVXq_KBmbSM0.png",
+  "medium": "https://api-assets.clashofclans.com/badges/200/Phrxy31wG91AMjULWTROgLCqFZMDTJiFVXq_KBmbSM0.png"
+ },
+ "clanLevel": 26,
+ "clanPoints": 143000,
+ "clanBuilderBasePoints": 40276,
+ "clanCapitalPoints": 4406,
+ "capitalLeague": {
+  "id": 85000020,
+  "name": "Titan League II"
+ },
+ "requiredTrophies": 3000,
+ "warFrequency": "always",
+ "warWinStreak": 1,
+ "warWins": 156,
+ "warTies": 34,
+ "warLosses": 137,
+ "isWarLogPublic": true,
+ "warLeague": {
+  "id": 48000015,
+  "name": "Master League I"
+ },
+ "members": 43,
+ "memberList": [
+  {
+   "tag": "#P0221",
+   "name": "Player 221",
+   "role": "admin",
+   "townHallLevel": 19,
+   "expLevel": 211,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000035,
+    "name": "Legend League II",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/2fQPjjBJCXzHdYY8Eul4DQUBB232Bhiw5KPv6TOLMgQ.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/2fQPjjBJCXzHdYY8Eul4DQUBB232Bhiw5KPv6TOLMgQ.png"
+    }
+   },
+   "trophies": 342,
+   "builderBaseTrophies": 3384,
+   "clanRank": 1,
+   "previousClanRank": 1,
+   "donations": 421,
+   "donationsReceived": 0,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000004
+     },
+     {
+      "type": "walls",
+      "id": 82000048
+     },
+     {
+      "type": "roof",
+      "id": 82000126
+     },
+     {
+      "type": "decoration",
+      "id": 82000066
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000026,
+    "name": "Steel League III"
+   }
+  },
+  {
+   "tag": "#P0222",
+   "name": "Player 222",
+   "role": "leader",
+   "townHallLevel": 19,
+   "expLevel": 281,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000034,
+    "name": "Legend League III",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
+    }
+   },
+   "trophies": 1074,
+   "builderBaseTrophies": 2656,
+   "clanRank": 2,
+   "previousClanRank": 2,
+   "donations": 1734,
+   "donationsReceived": 423,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000002
+     },
+     {
+      "type": "walls",
+      "id": 82000092
+     },
+     {
+      "type": "roof",
+      "id": 82000132
+     },
+     {
+      "type": "decoration",
+      "id": 82000133
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000023,
+    "name": "Iron League III"
+   }
+  },
+  {
+   "tag": "#P0223",
+   "name": "Player 223",
+   "role": "admin",
+   "townHallLevel": 19,
+   "expLevel": 228,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000034,
+    "name": "Legend League III",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
+    }
+   },
+   "trophies": 1000,
+   "builderBaseTrophies": 3670,
+   "clanRank": 3,
+   "previousClanRank": 3,
+   "donations": 926,
+   "donationsReceived": 0,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000002
+     },
+     {
+      "type": "walls",
+      "id": 82000140
+     },
+     {
+      "type": "roof",
+      "id": 82000035
+     },
+     {
+      "type": "decoration",
+      "id": 82000062
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000028,
+    "name": "Steel League I"
+   }
+  },
+  {
+   "tag": "#P0224",
+   "name": "Player 224",
+   "role": "coLeader",
+   "townHallLevel": 19,
+   "expLevel": 246,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000034,
+    "name": "Legend League III",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
+    }
+   },
+   "trophies": 943,
+   "builderBaseTrophies": 2600,
+   "clanRank": 4,
+   "previousClanRank": 4,
+   "donations": 472,
+   "donationsReceived": 356,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000086
+     },
+     {
+      "type": "walls",
+      "id": 82000128
+     },
+     {
+      "type": "roof",
+      "id": 82000126
+     },
+     {
+      "type": "decoration",
+      "id": 82000066
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000023,
+    "name": "Iron League III"
+   }
+  },
+  {
+   "tag": "#P0225",
+   "name": "Player 225",
+   "role": "member",
+   "townHallLevel": 19,
+   "expLevel": 231,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000034,
+    "name": "Legend League III",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
+    }
+   },
+   "trophies": 863,
+   "builderBaseTrophies": 3051,
+   "clanRank": 5,
+   "previousClanRank": 5,
+   "donations": 590,
+   "donationsReceived": 124,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000002
+     },
+     {
+      "type": "walls",
+      "id": 82000049
+     },
+     {
+      "type": "roof",
+      "id": 82000040
+     },
+     {
+      "type": "decoration",
+      "id": 82000064
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000025,
+    "name": "Iron League I"
+   }
+  },
+  {
+   "tag": "#P0226",
+   "name": "Player 226",
+   "role": "admin",
+   "townHallLevel": 19,
+   "expLevel": 216,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000034,
+    "name": "Legend League III",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
+    }
+   },
+   "trophies": 704,
+   "builderBaseTrophies": 4167,
+   "clanRank": 6,
+   "previousClanRank": 8,
+   "donations": 235,
+   "donationsReceived": 769,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000004
+     },
+     {
+      "type": "walls",
+      "id": 82000140
+     },
+     {
+      "type": "roof",
+      "id": 82000037
+     },
+     {
+      "type": "decoration",
+      "id": 82000066
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000030,
+    "name": "Titanium League II"
+   }
+  },
+  {
+   "tag": "#P0227",
+   "name": "Player 227",
+   "role": "member",
+   "townHallLevel": 19,
+   "expLevel": 254,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000034,
+    "name": "Legend League III",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
+    }
+   },
+   "trophies": 615,
+   "builderBaseTrophies": 4411,
+   "clanRank": 7,
+   "previousClanRank": 6,
+   "donations": 286,
+   "donationsReceived": 506,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000002
+     },
+     {
+      "type": "walls",
+      "id": 82000079
+     },
+     {
+      "type": "roof",
+      "id": 82000078
+     },
+     {
+      "type": "decoration",
+      "id": 82000080
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000032,
+    "name": "Platinum League III"
+   }
+  },
+  {
+   "tag": "#P0228",
+   "name": "Player 228",
+   "role": "coLeader",
+   "townHallLevel": 19,
+   "expLevel": 226,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000034,
+    "name": "Legend League III",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
+    }
+   },
+   "trophies": 544,
+   "builderBaseTrophies": 4065,
+   "clanRank": 8,
+   "previousClanRank": 9,
+   "donations": 1388,
+   "donationsReceived": 884,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000004
+     },
+     {
+      "type": "walls",
+      "id": 82000128
+     },
+     {
+      "type": "roof",
+      "id": 82000126
+     },
+     {
+      "type": "decoration",
+      "id": 82000066
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000030,
+    "name": "Titanium League II"
+   }
+  },
+  {
+   "tag": "#P0229",
+   "name": "Player 229",
+   "role": "member",
+   "townHallLevel": 19,
+   "expLevel": 261,
+   "league": {
+    "id": 29000022,
+    "name": "Legend League",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/R2zmhyqQ0_lKcDR5EyghXCxgyC9mm_mVMIjAbmGoZtw.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/R2zmhyqQ0_lKcDR5EyghXCxgyC9mm_mVMIjAbmGoZtw.png",
+     "medium": "https://api-assets.clashofclans.com/leagues/288/R2zmhyqQ0_lKcDR5EyghXCxgyC9mm_mVMIjAbmGoZtw.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000034,
+    "name": "Legend League III",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
+    }
+   },
+   "trophies": 531,
+   "builderBaseTrophies": 3969,
+   "clanRank": 9,
+   "previousClanRank": 7,
+   "donations": 743,
+   "donationsReceived": 446,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000004
+     },
+     {
+      "type": "walls",
+      "id": 82000079
+     },
+     {
+      "type": "roof",
+      "id": 82000035
+     },
+     {
+      "type": "decoration",
+      "id": 82000066
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000029,
+    "name": "Titanium League III"
+   }
+  },
+  {
+   "tag": "#P0230",
+   "name": "Player 230",
+   "role": "member",
+   "townHallLevel": 19,
+   "expLevel": 234,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000034,
+    "name": "Legend League III",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
+    }
+   },
+   "trophies": 499,
+   "builderBaseTrophies": 4313,
+   "clanRank": 10,
+   "previousClanRank": 10,
+   "donations": 115,
+   "donationsReceived": 0,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000004
+     },
+     {
+      "type": "walls",
+      "id": 82000079
+     },
+     {
+      "type": "roof",
+      "id": 82000078
+     },
+     {
+      "type": "decoration",
+      "id": 82000080
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000031,
+    "name": "Titanium League I"
+   }
+  },
+  {
+   "tag": "#P0231",
+   "name": "Player 231",
+   "role": "member",
+   "townHallLevel": 19,
+   "expLevel": 261,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000034,
+    "name": "Legend League III",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
+    }
+   },
+   "trophies": 333,
+   "builderBaseTrophies": 3547,
+   "clanRank": 11,
+   "previousClanRank": 11,
+   "donations": 799,
+   "donationsReceived": 500,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000164
+     },
+     {
+      "type": "walls",
+      "id": 82000163
+     },
+     {
+      "type": "roof",
+      "id": 82000126
+     },
+     {
+      "type": "decoration",
+      "id": 82000066
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000027,
+    "name": "Steel League II"
+   }
+  },
+  {
+   "tag": "#P0232",
+   "name": "Player 232",
+   "role": "coLeader",
+   "townHallLevel": 19,
+   "expLevel": 245,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000034,
+    "name": "Legend League III",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
+    }
+   },
+   "trophies": 318,
+   "builderBaseTrophies": 4275,
+   "clanRank": 12,
+   "previousClanRank": 12,
+   "donations": 1049,
+   "donationsReceived": 94,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000002
+     },
+     {
+      "type": "walls",
+      "id": 82000049
+     },
+     {
+      "type": "roof",
+      "id": 82000017
+     },
+     {
+      "type": "decoration",
+      "id": 82000062
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000031,
+    "name": "Titanium League I"
+   }
+  },
+  {
+   "tag": "#P0233",
+   "name": "Player 233",
+   "role": "admin",
+   "townHallLevel": 19,
+   "expLevel": 230,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000034,
+    "name": "Legend League III",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
+    }
+   },
+   "trophies": 0,
+   "builderBaseTrophies": 3929,
+   "clanRank": 13,
+   "previousClanRank": 13,
+   "donations": 290,
+   "donationsReceived": 191,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000002
+     },
+     {
+      "type": "walls",
+      "id": 82000049
+     },
+     {
+      "type": "roof",
+      "id": 82000082
+     },
+     {
+      "type": "decoration",
+      "id": 82000061
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000029,
+    "name": "Titanium League III"
+   }
+  },
+  {
+   "tag": "#P0234",
+   "name": "Player 234",
+   "role": "member",
+   "townHallLevel": 18,
+   "expLevel": 210,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000034,
+    "name": "Legend League III",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
+    }
+   },
+   "trophies": 0,
+   "builderBaseTrophies": 2852,
+   "clanRank": 14,
+   "previousClanRank": 14,
+   "donations": 245,
+   "donationsReceived": 440,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000004
+     },
+     {
+      "type": "walls",
+      "id": 82000079
+     },
+     {
+      "type": "roof",
+      "id": 82000036
+     },
+     {
+      "type": "decoration",
+      "id": 82000066
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000024,
+    "name": "Iron League II"
+   }
+  },
+  {
+   "tag": "#P0235",
+   "name": "Player 235",
+   "role": "member",
+   "townHallLevel": 19,
+   "expLevel": 237,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000034,
+    "name": "Legend League III",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
+    }
+   },
+   "trophies": 0,
+   "builderBaseTrophies": 3598,
+   "clanRank": 15,
+   "previousClanRank": 0,
+   "donations": 0,
+   "donationsReceived": 0,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000000
+     },
+     {
+      "type": "walls",
+      "id": 82000048
+     },
+     {
+      "type": "roof",
+      "id": 82000010
+     },
+     {
+      "type": "decoration",
+      "id": 82000058
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000027,
+    "name": "Steel League II"
+   }
+  },
+  {
+   "tag": "#P0236",
+   "name": "Player 236",
+   "role": "coLeader",
+   "townHallLevel": 19,
+   "expLevel": 221,
+   "league": {
+    "id": 29000020,
+    "name": "Titan League II",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/llpWocHlOoFliwyaEx5Z6dmoZG4u4NmxwpF-Jg7su7Q.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/llpWocHlOoFliwyaEx5Z6dmoZG4u4NmxwpF-Jg7su7Q.png",
+     "medium": "https://api-assets.clashofclans.com/leagues/288/llpWocHlOoFliwyaEx5Z6dmoZG4u4NmxwpF-Jg7su7Q.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000034,
+    "name": "Legend League III",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
+    }
+   },
+   "trophies": 0,
+   "builderBaseTrophies": 4191,
+   "clanRank": 16,
+   "previousClanRank": 16,
+   "donations": 0,
+   "donationsReceived": 282,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000001
+     },
+     {
+      "type": "walls",
+      "id": 82000079
+     },
+     {
+      "type": "roof",
+      "id": 82000035
+     },
+     {
+      "type": "decoration",
+      "id": 82000066
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000030,
+    "name": "Titanium League II"
+   }
+  },
+  {
+   "tag": "#P0237",
+   "name": "Player 237",
+   "role": "admin",
+   "townHallLevel": 19,
+   "expLevel": 264,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000033,
+    "name": "Electro League 33",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
+    }
+   },
+   "trophies": 822,
+   "builderBaseTrophies": 4858,
+   "clanRank": 17,
+   "previousClanRank": 17,
+   "donations": 884,
+   "donationsReceived": 1017,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000004
+     },
+     {
+      "type": "walls",
+      "id": 82000079
+     },
+     {
+      "type": "roof",
+      "id": 82000136
+     },
+     {
+      "type": "decoration",
+      "id": 82000080
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000034,
+    "name": "Platinum League I"
+   }
+  },
+  {
+   "tag": "#P0238",
+   "name": "Player 238",
+   "role": "member",
+   "townHallLevel": 19,
+   "expLevel": 233,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000033,
+    "name": "Electro League 33",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
+    }
+   },
+   "trophies": 767,
+   "builderBaseTrophies": 3849,
+   "clanRank": 18,
+   "previousClanRank": 22,
+   "donations": 779,
+   "donationsReceived": 172,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000001
+     },
+     {
+      "type": "walls",
+      "id": 82000049
+     },
+     {
+      "type": "roof",
+      "id": 82000035
+     },
+     {
+      "type": "decoration",
+      "id": 82000064
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000029,
+    "name": "Titanium League III"
+   }
+  },
+  {
+   "tag": "#TEST007",
+   "name": "Kuswa",
+   "role": "coLeader",
+   "townHallLevel": 19,
+   "expLevel": 205,
+   "league": {
+    "id": 29000022,
+    "name": "Legend League",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/R2zmhyqQ0_lKcDR5EyghXCxgyC9mm_mVMIjAbmGoZtw.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/R2zmhyqQ0_lKcDR5EyghXCxgyC9mm_mVMIjAbmGoZtw.png",
+     "medium": "https://api-assets.clashofclans.com/leagues/288/R2zmhyqQ0_lKcDR5EyghXCxgyC9mm_mVMIjAbmGoZtw.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000033,
+    "name": "Electro League 33",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
+    }
+   },
+   "trophies": 759,
+   "builderBaseTrophies": 2922,
+   "clanRank": 19,
+   "previousClanRank": 18,
+   "donations": 392,
+   "donationsReceived": 1873,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000004
+     },
+     {
+      "type": "walls",
+      "id": 82000049
+     },
+     {
+      "type": "roof",
+      "id": 82000033
+     },
+     {
+      "type": "decoration",
+      "id": 82000066
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000024,
+    "name": "Iron League II"
+   }
+  },
+  {
+   "tag": "#P0239",
+   "name": "Player 239",
+   "role": "member",
+   "townHallLevel": 19,
+   "expLevel": 225,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000033,
+    "name": "Electro League 33",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
+    }
+   },
+   "trophies": 731,
+   "builderBaseTrophies": 4964,
+   "clanRank": 20,
+   "previousClanRank": 19,
+   "donations": 580,
+   "donationsReceived": 118,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000002
+     },
+     {
+      "type": "walls",
+      "id": 82000052
+     },
+     {
+      "type": "roof",
+      "id": 82000016
+     },
+     {
+      "type": "decoration",
+      "id": 82000064
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000034,
+    "name": "Platinum League I"
+   }
+  },
+  {
+   "tag": "#P0240",
+   "name": "Player 240",
+   "role": "member",
+   "townHallLevel": 19,
+   "expLevel": 175,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000033,
+    "name": "Electro League 33",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
+    }
+   },
+   "trophies": 715,
+   "builderBaseTrophies": 2764,
+   "clanRank": 21,
+   "previousClanRank": 20,
+   "donations": 55,
+   "donationsReceived": 0,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000006
+     },
+     {
+      "type": "walls",
+      "id": 82000049
+     },
+     {
+      "type": "roof",
+      "id": 82000017
+     },
+     {
+      "type": "decoration",
+      "id": 82000062
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000023,
+    "name": "Iron League III"
+   }
+  },
+  {
+   "tag": "#P0241",
+   "name": "Player 241",
+   "role": "member",
+   "townHallLevel": 18,
+   "expLevel": 244,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000033,
+    "name": "Electro League 33",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
+    }
+   },
+   "trophies": 712,
+   "builderBaseTrophies": 2648,
+   "clanRank": 22,
+   "previousClanRank": 21,
+   "donations": 355,
+   "donationsReceived": 768,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000002
+     },
+     {
+      "type": "walls",
+      "id": 82000052
+     },
+     {
+      "type": "roof",
+      "id": 82000032
+     },
+     {
+      "type": "decoration",
+      "id": 82000064
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000023,
+    "name": "Iron League III"
+   }
+  },
+  {
+   "tag": "#P0242",
+   "name": "Player 242",
+   "role": "member",
+   "townHallLevel": 19,
+   "expLevel": 210,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000033,
+    "name": "Electro League 33",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
+    }
+   },
+   "trophies": 679,
+   "builderBaseTrophies": 1855,
+   "clanRank": 23,
+   "previousClanRank": 23,
+   "donations": 381,
+   "donationsReceived": 317,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000002
+     },
+     {
+      "type": "walls",
+      "id": 82000048
+     },
+     {
+      "type": "roof",
+      "id": 82000126
+     },
+     {
+      "type": "decoration",
+      "id": 82000127
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000018,
+    "name": "Copper League II"
+   }
+  },
+  {
+   "tag": "#P0243",
+   "name": "Player 243",
+   "role": "admin",
+   "townHallLevel": 18,
+   "expLevel": 227,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000033,
+    "name": "Electro League 33",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
+    }
+   },
+   "trophies": 673,
+   "builderBaseTrophies": 4148,
+   "clanRank": 24,
+   "previousClanRank": 27,
+   "donations": 343,
+   "donationsReceived": 1318,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000003
+     },
+     {
+      "type": "walls",
+      "id": 82000049
+     },
+     {
+      "type": "roof",
+      "id": 82000082
+     },
+     {
+      "type": "decoration",
+      "id": 82000066
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000030,
+    "name": "Titanium League II"
+   }
+  },
+  {
+   "tag": "#P0244",
+   "name": "Player 244",
+   "role": "member",
+   "townHallLevel": 18,
+   "expLevel": 239,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000033,
+    "name": "Electro League 33",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
+    }
+   },
+   "trophies": 662,
+   "builderBaseTrophies": 3634,
+   "clanRank": 25,
+   "previousClanRank": 24,
+   "donations": 958,
+   "donationsReceived": 1301,
+   "builderBaseLeague": {
+    "id": 44000028,
+    "name": "Steel League I"
+   }
+  },
+  {
+   "tag": "#P0245",
+   "name": "Player 245",
+   "role": "admin",
+   "townHallLevel": 18,
+   "expLevel": 213,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000033,
+    "name": "Electro League 33",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
+    }
+   },
+   "trophies": 660,
+   "builderBaseTrophies": 4329,
+   "clanRank": 26,
+   "previousClanRank": 25,
+   "donations": 328,
+   "donationsReceived": 129,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000086
+     },
+     {
+      "type": "walls",
+      "id": 82000054
+     },
+     {
+      "type": "roof",
+      "id": 82000034
+     },
+     {
+      "type": "decoration",
+      "id": 82000115
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000031,
+    "name": "Titanium League I"
+   }
+  },
+  {
+   "tag": "#P0246",
+   "name": "Player 246",
+   "role": "member",
+   "townHallLevel": 18,
+   "expLevel": 240,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000033,
+    "name": "Electro League 33",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
+    }
+   },
+   "trophies": 635,
+   "builderBaseTrophies": 3238,
+   "clanRank": 27,
+   "previousClanRank": 26,
+   "donations": 850,
+   "donationsReceived": 172,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000004
+     },
+     {
+      "type": "walls",
+      "id": 82000079
+     },
+     {
+      "type": "roof",
+      "id": 82000078
+     },
+     {
+      "type": "decoration",
+      "id": 82000080
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000026,
+    "name": "Steel League III"
+   }
+  },
+  {
+   "tag": "#P0247",
+   "name": "Player 247",
+   "role": "member",
+   "townHallLevel": 19,
+   "expLevel": 233,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000033,
+    "name": "Electro League 33",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
+    }
+   },
+   "trophies": 307,
+   "builderBaseTrophies": 4196,
+   "clanRank": 28,
+   "previousClanRank": 29,
+   "donations": 104,
+   "donationsReceived": 0,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000005
+     },
+     {
+      "type": "walls",
+      "id": 82000057
+     },
+     {
+      "type": "roof",
+      "id": 82000047
+     },
+     {
+      "type": "decoration",
+      "id": 82000068
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000030,
+    "name": "Titanium League II"
+   }
+  },
+  {
+   "tag": "#P0248",
+   "name": "Player 248",
+   "role": "member",
+   "townHallLevel": 19,
+   "expLevel": 217,
+   "league": {
+    "id": 29000021,
+    "name": "Titan League I",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/qVCZmeYH0lS7Gaa6YoB7LrNly7bfw7fV_d4Vp2CU-gk.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/qVCZmeYH0lS7Gaa6YoB7LrNly7bfw7fV_d4Vp2CU-gk.png",
+     "medium": "https://api-assets.clashofclans.com/leagues/288/qVCZmeYH0lS7Gaa6YoB7LrNly7bfw7fV_d4Vp2CU-gk.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000033,
+    "name": "Electro League 33",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
+    }
+   },
+   "trophies": 193,
+   "builderBaseTrophies": 3385,
+   "clanRank": 29,
+   "previousClanRank": 28,
+   "donations": 20,
+   "donationsReceived": 173,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000004
+     },
+     {
+      "type": "walls",
+      "id": 82000054
+     },
+     {
+      "type": "roof",
+      "id": 82000082
+     },
+     {
+      "type": "decoration",
+      "id": 82000066
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000026,
+    "name": "Steel League III"
+   }
+  },
+  {
+   "tag": "#P0249",
+   "name": "Player 249",
+   "role": "member",
+   "townHallLevel": 19,
+   "expLevel": 235,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000033,
+    "name": "Electro League 33",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
+    }
+   },
+   "trophies": 134,
+   "builderBaseTrophies": 3446,
+   "clanRank": 30,
+   "previousClanRank": 30,
+   "donations": 542,
+   "donationsReceived": 218,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000001
+     },
+     {
+      "type": "walls",
+      "id": 82000053
+     },
+     {
+      "type": "roof",
+      "id": 82000032
+     },
+     {
+      "type": "decoration",
+      "id": 82000064
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000027,
+    "name": "Steel League II"
+   }
+  },
+  {
+   "tag": "#P0250",
+   "name": "Player 250",
+   "role": "admin",
+   "townHallLevel": 17,
+   "expLevel": 213,
+   "league": {
+    "id": 29000022,
+    "name": "Legend League",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/R2zmhyqQ0_lKcDR5EyghXCxgyC9mm_mVMIjAbmGoZtw.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/R2zmhyqQ0_lKcDR5EyghXCxgyC9mm_mVMIjAbmGoZtw.png",
+     "medium": "https://api-assets.clashofclans.com/leagues/288/R2zmhyqQ0_lKcDR5EyghXCxgyC9mm_mVMIjAbmGoZtw.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000033,
+    "name": "Electro League 33",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
+    }
+   },
+   "trophies": 0,
+   "builderBaseTrophies": 5235,
+   "clanRank": 31,
+   "previousClanRank": 31,
+   "donations": 884,
+   "donationsReceived": 0,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000084
+     },
+     {
+      "type": "walls",
+      "id": 82000128
+     },
+     {
+      "type": "roof",
+      "id": 82000108
+     },
+     {
+      "type": "decoration",
+      "id": 82000131
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000036,
+    "name": "Emerald League II"
+   }
+  },
+  {
+   "tag": "#P0251",
+   "name": "Player 251",
+   "role": "admin",
+   "townHallLevel": 18,
+   "expLevel": 203,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000033,
+    "name": "Electro League 33",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
+    }
+   },
+   "trophies": 0,
+   "builderBaseTrophies": 3072,
+   "clanRank": 32,
+   "previousClanRank": 32,
+   "donations": 0,
+   "donationsReceived": 0,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000004
+     },
+     {
+      "type": "walls",
+      "id": 82000092
+     },
+     {
+      "type": "roof",
+      "id": 82000087
+     },
+     {
+      "type": "decoration",
+      "id": 82000089
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000025,
+    "name": "Iron League I"
+   }
+  },
+  {
+   "tag": "#P0252",
+   "name": "Player 252",
+   "role": "member",
+   "townHallLevel": 18,
+   "expLevel": 234,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000032,
+    "name": "Electro League 32",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png"
+    }
+   },
+   "trophies": 717,
+   "builderBaseTrophies": 4340,
+   "clanRank": 33,
+   "previousClanRank": 0,
+   "donations": 0,
+   "donationsReceived": 55,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000141
+     },
+     {
+      "type": "walls",
+      "id": 82000140
+     },
+     {
+      "type": "roof",
+      "id": 82000034
+     },
+     {
+      "type": "decoration",
+      "id": 82000066
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000031,
+    "name": "Titanium League I"
+   }
+  },
+  {
+   "tag": "#P0253",
+   "name": "Player 253",
+   "role": "admin",
+   "townHallLevel": 18,
+   "expLevel": 182,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000032,
+    "name": "Electro League 32",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png"
+    }
+   },
+   "trophies": 708,
+   "builderBaseTrophies": 2007,
+   "clanRank": 34,
+   "previousClanRank": 33,
+   "donations": 22,
+   "donationsReceived": 352,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000002
+     },
+     {
+      "type": "walls",
+      "id": 82000140
+     },
+     {
+      "type": "roof",
+      "id": 82000142
+     },
+     {
+      "type": "decoration",
+      "id": 82000070
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000020,
+    "name": "Brass League III"
+   }
+  },
+  {
+   "tag": "#P0254",
+   "name": "Player 254",
+   "role": "member",
+   "townHallLevel": 18,
+   "expLevel": 233,
+   "league": {
+    "id": 29000022,
+    "name": "Legend League",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/R2zmhyqQ0_lKcDR5EyghXCxgyC9mm_mVMIjAbmGoZtw.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/R2zmhyqQ0_lKcDR5EyghXCxgyC9mm_mVMIjAbmGoZtw.png",
+     "medium": "https://api-assets.clashofclans.com/leagues/288/R2zmhyqQ0_lKcDR5EyghXCxgyC9mm_mVMIjAbmGoZtw.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000032,
+    "name": "Electro League 32",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png"
+    }
+   },
+   "trophies": 649,
+   "builderBaseTrophies": 4213,
+   "clanRank": 35,
+   "previousClanRank": 34,
+   "donations": 358,
+   "donationsReceived": 471,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000002
+     },
+     {
+      "type": "walls",
+      "id": 82000049
+     },
+     {
+      "type": "roof",
+      "id": 82000013
+     },
+     {
+      "type": "decoration",
+      "id": 82000063
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000031,
+    "name": "Titanium League I"
+   }
+  },
+  {
+   "tag": "#P0255",
+   "name": "Player 255",
+   "role": "member",
+   "townHallLevel": 18,
+   "expLevel": 233,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000032,
+    "name": "Electro League 32",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png"
+    }
+   },
+   "trophies": 158,
+   "builderBaseTrophies": 4490,
+   "clanRank": 36,
+   "previousClanRank": 35,
+   "donations": 55,
+   "donationsReceived": 167,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000004
+     },
+     {
+      "type": "walls",
+      "id": 82000079
+     },
+     {
+      "type": "roof",
+      "id": 82000081
+     },
+     {
+      "type": "decoration",
+      "id": 82000080
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000032,
+    "name": "Platinum League III"
+   }
+  },
+  {
+   "tag": "#P0256",
+   "name": "Player 256",
+   "role": "member",
+   "townHallLevel": 19,
+   "expLevel": 234,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000031,
+    "name": "Electro League 31",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png"
+    }
+   },
+   "trophies": 231,
+   "builderBaseTrophies": 4625,
+   "clanRank": 37,
+   "previousClanRank": 36,
+   "donations": 183,
+   "donationsReceived": 0,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000002
+     },
+     {
+      "type": "walls",
+      "id": 82000147
+     },
+     {
+      "type": "roof",
+      "id": 82000153
+     },
+     {
+      "type": "decoration",
+      "id": 82000124
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000033,
+    "name": "Platinum League II"
+   }
+  },
+  {
+   "tag": "#P0257",
+   "name": "Player 257",
+   "role": "member",
+   "townHallLevel": 19,
+   "expLevel": 229,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000031,
+    "name": "Electro League 31",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png"
+    }
+   },
+   "trophies": 0,
+   "builderBaseTrophies": 2570,
+   "clanRank": 38,
+   "previousClanRank": 37,
+   "donations": 278,
+   "donationsReceived": 236,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000001
+     },
+     {
+      "type": "walls",
+      "id": 82000049
+     },
+     {
+      "type": "roof",
+      "id": 82000008
+     },
+     {
+      "type": "decoration",
+      "id": 82000060
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000022,
+    "name": "Brass League I"
+   }
+  },
+  {
+   "tag": "#P0258",
+   "name": "Player 258",
+   "role": "member",
+   "townHallLevel": 18,
+   "expLevel": 224,
+   "league": {
+    "id": 29000021,
+    "name": "Titan League I",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/qVCZmeYH0lS7Gaa6YoB7LrNly7bfw7fV_d4Vp2CU-gk.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/qVCZmeYH0lS7Gaa6YoB7LrNly7bfw7fV_d4Vp2CU-gk.png",
+     "medium": "https://api-assets.clashofclans.com/leagues/288/qVCZmeYH0lS7Gaa6YoB7LrNly7bfw7fV_d4Vp2CU-gk.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000031,
+    "name": "Electro League 31",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png"
+    }
+   },
+   "trophies": 0,
+   "builderBaseTrophies": 3544,
+   "clanRank": 39,
+   "previousClanRank": 38,
+   "donations": 0,
+   "donationsReceived": 0,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000002
+     },
+     {
+      "type": "walls",
+      "id": 82000049
+     },
+     {
+      "type": "roof",
+      "id": 82000010
+     },
+     {
+      "type": "decoration",
+      "id": 82000061
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000027,
+    "name": "Steel League II"
+   }
+  },
+  {
+   "tag": "#P0259",
+   "name": "Player 259",
+   "role": "member",
+   "townHallLevel": 19,
+   "expLevel": 238,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000029,
+    "name": "Dragon League 29",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/DIMeRH3N4lrNObA3zAmk_eUin8nvNeLR89qYznnA--s.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/DIMeRH3N4lrNObA3zAmk_eUin8nvNeLR89qYznnA--s.png"
+    }
+   },
+   "trophies": 537,
+   "builderBaseTrophies": 2730,
+   "clanRank": 40,
+   "previousClanRank": 40,
+   "donations": 0,
+   "donationsReceived": 293,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000000
+     },
+     {
+      "type": "walls",
+      "id": 82000048
+     },
+     {
+      "type": "roof",
+      "id": 82000011
+     },
+     {
+      "type": "decoration",
+      "id": 82000058
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000023,
+    "name": "Iron League III"
+   }
+  },
+  {
+   "tag": "#P0260",
+   "name": "Player 260",
+   "role": "member",
+   "townHallLevel": 19,
+   "expLevel": 192,
+   "league": {
+    "id": 29000016,
+    "name": "Champion League III",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/JmmTbspV86xBigM7OP5_SjsEDPuE7oXjZC9aOy8xO3s.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/JmmTbspV86xBigM7OP5_SjsEDPuE7oXjZC9aOy8xO3s.png",
+     "medium": "https://api-assets.clashofclans.com/leagues/288/JmmTbspV86xBigM7OP5_SjsEDPuE7oXjZC9aOy8xO3s.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000027,
+    "name": "Titan League 27",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
+    }
+   },
+   "trophies": 341,
+   "builderBaseTrophies": 4114,
+   "clanRank": 41,
+   "previousClanRank": 41,
+   "donations": 53,
+   "donationsReceived": 0,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000001
+     },
+     {
+      "type": "walls",
+      "id": 82000048
+     },
+     {
+      "type": "roof",
+      "id": 82000044
+     },
+     {
+      "type": "decoration",
+      "id": 82000058
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000030,
+    "name": "Titanium League II"
+   }
+  },
+  {
+   "tag": "#P0261",
+   "name": "Player 261",
+   "role": "member",
+   "townHallLevel": 19,
+   "expLevel": 151,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000026,
+    "name": "Titan League 26",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/yIfqSgrhiYRcuMbAPCoeCj1FTmfylCLxnrAljEZc8K0.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/yIfqSgrhiYRcuMbAPCoeCj1FTmfylCLxnrAljEZc8K0.png"
+    }
+   },
+   "trophies": 61,
+   "builderBaseTrophies": 2690,
+   "clanRank": 42,
+   "previousClanRank": 42,
+   "donations": 29,
+   "donationsReceived": 0,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000002
+     },
+     {
+      "type": "walls",
+      "id": 82000128
+     },
+     {
+      "type": "roof",
+      "id": 82000126
+     },
+     {
+      "type": "decoration",
+      "id": 82000064
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000023,
+    "name": "Iron League III"
+   }
+  },
+  {
+   "tag": "#P0262",
+   "name": "Player 262",
+   "role": "member",
+   "townHallLevel": 19,
+   "expLevel": 222,
+   "league": {
+    "id": 29000000,
+    "name": "Unranked",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+     "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+    }
+   },
+   "leagueTier": {
+    "id": 105000026,
+    "name": "Titan League 26",
+    "iconUrls": {
+     "small": "https://api-assets.clashofclans.com/leaguetiers/125/yIfqSgrhiYRcuMbAPCoeCj1FTmfylCLxnrAljEZc8K0.png",
+     "large": "https://api-assets.clashofclans.com/leaguetiers/326/yIfqSgrhiYRcuMbAPCoeCj1FTmfylCLxnrAljEZc8K0.png"
+    }
+   },
+   "trophies": 0,
+   "builderBaseTrophies": 3284,
+   "clanRank": 43,
+   "previousClanRank": 43,
+   "donations": 0,
+   "donationsReceived": 902,
+   "playerHouse": {
+    "elements": [
+     {
+      "type": "ground",
+      "id": 82000001
+     },
+     {
+      "type": "walls",
+      "id": 82000053
+     },
+     {
+      "type": "roof",
+      "id": 82000015
+     },
+     {
+      "type": "decoration",
+      "id": 82000061
+     }
+    ]
+   },
+   "builderBaseLeague": {
+    "id": 44000026,
+    "name": "Steel League III"
+   }
+  }
+ ],
+ "labels": [
+  {
+   "id": 56000001,
+   "name": "Clan War League",
+   "iconUrls": {
+    "small": "https://api-assets.clashofclans.com/labels/64/5w60_3bdtYUe9SM6rkxBRyV_8VvWw_jTlDS5ieU3IsI.png",
+    "medium": "https://api-assets.clashofclans.com/labels/128/5w60_3bdtYUe9SM6rkxBRyV_8VvWw_jTlDS5ieU3IsI.png"
+   }
+  },
+  {
+   "id": 56000010,
+   "name": "Friendly",
+   "iconUrls": {
+    "small": "https://api-assets.clashofclans.com/labels/64/hM7SHnN0x7syFa-s6fE7LzeO5yWG2sfFpZUHuzgMwQg.png",
+    "medium": "https://api-assets.clashofclans.com/labels/128/hM7SHnN0x7syFa-s6fE7LzeO5yWG2sfFpZUHuzgMwQg.png"
+   }
+  },
+  {
+   "id": 56000014,
+   "name": "Competitive",
+   "iconUrls": {
+    "small": "https://api-assets.clashofclans.com/labels/64/DhBE-1SSnrZQtsfjVHyNW-BTBWMc8Zoo34MNRCNiRsA.png",
+    "medium": "https://api-assets.clashofclans.com/labels/128/DhBE-1SSnrZQtsfjVHyNW-BTBWMc8Zoo34MNRCNiRsA.png"
+   }
+  }
+ ],
+ "requiredBuilderBaseTrophies": 0,
+ "requiredTownhallLevel": 19,
+ "requiredLeagueTier": {
+  "id": 105000033,
+  "name": "Electro League 33",
+  "iconUrls": {
+   "small": "https://api-assets.clashofclans.com/leaguetiers/125/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png",
+   "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
+  }
+ },
+ "clanCapital": {
+  "capitalHallLevel": 10,
+  "clanGoldSinkTotal": 16875413,
+  "districts": [
+   {
+    "id": 70000000,
+    "name": "Capital Peak",
+    "districtHallLevel": 10
+   },
+   {
+    "id": 70000001,
+    "name": "Barbarian Camp",
+    "districtHallLevel": 5
+   },
+   {
+    "id": 70000002,
+    "name": "Wizard Valley",
+    "districtHallLevel": 5
+   },
+   {
+    "id": 70000003,
+    "name": "Balloon Lagoon",
+    "districtHallLevel": 5
+   },
+   {
+    "id": 70000004,
+    "name": "Builder's Workshop",
+    "districtHallLevel": 5
+   },
+   {
+    "id": 70000005,
+    "name": "Dragon Cliffs",
+    "districtHallLevel": 5
+   },
+   {
+    "id": 70000006,
+    "name": "Golem Quarry",
+    "districtHallLevel": 5
+   },
+   {
+    "id": 70000007,
+    "name": "Skeleton Park",
+    "districtHallLevel": 4
+   },
+   {
+    "id": 70000008,
+    "name": "Goblin Mines",
+    "districtHallLevel": 4
+   }
+  ]
+ },
+ "chatLanguage": {
+  "id": 75000000,
+  "name": "English",
+  "languageCode": "EN"
+ }
+}

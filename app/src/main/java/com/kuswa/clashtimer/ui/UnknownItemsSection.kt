@@ -13,11 +13,7 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.size
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
-import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -28,8 +24,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import com.kuswa.clashtimer.core.Fallbacks
 import com.kuswa.clashtimer.core.UnknownItem
 import com.kuswa.clashtimer.core.UnknownItems
@@ -49,7 +45,7 @@ import kotlinx.coroutines.withContext
  * are stored on the phone only and beat the bundled data, so a game update doesn't need a new release.
  */
 @Composable
-fun UnknownItemsSection(exports: List<VillageExport>, user: UserItems) {
+fun UnknownItemsCard(exports: List<VillageExport>, user: UserItems) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     val repo = remember { StateRepository(context) }
@@ -75,22 +71,20 @@ fun UnknownItemsSection(exports: List<VillageExport>, user: UserItems) {
         }
     }
 
-    Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
-        Text("Unknown items", fontWeight = FontWeight.Bold, style = MaterialTheme.typography.titleMedium)
+    WoodCard(title = "Unknown items") {
         if (exports.isEmpty()) {
-            Text("Sync once to see your village's items here.", style = MaterialTheme.typography.bodySmall)
-            return@Column
+            Note("Sync once to see your village's items here.")
+            return@WoodCard
         }
         if (items.isEmpty()) {
-            Text("Every item in your village has a name and an icon.", style = MaterialTheme.typography.bodySmall)
-            return@Column
+            Note("Every item in your village has a name and an icon.", color = com.kuswa.clashtimer.ui.theme.Wood.Ok)
+            return@WoodCard
         }
-        Text(
+        CardText(
             "Items from a game update that this version doesn't know yet. Give them a name or an image; " +
                 "they stay on this phone and show on the widget right away.",
-            style = MaterialTheme.typography.bodySmall,
         )
-        message?.let { Text(it, style = MaterialTheme.typography.bodySmall) }
+        message?.let { Note(it, color = com.kuswa.clashtimer.ui.theme.Wood.Gold) }
         for (item in items) {
             UnknownItemRow(
                 item = item,
@@ -127,28 +121,31 @@ private fun UnknownItemRow(
     onRemoveIcon: () -> Unit,
 ) {
     var text by remember(item.item.dataId, item.userName) { mutableStateOf(item.userName ?: "") }
-    Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+    Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+        Groove()
         val missing = listOfNotNull("no name".takeIf { item.missingName }, "no icon".takeIf { item.missingIcon })
         Text(
             "${Fallbacks.kindLabel(item.item.kind)} ${item.item.dataId} · ${missing.joinToString(", ")}",
-            style = MaterialTheme.typography.bodyMedium,
+            style = lilita(13.5f),
         )
+        item.learnedName?.let {
+            Text("From the online API: $it" + if (item.userName != null) " (your name is shown instead)" else "", color = com.kuswa.clashtimer.ui.theme.Wood.Sub, fontSize = 12.sp)
+        }
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-            OutlinedTextField(
+            WoodTextField(
                 value = text,
                 onValueChange = { text = it.take(UserItems.MAX_NAME) },
-                label = { Text(if (item.missingName) "Name" else "Own name (optional)") },
-                singleLine = true,
+                placeholder = if (item.missingName) "Name" else "Own name (optional)",
                 modifier = Modifier.weight(1f),
             )
-            TextButton(onClick = { onSaveName(text) }, enabled = text.trim() != (item.userName ?: "")) { Text("Save") }
+            SlotButton("Save", tone = Tone.GOLD, enabled = text.trim() != (item.userName ?: ""), onClick = { onSaveName(text) })
         }
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             if (preview != null) {
                 Image(preview.asImageBitmap(), contentDescription = null, modifier = Modifier.size(32.dp))
             }
-            OutlinedButton(onClick = onPick) { Text(if (item.hasUserIcon) "Change image" else "Pick image") }
-            if (item.hasUserIcon) TextButton(onClick = onRemoveIcon) { Text("Remove image") }
+            SlotButton(if (item.hasUserIcon) "Change image" else "Pick image", onClick = onPick)
+            if (item.hasUserIcon) SlotButton("Remove image", tone = Tone.RED, onClick = onRemoveIcon)
         }
     }
 }

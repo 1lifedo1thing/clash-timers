@@ -3,49 +3,60 @@ package com.kuswa.clashtimer.core
 import com.kuswa.clashtimer.core.SampleExports.names
 import com.kuswa.clashtimer.core.SampleExports.times
 import org.junit.Assert.assertEquals
-import org.junit.Assert.assertFalse
-import org.junit.Assert.assertTrue
+import org.junit.Assert.assertNull
 import org.junit.Test
 
-/** The widget's player name is a setting, asked on first launch; empty or skipped = "Chief". */
+/** 1.2: the header name is per account; automatic = online name, else the tag. */
 class PlayerNameTest {
 
-    private val state: AppState = (SyncLogic.apply(AppState(), SampleExports.text("export_2.json"))
-        as SyncLogic.Outcome.Synced).state
+    private val textA = SampleExports.text("export_5.json")      // #TEST005
+    private val textB = SampleExports.text("alt_export_1.json")  // #TEST006
+    private val ab = AccountSync.apply(AccountSync.apply(Accounts(), textA).first, textB).first
 
-    private fun title(s: AppSettings, st: AppState = state) =
-        WidgetModelBuilder.build(st, s, names, times, st.export?.timestamp ?: 0).title
-
-    @Test fun defaultIsChiefAndPromptIsPending() {
-        val s = AppSettings()
-        assertTrue(s.needsPlayerName)
-        assertEquals("Chief", s.displayName)
-        assertEquals("Chief TH18", title(s))
-        assertEquals("Chief", title(s, AppState())) // no data yet
+    private fun title(a: Accounts, tag: String?): String {
+        val st = tag?.let(a.byTag::get) ?: AppState()
+        return WidgetModelBuilder.build(st, AppSettings(), names, times, st.export?.timestamp ?: 0, playerName = a.displayName(tag)).title
     }
 
-    @Test fun skippedOrEmptyMeansChiefAndIsNotAskedAgain() {
-        for (answer in listOf("", "   ")) {
-            val s = AppSettings(playerName = AppSettings.cleanName(answer))
-            assertFalse(s.needsPlayerName)
-            assertEquals("Chief", s.displayName)
-        }
+    @Test fun newAccountsAreNamedByTagUntilRenamed() {
+        assertEquals("#TEST005 TH19", title(ab, "#TEST005"))
+        assertEquals("Chief", title(Accounts(), null)) // no data yet
+        val renamed = ab.rename("#TEST005", "  Kuswa  ")
+        assertEquals("Kuswa TH19", title(renamed, "#TEST005"))
+        assertEquals("#TEST006 TH16", title(renamed, "#TEST006"))
+        // Blank = automatic again.
+        assertNull(renamed.rename("#TEST005", "  ").byTag.getValue("#TEST005").playerName)
     }
 
-    @Test fun chosenNameIsShown() {
-        val s = AppSettings(playerName = AppSettings.cleanName("  Aisha  "))
-        assertEquals("Aisha", s.playerName)
-        assertEquals("Aisha TH18", title(s))
+    @Test fun onlineNameBeatsTagButNotOwnName() {
+        val online = ab.update("#TEST006") { it.copy(apiName = "AltChief") }
+        assertEquals("AltChief", online.displayName("#TEST006"))
+        assertEquals("Mine", online.rename("#TEST006", "Mine").displayName("#TEST006"))
+    }
+
+    @Test fun legacyGlobalNameMovesToEveryExistingAccount() {
+        val migrated = ab.rename("#TEST006", "Alt").withLegacyName("Kuswa")
+        assertEquals("Kuswa", migrated.displayName("#TEST005"))
+        assertEquals("Alt", migrated.displayName("#TEST006")) // own name kept
+        assertEquals(ab, ab.withLegacyName("   ")) // old "Chief" (asked, left empty) changes nothing
+        assertEquals(ab, ab.withLegacyName(null))
+    }
+
+    @Test fun nameSurvivesResync() {
+        val named = ab.rename("#TEST005", "Kuswa").update("#TEST005") { it.copy(apiName = "K") }
+        val t = SampleExports.export5.timestamp
+        val again = AccountSync.apply(named, textA.replace("\"timestamp\":$t", "\"timestamp\":${t + 60}")).first
+        assertEquals("Kuswa", again.byTag.getValue("#TEST005").playerName)
+        assertEquals("K", again.byTag.getValue("#TEST005").apiName)
+    }
+
+    @Test fun exportNameIsUsedForANewAccount() {
+        val withName = textB.replaceFirst("{", "{\"name\":\"Exported\",")
+        val a = AccountSync.apply(Accounts(), withName).first
+        assertEquals("Exported", a.displayName("#TEST006"))
     }
 
     @Test fun longNamesAreCut() {
         assertEquals(AppSettings.MAX_PLAYER_NAME, AppSettings.cleanName("A".repeat(40)).length)
-    }
-
-    @Test fun nameSurvivesJsonAndOldSettingsHaveNone() {
-        val s = AppSettings(playerName = "Aisha")
-        assertEquals(s, AppSettings.decode(s.encode()))
-        // Settings saved by an older version (no playerName key) → the prompt shows once.
-        assertTrue(AppSettings.decode("""{"liveCountdown":false}""").needsPlayerName)
     }
 }

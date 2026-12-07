@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ranked: in the promotion zone (green up chevron); drawn, the widget font has no symbol glyphs -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:pathData="M12,4.5 L21,13.5 L17.5,17 L12,11.5 L6.5,17 L3,13.5 Z" android:fillColor="#6FD34A" android:strokeColor="#1E4A12" android:strokeWidth="1.4" android:strokeLineJoin="round" />
+</vector>

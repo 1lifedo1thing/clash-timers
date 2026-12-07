@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- singleLine (from WidgetText) + gravity end scrolls the trophies out of sight: maxLines instead. -->
+<!-- One of the Ranked widget's last battles: sword (attack) or shield (defense), opponent, stars, trophies. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="22dp"
+    android:layout_marginTop="2dp"
+    android:background="@drawable/row_slot"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="4dp"
+    android:paddingEnd="6dp">
+
+    <ImageView
+        android:id="@+id/battle_icon"
+        android:layout_width="15dp"
+        android:layout_height="15dp"
+        android:layout_marginEnd="5dp"
+        android:src="@drawable/ic_sword" />
+
+    <TextView
+        android:id="@+id/battle_name"
+        style="@style/WidgetText.Name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:ellipsize="end"
+        android:textSize="11.5dp" />
+
+    <ImageView
+        android:id="@+id/battle_stars"
+        android:layout_width="30dp"
+        android:layout_height="10dp"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="6dp"
+        android:src="@drawable/ic_stars_3" />
+
+    <TextView
+        android:id="@+id/battle_trophies"
+        style="@style/WidgetText.Time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="end"
+        android:maxLines="1"
+        android:minWidth="28dp"
+        android:singleLine="false"
+        android:textSize="11.5dp" />
+</LinearLayout>

@@ -50,6 +50,8 @@ data class VillageExport(
     val tag: String,
     /** UNIX seconds when the export was copied — T0 for the timer engine. */
     val timestamp: Long,
+    /** Root `name`, if an export ever carries one (none of the samples do). */
+    val playerName: String? = null,
     val townHallLevel: Int?,
     /** Sum of `cnt` over Builder's Hut entries (1000015). */
     val builderHutCount: Int,
@@ -70,6 +72,8 @@ data class VillageExport(
     val petBoostRemaining: Long? = null,
     /** Every item the export lists in the sections the app names (for the "Unknown items" screen). */
     val items: List<ExportItem> = emptyList(),
+    /** `units` data ID → current level (1.2: matches unnamed squads to the online API, [SquadNames]). */
+    val troopLevels: Map<Int, Int> = emptyMap(),
 ) {
     /** Builders derived from the export: huts + B.O.B. Null if no huts were found. */
     val derivedTotalBuilders: Int?

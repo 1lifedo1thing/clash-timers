@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ranked: a small gold caption before a row of battle cells ("LAST"); added at runtime. -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/caption"
+    style="@style/WidgetText.Section"
+    android:layout_width="wrap_content"
+    android:layout_height="match_parent"
+    android:layout_marginStart="2dp"
+    android:layout_marginEnd="5dp"
+    android:gravity="center_vertical"
+    android:textSize="9.5dp" />

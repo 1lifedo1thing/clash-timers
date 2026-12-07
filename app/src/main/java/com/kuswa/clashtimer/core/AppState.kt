@@ -22,6 +22,13 @@ data class AppState(
     val firstRemaining: Map<String, Long> = emptyMap(),
     /** Keys of finished jobs that already got a "… free" notification (reset by every sync). */
     val notified: Set<String> = emptySet(),
+    /**
+     * Name on this account's widget header (1.2: per account). null = automatic: the name from the
+     * online profile once known, else the tag. Set from the old global name on the first start of 1.2.
+     */
+    val playerName: String? = null,
+    /** Player name from the online profile (/players), so the header has a name before the API answers again. */
+    val apiName: String? = null,
 ) {
     /** The parsed export, or null if nothing has been synced yet. */
     val export: VillageExport? by lazy {
@@ -51,19 +58,17 @@ data class AppSettings(
      */
     val liveCountdown: Boolean = true,
     /**
-     * Name on the widget header. The export has no player name, so the app asks on first launch.
-     * null = never asked (the prompt shows); blank = asked and left empty ([DEFAULT_PLAYER_NAME]).
+     * 1.0–1.1: the one global header name. Since 1.2 names are per account ([AppState.playerName]); this is
+     * read once, to give every existing account the old name.
      */
     val playerName: String? = null,
     /** Time left (default), finish time (`Thu 18:36`) or both (`1d 4h · Thu 18:36`) on running rows. */
     val countdownStyle: CountdownStyle = CountdownStyle.TIME_LEFT,
+    /** Online refresh interval in minutes (15, 30 or 60; 1.2 part 3). */
+    val onlineRefreshMinutes: Int = 30,
+    /** Opacity, theme and text size of every widget (1.2 part 6). */
+    val look: WidgetLook = WidgetLook(),
 ) {
-    /** The name the widget shows: [playerName], or [DEFAULT_PLAYER_NAME] if it is missing or blank. */
-    val displayName: String get() = playerName?.trim()?.takeIf { it.isNotEmpty() } ?: DEFAULT_PLAYER_NAME
-
-    /** True until the first-launch name prompt has been answered (or dismissed). */
-    val needsPlayerName: Boolean get() = playerName == null
-
 
     fun totalBuilders(export: VillageExport?): Int {
         val base = totalBuildersOverride ?: export?.derivedTotalBuilders ?: DEFAULT_TOTAL_BUILDERS
@@ -76,10 +81,10 @@ data class AppSettings(
     companion object {
         const val DEFAULT_TOTAL_BUILDERS = 6
         const val DEFAULT_PLAYER_NAME = "Chief"
-        /** Longest name accepted by the prompt, so the header fits beside the Sync button. */
+        /** Longest account name, so the header fits beside the Sync button. */
         const val MAX_PLAYER_NAME = 16
 
-        /** What the prompt stores: trimmed and cut to [MAX_PLAYER_NAME]; empty means "use Chief". */
+        /** What a rename stores: trimmed and cut to [MAX_PLAYER_NAME]; empty means "automatic". */
         fun cleanName(input: String): String = input.trim().take(MAX_PLAYER_NAME).trim()
 
         fun decode(text: String?): AppSettings =

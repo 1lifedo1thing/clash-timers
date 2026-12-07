@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1.2 part 6: War (part 5), drawn by WarRenderer for every size class (SMALL/TINY/WIDE/TALL/MEDIUM/FULL/LARGE), so it
+     can be resized far below its target. updatePeriodMillis (30 min) is only a safety net: exact alarms
+     redraw at each minute of the time left and when the "updated" footer changes; WorkManager refreshes the data. The preview image is a screenshot test
+     render with demo data (ScreenshotTest, recorded with -Precord=true). -->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/widget_description_war"
+    android:initialLayout="@layout/widget_preview_loading"
+    android:previewImage="@drawable/widget_preview_war"
+    android:previewLayout="@layout/widget_preview_war"
+    android:minWidth="250dp"
+    android:minHeight="180dp"
+    android:minResizeWidth="40dp"
+    android:minResizeHeight="40dp"
+    android:targetCellWidth="4"
+    android:targetCellHeight="3"
+    android:resizeMode="horizontal|vertical"
+    android:updatePeriodMillis="1800000"
+    android:widgetCategory="home_screen" />

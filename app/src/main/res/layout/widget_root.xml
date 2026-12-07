@@ -8,16 +8,29 @@
     android:layout_height="match_parent"
     android:background="@android:color/transparent">
 
+    <!-- 1.2: the panel is an image behind the content, so its opacity (setImageAlpha) and theme can change
+         at render time; it follows the system corner radius on Android 12+ (drawable-v31). -->
+    <FrameLayout
+        android:id="@+id/panel_frame"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top">
+
+    <ImageView
+        android:id="@+id/panel_bg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitXY"
+        android:src="@drawable/widget_panel" />
+
     <LinearLayout
         android:id="@+id/panel"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_gravity="top"
-        android:background="@drawable/widget_panel"
         android:orientation="vertical"
         android:padding="10dp">
 
-        <!-- Header: the whole row is the Sync button. -->
+        <!-- Header: the name cycles this widget's account (1.2); the gold button syncs. -->
         <LinearLayout
             android:id="@+id/header"
             android:layout_width="match_parent"
@@ -576,4 +589,5 @@
                 android:textSize="12dp" />
         </LinearLayout>
     </LinearLayout>
+    </FrameLayout>
 </FrameLayout>

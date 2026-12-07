@@ -1,6 +1,18 @@
 <resources>
     <string name="app_name">Clash Timers</string>
     <string name="widget_name">Clash Timers</string>
+    <string name="widget_name_builders">Builders only</string>
+    <string name="widget_name_labpets">Lab &amp; Pets</string>
+    <string name="widget_name_next">Next free builder</string>
+    <string name="widget_name_ranked">Ranked</string>
+    <string name="widget_name_war">War</string>
+    <string name="widget_name_combined">Everything</string>
+    <string name="widget_description_combined">Builders, lab and pets with your war and ranked group under them, in one tall widget (war and ranked need your API key)</string>
+    <string name="widget_description_war">Your clan war or CWL day: score, time left and your attacks (needs your API key)</string>
+    <string name="widget_description_ranked">Ranked group this week: rank, trophies, defenses and last battles (needs your API key)</string>
+    <string name="widget_description_builders">Every builder and its countdown</string>
+    <string name="widget_description_labpets">Laboratory and pet house timers</string>
+    <string name="widget_description_next">Countdown to the next free builder</string>
     <string name="widget_description">Builder, lab and pet house timers from your village data export</string>
     <string name="tile_label">Clash Sync</string>
 </resources>

@@ -7,9 +7,10 @@ package com.kuswa.clashtimer.widget
 object TapCodes {
     private const val BASE = 1_000
 
-    fun requestCode(action: String, arg: String): Int {
+    /** [widgetId]: the widget the button is on (1.2: each widget acts on its own account). */
+    fun requestCode(action: String, arg: String, widgetId: Int = 0): Int {
         // Stable across renders (String.hashCode is specified), never 0..BASE-1.
-        val h = "$action/$arg".hashCode() and 0x3FFFFFFF
+        val h = "$action/$arg/$widgetId".hashCode() and 0x3FFFFFFF
         return BASE + h % (Int.MAX_VALUE / 2 - BASE)
     }
 }

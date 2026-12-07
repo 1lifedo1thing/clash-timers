@@ -18,6 +18,17 @@ val signingProps: Properties? = signingPropsFile.takeIf { it.isFile }?.let { f -
     Properties().apply { f.inputStream().use(::load) }
 }
 
+/**
+ * Development API key (1.2): `COC_API_KEY` in local.properties (never committed), or the environment.
+ * Only debug builds get it (as BuildConfig.DEV_COC_API_KEY); release builds use the key saved in the app.
+ */
+val devCocApiKey: String = run {
+    val props = Properties()
+    rootProject.file("local.properties").takeIf { it.isFile }?.inputStream()?.use(props::load)
+    (props.getProperty("COC_API_KEY") ?: System.getenv("COC_API_KEY") ?: "").trim()
+}
+fun javaString(s: String) = "\"" + s.replace("\\", "\\\\").replace("\"", "\\\"") + "\""
+
 android {
     namespace = "com.kuswa.clashtimer"
     compileSdk {
@@ -29,8 +40,8 @@ android {
         minSdk = 26
         targetSdk = 37
         // Bump both for every release; a lower versionCode can't install over a higher one.
-        versionCode = 4
-        versionName = "1.1.0"
+        versionCode = 5
+        versionName = "1.2.0"
         // Shown in crash reports (crash/CrashReporter.kt). R8 is off in every build (see release below).
         manifestPlaceholders["r8"] = "off"
 
@@ -49,7 +60,11 @@ android {
     }
 
     buildTypes {
+        debug {
+            buildConfigField("String", "DEV_COC_API_KEY", javaString(devCocApiKey))
+        }
         release {
+            buildConfigField("String", "DEV_COC_API_KEY", "\"\"")
             // Without keystore.properties Gradle builds app-release-unsigned.apk, which phones refuse to install.
             signingConfig = signingConfigs.findByName("release")
             // R8 is OFF on purpose: 1.0.1's R8 build crashed at start-up on Android 10
@@ -67,6 +82,11 @@ android {
     }
     buildFeatures {
         compose = true
+        buildConfig = true
+    }
+    testOptions {
+        // Robolectric screenshot tests (part 6) inflate the real layouts, drawables and font.
+        unitTests.isIncludeAndroidResources = true
     }
 }
 
@@ -81,7 +101,12 @@ dependencies {
     implementation(libs.androidx.lifecycle.runtime.ktx)
     implementation(libs.kotlinx.serialization.json)
     implementation(libs.androidx.datastore.preferences)
+    implementation(libs.okhttp)
+    implementation(libs.androidx.work.runtime)
     testImplementation(libs.junit)
+    testImplementation(libs.okhttp.mockwebserver)
+    testImplementation(libs.robolectric)
+    testImplementation(libs.androidx.test.core)
     androidTestImplementation(platform(libs.androidx.compose.bom))
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
     androidTestImplementation(libs.androidx.espresso.core)
@@ -109,4 +134,13 @@ tasks.register<ArchiveReleaseTask>("archiveRelease") {
     dependsOn("assembleRelease")
     apk.set(layout.buildDirectory.file("outputs/apk/release/app-release.apk"))
     apkOut.set(rootProject.layout.projectDirectory.file("ClashTimers-$releaseVersion.apk"))
+}
+
+// Unit tests run on JDK 21: Robolectric 4.14 (the newest that loads its native graphics from a
+// user folder with a space in it) can't instrument JDK 25 class files. Gradle downloads JDK 21 once.
+tasks.withType<Test>().configureEach {
+    javaLauncher.set(javaToolchains.launcherFor { languageVersion.set(JavaLanguageVersion.of(21)) })
+    // Screenshot tests (part 6) write their images here; -Precord=true re-records the goldens.
+    systemProperty("screenshots.dir", rootProject.file("app/src/test/screenshots").absolutePath)
+    systemProperty("screenshots.record", (findProperty("record") as String?) ?: "false")
 }

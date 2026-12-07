@@ -7,6 +7,10 @@ object WidgetActions {
     const val HELPER = "helper"
     const val ADD_BOOST = "add"
     const val UNDO_BOOST = "undo"
+    /** Header name: cycle this widget's account (1.2). Handled by the receiver, not by [apply]. */
+    const val ACCOUNT = "account"
+    /** Online widgets' ⟳: refresh the API data now (1.2 part 4). Handled by the receiver. */
+    const val ONLINE_REFRESH = "online"
 
     /**
      * Green `+` / gold `H` on a row. `+` links the category's helper to [jobKey], moving it off any

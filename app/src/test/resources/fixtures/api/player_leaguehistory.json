@@ -1,0 +1,43 @@
+{
+ "items": [
+  {
+   "leagueSeasonId": 1792990800,
+   "leagueTrophies": 844,
+   "leagueTierId": 105000033,
+   "placement": 5,
+   "attackWins": 18,
+   "attackLosses": 0,
+   "attackStars": 0,
+   "defenseWins": 0,
+   "defenseLosses": 15,
+   "defenseStars": 34,
+   "maxBattles": 18
+  },
+  {
+   "leagueSeasonId": 1794200400,
+   "leagueTrophies": 1086,
+   "leagueTierId": 105000034,
+   "placement": 19,
+   "attackWins": 24,
+   "attackLosses": 0,
+   "attackStars": 0,
+   "defenseWins": 1,
+   "defenseLosses": 22,
+   "defenseStars": 45,
+   "maxBattles": 24
+  },
+  {
+   "leagueSeasonId": 1794805200,
+   "leagueTrophies": 727,
+   "leagueTierId": 105000034,
+   "placement": 90,
+   "attackWins": 24,
+   "attackLosses": 0,
+   "attackStars": 0,
+   "defenseWins": 0,
+   "defenseLosses": 24,
+   "defenseStars": 63,
+   "maxBattles": 24
+  }
+ ]
+}

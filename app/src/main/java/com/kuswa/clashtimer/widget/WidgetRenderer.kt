@@ -15,113 +15,407 @@ import android.text.Spanned
 import android.text.style.AbsoluteSizeSpan
 import android.text.style.ForegroundColorSpan
 import android.util.LruCache
+import android.util.SizeF
 import android.view.View
 import android.widget.RemoteViews
 import androidx.annotation.DrawableRes
 import androidx.annotation.IdRes
 import com.kuswa.clashtimer.R
+import com.kuswa.clashtimer.core.AppSettings
 import com.kuswa.clashtimer.core.BoostPill
-import com.kuswa.clashtimer.core.WidgetActions
 import com.kuswa.clashtimer.core.Countdown
+import com.kuswa.clashtimer.core.CountdownStyle
+import com.kuswa.clashtimer.core.FallbackIcon
 import com.kuswa.clashtimer.core.Finish
 import com.kuswa.clashtimer.core.FooterPart
 import com.kuswa.clashtimer.core.FooterTone
+import com.kuswa.clashtimer.core.GameIds
+import com.kuswa.clashtimer.core.LayoutMode
 import com.kuswa.clashtimer.core.RowButton
 import com.kuswa.clashtimer.core.RowKind
+import com.kuswa.clashtimer.core.SizeClass
+import com.kuswa.clashtimer.core.WidgetActions
+import com.kuswa.clashtimer.core.WidgetContent
+import com.kuswa.clashtimer.core.WidgetKind
+import com.kuswa.clashtimer.core.WidgetLayout
+import com.kuswa.clashtimer.core.WidgetLook
 import com.kuswa.clashtimer.core.WidgetModel
 import com.kuswa.clashtimer.core.WidgetModelBuilder
 import com.kuswa.clashtimer.core.WidgetRow
-import com.kuswa.clashtimer.core.CountdownStyle
-import com.kuswa.clashtimer.core.FallbackIcon
-import com.kuswa.clashtimer.core.LayoutMode
-import com.kuswa.clashtimer.core.WidgetLayout
 import com.kuswa.clashtimer.sync.SyncActivity
+import com.kuswa.clashtimer.widget.WidgetTokens.Layout
+import com.kuswa.clashtimer.widget.WidgetTokens.Painter
+import com.kuswa.clashtimer.widget.WidgetTokens.Role
+import com.kuswa.clashtimer.widget.WidgetTokens.Size
 import java.io.File
+import kotlin.math.ceil
 import kotlin.math.roundToInt
 
-/** Maps a [WidgetModel] onto `widget_root.xml` + one `widget_row*.xml` per row. */
+/**
+ * Maps a [WidgetModel] onto the widget layouts (1.2 part 6): one renderer for every picker entry
+ * ([WidgetKind]), every size class ([SizeClass]) and the shared look settings ([WidgetLook]).
+ *
+ * - TINY: `widget_tiny.xml`, the next free builder (or lab/pet) and its countdown.
+ * - SMALL / TALL: `widget_list.xml` with one-line rows (`widget_row_narrow.xml`).
+ * - WIDE: `widget_list.xml` with chips (`widget_chip.xml`) in one or two rows.
+ * - MEDIUM / FULL / LARGE: `widget_root.xml` + `widget_row*.xml`, the full design.
+ *
+ * On Android 12+ one RemoteViews per size the launcher may show (portrait, landscape) is sent, so the
+ * launcher switches between them without asking the app.
+ */
 class WidgetRenderer(private val context: Context) {
 
     private val pkg = context.packageName
     private val icons = WidgetIcons.get(context)
     private val density = context.resources.displayMetrics.density
+    private var widgetId = 0
+
+    /**
+     * True when the last [render] drew minute text that changes on its own (chips, a TINY day count, rows
+     * without the live countdown): the updater then also schedules the minute edges.
+     */
+    var usedStaticText = false
+        private set
+
+    /** The settings a render depends on. */
+    data class Look(
+        val live: Boolean = true,
+        val style: CountdownStyle = CountdownStyle.TIME_LEFT,
+        val look: WidgetLook = WidgetLook(),
+    ) {
+        companion object {
+            fun of(s: AppSettings) = Look(s.liveCountdown, s.countdownStyle, s.look)
+        }
+    }
 
     fun render(
         model: WidgetModel,
-        liveCountdown: Boolean,
+        kind: WidgetKind,
+        look: Look,
         options: Bundle?,
-        style: CountdownStyle = CountdownStyle.TIME_LEFT,
+        /** The widget drawn: its buttons act on its own account, and its name cycles the account. */
+        widgetId: Int = 0,
+        nowMs: Long = System.currentTimeMillis(),
+        elapsed: Long = SystemClock.elapsedRealtime(),
     ): RemoteViews {
-        val rv = RemoteViews(pkg, R.layout.widget_root)
+        usedStaticText = false
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+            val sizes = reportedSizes(options)
+            if (sizes.size > 1) {
+                return RemoteViews(sizes.associateWith { renderSized(model, kind, look, it.width, it.height, widgetId, nowMs, elapsed) })
+            }
+        }
+        val w = reportedWidthDp(options)?.toFloat() ?: kind.defaultWidthDp
+        val h = reportedHeightDp(options)?.toFloat() ?: kind.defaultHeightDp
+        return renderSized(model, kind, look, w, h, widgetId, nowMs, elapsed)
+    }
+
+    /** One size: picks the size class and draws its layout. Used directly by the screenshot tests. */
+    fun renderSized(
+        model: WidgetModel,
+        kind: WidgetKind,
+        look: Look,
+        widthDp: Float,
+        heightDp: Float,
+        widgetId: Int = 0,
+        nowMs: Long = System.currentTimeMillis(),
+        elapsed: Long = SystemClock.elapsedRealtime(),
+    ): RemoteViews {
+        this.widgetId = widgetId
+        val size = kind.sizeClass(widthDp, heightDp)
+        val p = Painter(WidgetTokens.paint(look.look.theme, context.resources.configuration), look.look.scale(size))
+        val t = Ctx(model, kind, look, p, widthDp, heightDp, nowMs, elapsed)
+        return when (size) {
+            SizeClass.TINY -> tiny(t)
+            SizeClass.SMALL, SizeClass.TALL -> list(t, size)
+            SizeClass.WIDE -> chips(t)
+            SizeClass.MEDIUM, SizeClass.FULL, SizeClass.LARGE -> full(t, size)
+        }
+    }
+
+    private class Ctx(
+        val model: WidgetModel, val kind: WidgetKind, val look: Look, val p: Painter,
+        val w: Float, val h: Float, val nowMs: Long, val elapsed: Long,
+    )
+
+    private fun panel(rv: RemoteViews, look: WidgetLook) {
+        rv.setInt(R.id.panel_bg, "setImageAlpha", look.alpha)
+    }
+
+    /** A row whose finish is within [Finish.GRACE_SEC] of now is drawn as finished (never a chronometer at 0). */
+    private fun settled(row: WidgetRow, nowMs: Long): WidgetRow =
+        if (row.kind == RowKind.RUNNING && row.finishAt != null && Finish.isDone(row.finishAt, nowMs / 1000)) {
+            row.copy(kind = RowKind.COMPLETED, button = RowButton.NONE, remaining = 0, progress = 1f)
+        } else row
+
+    // ---------------------------------------------------------------- TINY
+
+    private fun tiny(t: Ctx): RemoteViews {
+        val rv = RemoteViews(pkg, t.p.layout(Layout.TINY))
+        panel(rv, t.look.look)
+        rv.setOnClickPendingIntent(R.id.panel, syncIntent())
+        val iconPx = (22 * density).roundToInt()
+        val narrow = t.w < 100
+        val timeDp = if (narrow) Size.TINY_TIME_NARROW else Size.TINY_TIME
+        t.p.size(rv, R.id.tiny_chrono, timeDp, always = true)
+        t.p.size(rv, R.id.tiny_text, timeDp, always = true)
+        t.p.size(rv, R.id.tiny_label, Size.TINY_LABEL)
+        fun text(s: String) {
+            rv.setViewVisibility(R.id.tiny_chrono, View.GONE)
+            rv.setViewVisibility(R.id.tiny_text, View.VISIBLE)
+            rv.setTextViewText(R.id.tiny_text, s)
+        }
+        fun label(s: String) {
+            if (t.w >= 110) {
+                rv.setViewVisibility(R.id.tiny_label, View.VISIBLE)
+                rv.setTextViewText(R.id.tiny_label, s)
+            }
+        }
+
+        if (!t.model.hasData) {
+            rv.setImageViewResource(R.id.tiny_icon, R.drawable.ic_sync)
+            text("Sync")
+            return rv
+        }
+        val row = WidgetContent.tinyRow(t.model, t.kind)?.let { settled(it, t.nowMs) }
+        if (t.kind.builders && (row == null || row.kind != RowKind.RUNNING)) {
+            // Every regular builder is free: say how many instead of a countdown.
+            setIcon(rv, R.id.tiny_icon, listOf(GameIds.BUILDERS_HUT), FallbackIcon.BUILDING, iconPx)
+            text("${WidgetContent.freeBuilders(t.model)} free")
+            label("Builders")
+            return rv
+        }
+        row ?: return rv
+        setIcon(rv, R.id.tiny_icon, row.iconIds, row.fallbackIcon, iconPx)
+        label(row.name)
+        when (row.kind) {
+            RowKind.RUNNING -> {
+                val finishAt = row.finishAt
+                // A 1×1 has no room for `1d 00:02:31`: whole days and hours until the last 10 hours.
+                val short = narrow && row.remaining >= SHORT_TIME_SEC
+                val segment = if (t.look.live && t.look.style == CountdownStyle.TIME_LEFT && !short) {
+                    finishAt?.let { Countdown.segment(it, t.nowMs) }
+                } else null
+                if (segment != null) {
+                    rv.setChronometer(R.id.tiny_chrono, t.elapsed + segment.chronometerMs, segment.format, true)
+                    rv.setChronometerCountDown(R.id.tiny_chrono, true)
+                } else {
+                    val static = if (t.look.style == CountdownStyle.FINISH_TIME) row.finishClock else null
+                    if (static == null) usedStaticText = true
+                    text(static ?: finishAt?.let { WidgetModelBuilder.formatRemaining(maxOf(0, it - t.nowMs / 1000)) } ?: row.staticStatus)
+                }
+            }
+            RowKind.COMPLETED -> text("Done")
+            RowKind.IDLE -> text(WidgetModelBuilder.IDLE)
+        }
+        return rv
+    }
+
+    // ---------------------------------------------------------------- SMALL / TALL
+
+    private fun list(t: Ctx, size: SizeClass): RemoteViews {
+        val rv = listShell(t, showName = true)
+        if (!t.model.hasData) return rv
+        val fit = WidgetContent.narrowFit(t.h, t.p.scale)
+        val rows = when (size) {
+            SizeClass.SMALL -> WidgetContent.smallRows(t.model, t.kind).take(fit)
+            else -> WidgetContent.tallRows(t.model, t.kind, fit)
+        }
+        rv.removeAllViews(R.id.list_rows)
+        rows.forEach { rv.addView(R.id.list_rows, narrowRow(settled(it, t.nowMs), t)) }
+        return rv
+    }
+
+    /** The name line, the panel, the tap targets and the no-data text of `widget_list.xml`. */
+    private fun listShell(t: Ctx, showName: Boolean): RemoteViews {
+        val rv = RemoteViews(pkg, t.p.layout(Layout.LIST))
+        panel(rv, t.look.look)
+        rv.setOnClickPendingIntent(R.id.panel, syncIntent())
+        if (showName) {
+            rv.setTextViewText(R.id.who, title(t.model, t.p, Size.TITLE_SMALL))
+            t.p.size(rv, R.id.who, Size.TITLE_SMALL)
+            rv.setOnClickPendingIntent(R.id.who, tapIntent(WidgetActions.ACCOUNT, "next"))
+        } else {
+            rv.setViewVisibility(R.id.who, View.GONE)
+        }
+        if (!t.model.hasData) {
+            rv.setViewVisibility(R.id.list_rows, View.GONE)
+            rv.setViewVisibility(R.id.list_empty, View.VISIBLE)
+            rv.setTextViewText(R.id.list_empty, if (t.model.syncFailed) WidgetModelBuilder.SYNC_FAILED else WidgetModelBuilder.NO_DATA)
+            t.p.size(rv, R.id.list_empty, Size.FOOTER)
+        }
+        return rv
+    }
+
+    private fun narrowRow(row: WidgetRow, t: Ctx): RemoteViews {
+        val v = RemoteViews(pkg, t.p.layout(Layout.ROW_NARROW))
+        setIcon(v, R.id.row_icon, row.iconIds, row.fallbackIcon, (18 * density).roundToInt())
+        v.setTextViewText(R.id.row_name, row.name)
+        t.p.size(v, R.id.row_name, Size.NARROW_NAME)
+        if (row.goblin) t.p.color(v, R.id.row_name, Role.GOBLIN)
+        t.p.size(v, R.id.row_chrono, Size.NARROW_TIME)
+        t.p.size(v, R.id.row_text, Size.NARROW_TIME)
+        when (row.kind) {
+            RowKind.RUNNING -> {
+                v.setProgressBar(R.id.row_fill, 1000, (row.progress * 1000).roundToInt(), false)
+                runningTime(v, row, t, narrow = true)
+            }
+            RowKind.COMPLETED, RowKind.IDLE -> {
+                v.setViewVisibility(R.id.row_fill, View.GONE)
+                v.setInt(R.id.row, "setBackgroundResource", t.p.drawable(WidgetTokens.Drawable.ROW_DONE))
+                v.setViewVisibility(R.id.row_chrono, View.GONE)
+                v.setViewVisibility(R.id.row_text, View.VISIBLE)
+                v.setTextViewText(R.id.row_text, if (row.kind == RowKind.COMPLETED) "Done" else WidgetModelBuilder.IDLE)
+                if (row.kind == RowKind.COMPLETED) v.setViewVisibility(R.id.row_check, View.VISIBLE)
+            }
+        }
+        return v
+    }
+
+    /** A running row's time: a ticking chronometer, or static text (`1d 20h`, `Thu 18:36`). */
+    private fun runningTime(v: RemoteViews, row: WidgetRow, t: Ctx, narrow: Boolean) {
+        // Narrow rows keep room for the name: `3d 9h` until the last 10 hours, then the ticking countdown.
+        val ticking = t.look.live && t.look.style == CountdownStyle.TIME_LEFT && !(narrow && row.remaining >= SHORT_TIME_SEC)
+        val segment = if (ticking) row.finishAt?.let { Countdown.segment(it, t.nowMs) } else null
+        if (segment != null) {
+            v.setChronometer(R.id.row_chrono, t.elapsed + segment.chronometerMs, segment.format, true)
+            v.setChronometerCountDown(R.id.row_chrono, true)
+            return
+        }
+        v.setViewVisibility(R.id.row_chrono, View.GONE)
+        v.setViewVisibility(R.id.row_text, View.VISIBLE)
+        // Narrow rows have no room for `1d 4h · Thu 18:36`: the time left only.
+        val style = if (narrow && t.look.style == CountdownStyle.BOTH) CountdownStyle.TIME_LEFT else t.look.style
+        if (style != CountdownStyle.FINISH_TIME) usedStaticText = true
+        v.setTextViewText(R.id.row_text, row.statusText(style))
+    }
+
+    // ---------------------------------------------------------------- WIDE
+
+    private fun chips(t: Ctx): RemoteViews {
+        val rv = listShell(t, showName = WidgetContent.wideShowsName(t.h))
+        if (!t.model.hasData) return rv
+        rv.setViewVisibility(R.id.list_rows, View.GONE)
+        val perRow = WidgetContent.chipsPerRow(t.w, t.p.scale)
+        val rowsAllowed = WidgetContent.chipRows(t.h)
+        val tail = buildList { if (t.kind.lab) addAll(t.model.labRows); if (t.kind.pets) add(t.model.petRow) }
+        val builders = if (t.kind.builders) t.model.builderRows else emptyList()
+        val items = builders.take((perRow * rowsAllowed - tail.size).coerceAtLeast(0)) + tail
+        val first = if (items.size <= perRow || rowsAllowed == 1) items.take(perRow) else items.take(ceil(items.size / 2.0).toInt())
+        val second = if (rowsAllowed == 1) emptyList() else items.drop(first.size)
+        usedStaticText = true
+        fun fill(@IdRes container: Int, chips: List<WidgetRow>) {
+            rv.removeAllViews(container)
+            rv.setViewVisibility(container, if (chips.isEmpty()) View.GONE else View.VISIBLE)
+            chips.forEach { rv.addView(container, chip(settled(it, t.nowMs), t)) }
+        }
+        fill(R.id.chips_row1, first)
+        fill(R.id.chips_row2, second)
+        return rv
+    }
+
+    private fun chip(row: WidgetRow, t: Ctx): RemoteViews {
+        val v = RemoteViews(pkg, t.p.layout(Layout.CHIP))
+        setIcon(v, R.id.chip_icon, row.iconIds, row.fallbackIcon, (18 * density).roundToInt())
+        v.setTextViewText(R.id.chip_text, WidgetContent.chipText(row, t.nowMs / 1000))
+        t.p.size(v, R.id.chip_text, Size.CHIP)
+        if (row.goblin) t.p.color(v, R.id.chip_text, Role.GOBLIN)
+        if (row.kind != RowKind.RUNNING) v.setInt(R.id.chip, "setBackgroundResource", t.p.drawable(WidgetTokens.Drawable.ROW_DONE))
+        return v
+    }
+
+    // ---------------------------------------------------------------- MEDIUM / FULL / LARGE
+
+    private fun full(t: Ctx, size: SizeClass): RemoteViews {
+        val model = t.model
+        val p = t.p
+        val rv = RemoteViews(pkg, p.layout(Layout.ROOT))
+        panel(rv, t.look.look)
         val sync = syncIntent()
-        rv.setOnClickPendingIntent(R.id.header, sync)
+        // 1.2: the name cycles this widget's account (each account, then "auto"); Sync is its own button.
+        rv.setOnClickPendingIntent(R.id.who, tapIntent(WidgetActions.ACCOUNT, "next"))
         rv.setOnClickPendingIntent(R.id.sync_button, sync)
-        rv.setTextViewText(R.id.who, title(model))
+        rv.setTextViewText(R.id.who, title(model, p, Size.TITLE))
+        p.size(rv, R.id.who, Size.TITLE)
 
         if (!model.hasData) {
             rv.setViewVisibility(R.id.content, View.GONE)
             rv.setViewVisibility(R.id.empty, View.VISIBLE)
             rv.setOnClickPendingIntent(R.id.empty, sync)
             rv.setTextViewText(R.id.empty_text, if (model.syncFailed) WidgetModelBuilder.SYNC_FAILED else WidgetModelBuilder.NO_DATA)
+            p.size(rv, R.id.empty_text, Size.EMPTY)
             return rv
         }
         rv.setViewVisibility(R.id.empty, View.GONE)
         rv.setViewVisibility(R.id.content, View.VISIBLE)
 
-        rv.setTextViewText(R.id.builders_label, buildersLabel(model))
-        pill(rv, PillIds(R.id.pill_bite, R.id.pill_bite_add, R.id.pill_bite_undo, R.id.pill_bite_icon, R.id.pill_bite_text),
-            model.bite, "builder_bite", R.drawable.ic_builder_bite)
-        pill(rv, PillIds(R.id.pill_bpot, R.id.pill_bpot_add, R.id.pill_bpot_undo, R.id.pill_bpot_icon, R.id.pill_bpot_text),
-            model.builderPotion, "builder_potion", R.drawable.ic_builder_potion)
-        pill(rv, PillIds(R.id.pill_rpot, R.id.pill_rpot_add, R.id.pill_rpot_undo, R.id.pill_rpot_icon, R.id.pill_rpot_text),
-            model.researchPotion, "research_potion", R.drawable.ic_research_potion)
-        pill(rv, PillIds(R.id.pill_ppot, R.id.pill_ppot_add, R.id.pill_ppot_undo, R.id.pill_ppot_icon, R.id.pill_ppot_text),
-            model.petPotion, "pet_potion", R.drawable.ic_pet_potion)
-        // One Study Soup button, next to the research potion; its window speeds up the lab and the pets.
-        pill(rv, PillIds(R.id.pill_lsoup, R.id.pill_lsoup_add, R.id.pill_lsoup_undo, R.id.pill_lsoup_icon, R.id.pill_lsoup_text),
-            model.studySoup, "study_soup", R.drawable.ic_study_soup)
+        val f = WidgetContent.full(model, t.kind, size, t.h, p.scale)
+        val summary = f.mode == LayoutMode.SUMMARY
+        val lines = f.lines && !summary
+        // No section lines: the title counts the builders instead ("Kuswa TH19 · 6/6 builders").
+        if (!lines && f.builders) rv.setTextViewText(R.id.who, title(model, p, Size.TITLE, builders = true))
+        fun show(@IdRes id: Int, on: Boolean) = rv.setViewVisibility(id, if (on) View.VISIBLE else View.GONE)
+        show(R.id.line_builders, f.builders && lines)
+        show(R.id.rows_builders, f.builders)
+        show(R.id.line_lab, f.lab && lines)
+        show(R.id.rows_lab, f.lab)
+        show(R.id.line_pets, f.pets && lines)
+        show(R.id.rows_pet, f.pets)
+        show(R.id.footer, f.footer)
 
-        val mode = layoutMode(options, model.allRows.size)
-        val compact = mode != LayoutMode.NORMAL
-        val nowMs = System.currentTimeMillis()
-        val elapsed = SystemClock.elapsedRealtime()
+        rv.setTextViewText(R.id.builders_label, buildersLabel(model, p))
+        for (id in intArrayOf(R.id.builders_label, R.id.lab_label, R.id.pets_label)) p.size(rv, id, Size.SECTION)
+        val pills = listOf(
+            Triple(PillIds(R.id.pill_bite, R.id.pill_bite_add, R.id.pill_bite_undo, R.id.pill_bite_icon, R.id.pill_bite_text), model.bite, "builder_bite" to R.drawable.ic_builder_bite),
+            Triple(PillIds(R.id.pill_bpot, R.id.pill_bpot_add, R.id.pill_bpot_undo, R.id.pill_bpot_icon, R.id.pill_bpot_text), model.builderPotion, "builder_potion" to R.drawable.ic_builder_potion),
+            Triple(PillIds(R.id.pill_rpot, R.id.pill_rpot_add, R.id.pill_rpot_undo, R.id.pill_rpot_icon, R.id.pill_rpot_text), model.researchPotion, "research_potion" to R.drawable.ic_research_potion),
+            Triple(PillIds(R.id.pill_ppot, R.id.pill_ppot_add, R.id.pill_ppot_undo, R.id.pill_ppot_icon, R.id.pill_ppot_text), model.petPotion, "pet_potion" to R.drawable.ic_pet_potion),
+            // One Study Soup button, next to the research potion; its window speeds up the lab and the pets.
+            Triple(PillIds(R.id.pill_lsoup, R.id.pill_lsoup_add, R.id.pill_lsoup_undo, R.id.pill_lsoup_icon, R.id.pill_lsoup_text), model.studySoup, "study_soup" to R.drawable.ic_study_soup),
+        )
+        for ((ids, pill, icon) in pills) {
+            show(ids.box, f.pills)
+            if (f.pills) pill(rv, ids, pill, icon.first, icon.second, p)
+        }
+
+        val rowSize = when (f.mode) {
+            LayoutMode.NORMAL -> RowSize.NORMAL
+            LayoutMode.DENSE -> RowSize.DENSE
+            else -> RowSize.COMPACT
+        }
         fun fill(@IdRes container: Int, rows: List<WidgetRow>) {
             rv.removeAllViews(container)
-            rows.take(MAX_BUILDER_ROWS).forEach { rv.addView(container, row(it, compact, liveCountdown, style, nowMs, elapsed)) }
+            rows.take(MAX_BUILDER_ROWS).forEach { rv.addView(container, row(settled(it, t.nowMs), rowSize, t)) }
         }
         // Very small widget (issue #1): one line per section, the next finish only; no section lines,
         // no footer, nothing to scroll.
-        val summary = mode == LayoutMode.SUMMARY
-        val sections = if (summary) View.GONE else View.VISIBLE
-        rv.setViewVisibility(R.id.line_builders, sections)
-        rv.setViewVisibility(R.id.line_lab, sections)
-        rv.setViewVisibility(R.id.line_pets, sections)
-        rv.setViewVisibility(R.id.footer, sections)
         if (summary) {
-            val (b, l, p) = model.summaryRows
-            fill(R.id.rows_builders, listOf(b))
-            fill(R.id.rows_lab, listOf(l))
-            fill(R.id.rows_pet, listOf(p))
+            val (b, l, pet) = model.summaryRows
+            if (f.builders) fill(R.id.rows_builders, listOf(b))
+            if (f.lab) fill(R.id.rows_lab, listOf(l))
+            if (f.pets) fill(R.id.rows_pet, listOf(pet))
         } else {
-            fill(R.id.rows_builders, model.builderRows)
-            fill(R.id.rows_lab, model.labRows)
-            fill(R.id.rows_pet, listOf(model.petRow))
+            if (f.builders) fill(R.id.rows_builders, model.builderRows.take(f.builderLimit))
+            if (f.lab) fill(R.id.rows_lab, model.labRows)
+            if (f.pets) fill(R.id.rows_pet, listOf(model.petRow))
         }
 
-        footer(rv, model.footerLeft)
+        footer(rv, model.footerLeft, p)
         rv.setTextViewText(R.id.foot_right, model.footerRight)
+        p.size(rv, R.id.foot_right, Size.FOOTER)
         return rv
     }
 
     /** Up to two footer lines (one per helper), each with an optional drawn ✓. */
-    private fun footer(rv: RemoteViews, lines: List<FooterPart>) {
+    private fun footer(rv: RemoteViews, lines: List<FooterPart>, p: Painter) {
         fun line(@IdRes text: Int, @IdRes check: Int, part: FooterPart?) {
             rv.setTextViewText(text, part?.text ?: "")
-            rv.setTextColor(text, when (part?.tone) {
-                FooterTone.IDLE -> COLOR_IDLE
-                FooterTone.ERROR -> COLOR_ERROR
-                else -> COLOR_SUB
+            p.color(rv, text, when (part?.tone) {
+                FooterTone.IDLE -> Role.IDLE
+                FooterTone.ERROR -> Role.ERROR
+                else -> Role.SUB
             })
+            p.size(rv, text, Size.FOOTER)
             rv.setViewVisibility(check, if (part?.check == true) View.VISIBLE else View.GONE)
         }
         line(R.id.foot_line1, R.id.foot_check1, lines.getOrNull(0))
@@ -129,31 +423,17 @@ class WidgetRenderer(private val context: Context) {
         rv.setViewVisibility(R.id.foot_row2, if (lines.size > 1) View.VISIBLE else View.GONE)
     }
 
-    private fun row(
-        model: WidgetRow,
-        compact: Boolean,
-        live: Boolean,
-        style: CountdownStyle,
-        nowMs: Long,
-        elapsed: Long,
-    ): RemoteViews {
-        // The model already marks a row done Finish.GRACE_SEC early. This also covers a model built a
-        // moment before this render, so a chronometer is never started at or past its finish.
-        val row = if (model.kind == RowKind.RUNNING && model.finishAt != null && Finish.isDone(model.finishAt, nowMs / 1000)) {
-            model.copy(kind = RowKind.COMPLETED, button = RowButton.NONE, remaining = 0, progress = 1f)
-        } else {
-            model
-        }
-        val v =RemoteViews(pkg, if (compact) R.layout.widget_row_compact else R.layout.widget_row)
-        val iconPx = ((if (compact) 20 else 24) * density).roundToInt()
+    private enum class RowSize { NORMAL, COMPACT, DENSE }
 
-        val icon = row.iconIds.firstNotNullOfOrNull { icons.bitmap(it.toString(), iconPx) }
-        if (icon != null) {
-            v.setImageViewBitmap(R.id.row_icon, icon)
-        } else {
-            // No icon file (e.g. a new TH19 item): a generic category icon, not initials (plan 1.1 §4).
-            v.setImageViewResource(R.id.row_icon, fallbackDrawable(row.fallbackIcon))
-        }
+    private fun row(row: WidgetRow, size: RowSize, t: Ctx): RemoteViews {
+        val p = t.p
+        val compact = size != RowSize.NORMAL
+        val v = RemoteViews(pkg, p.layout(when (size) {
+            RowSize.NORMAL -> Layout.ROW
+            RowSize.COMPACT -> Layout.ROW_COMPACT
+            RowSize.DENSE -> Layout.ROW_DENSE
+        }))
+        setIcon(v, R.id.row_icon, row.iconIds, row.fallbackIcon, ((when (size) { RowSize.NORMAL -> 24; RowSize.COMPACT -> 20; RowSize.DENSE -> 18 }) * density).roundToInt())
         v.setViewVisibility(R.id.row_icon, View.VISIBLE)
         v.setViewVisibility(R.id.row_initials, View.GONE)
 
@@ -165,6 +445,10 @@ class WidgetRenderer(private val context: Context) {
             }
         }
         v.setTextViewText(R.id.row_name, row.name)
+        p.size(v, R.id.row_name, if (compact) Size.NAME_COMPACT else Size.NAME)
+        p.size(v, R.id.row_level, if (compact) Size.LEVEL_COMPACT else Size.LEVEL)
+        p.size(v, R.id.row_chrono, if (compact) Size.TIME_COMPACT else Size.TIME)
+        p.size(v, R.id.row_text, if (compact) Size.TIME_COMPACT else Size.TIME)
         // Finished rows show just the name (e.g. "Inferno Tower   Completed ✓").
         val level = row.levelText?.takeIf { row.kind == RowKind.RUNNING }
         v.setViewVisibility(R.id.row_arrow, if (level != null && row.showArrow) View.VISIBLE else View.GONE)
@@ -175,21 +459,11 @@ class WidgetRenderer(private val context: Context) {
             RowKind.RUNNING -> {
                 v.setProgressBar(R.id.row_fill, 1000, (row.progress * 1000).roundToInt(), false)
                 icons.bitmap("clock", (12 * density).roundToInt())?.let { v.setImageViewBitmap(R.id.row_clock, it) }
-                // Ticking seconds only for "Time left"; finish times are static text (no seconds).
-                val ticking = live && style == CountdownStyle.TIME_LEFT
-                val segment = if (ticking) row.finishAt?.let { Countdown.segment(it, nowMs) } else null
-                if (segment != null) {
-                    v.setChronometer(R.id.row_chrono, elapsed + segment.chronometerMs, segment.format, true)
-                    v.setChronometerCountDown(R.id.row_chrono, true)
-                } else {
-                    v.setViewVisibility(R.id.row_chrono, View.GONE)
-                    v.setViewVisibility(R.id.row_text, View.VISIBLE)
-                    v.setTextViewText(R.id.row_text, row.statusText(style))
-                }
+                runningTime(v, row, t, narrow = false)
             }
             RowKind.COMPLETED, RowKind.IDLE -> {
                 v.setViewVisibility(R.id.row_fill, View.GONE)
-                v.setInt(R.id.row, "setBackgroundResource", R.drawable.row_done)
+                v.setInt(R.id.row, "setBackgroundResource", p.drawable(WidgetTokens.Drawable.ROW_DONE))
                 v.setViewVisibility(R.id.row_clock, View.GONE)
                 v.setViewVisibility(R.id.row_chrono, View.GONE)
                 v.setViewVisibility(R.id.row_text, View.VISIBLE)
@@ -207,7 +481,7 @@ class WidgetRenderer(private val context: Context) {
             RowButton.APPRENTICE, RowButton.LAB_ASSISTANT -> {
                 v.setInt(R.id.row_btn, "setBackgroundResource", R.drawable.btn_helper)
                 val name = if (row.button == RowButton.APPRENTICE) "apprentice" else "lab_assistant"
-                val badge = icons.bitmap(name, ((if (compact) 19 else 22) * density).roundToInt())
+                val badge = icons.bitmap(name, ((when (size) { RowSize.NORMAL -> 22; RowSize.COMPACT -> 19; RowSize.DENSE -> 17 }) * density).roundToInt())
                 if (badge != null) {
                     v.setImageViewBitmap(R.id.row_btn_icon, badge)
                     v.setViewVisibility(R.id.row_btn_icon, View.VISIBLE)
@@ -220,6 +494,12 @@ class WidgetRenderer(private val context: Context) {
             }
         }
         return v
+    }
+
+    /** The item's icon file, or a generic category icon when there is none (plan 1.1 §4). */
+    private fun setIcon(v: RemoteViews, @IdRes id: Int, iconIds: List<Int>, fallback: FallbackIcon, px: Int) {
+        val icon = iconIds.firstNotNullOfOrNull { icons.bitmap(it.toString(), px) }
+        if (icon != null) v.setImageViewBitmap(id, icon) else v.setImageViewResource(id, fallbackDrawable(fallback))
     }
 
     @DrawableRes
@@ -236,12 +516,14 @@ class WidgetRenderer(private val context: Context) {
         @param:IdRes val icon: Int, @param:IdRes val text: Int,
     )
 
-    private fun pill(rv: RemoteViews, ids: PillIds, pill: BoostPill, asset: String, @DrawableRes fallback: Int) {
+    private fun pill(rv: RemoteViews, ids: PillIds, pill: BoostPill, asset: String, @DrawableRes fallback: Int, p: Painter) {
         val bmp = icons.bitmap(asset, (14 * density).roundToInt())
         if (bmp != null) rv.setImageViewBitmap(ids.icon, bmp) else rv.setImageViewResource(ids.icon, fallback)
         rv.setTextViewText(ids.text, pill.text)
-        rv.setTextColor(ids.text, if (pill.active) COLOR_GOLD else COLOR_WHITE)
-        rv.setInt(ids.box, "setBackgroundResource", if (pill.active || pill.canUndo) R.drawable.pill_on else R.drawable.pill_off)
+        p.color(rv, ids.text, if (pill.active) Role.GOLD else Role.TEXT)
+        p.size(rv, ids.text, Size.PILL)
+        rv.setInt(ids.box, "setBackgroundResource",
+            p.drawable(if (pill.active || pill.canUndo) WidgetTokens.Drawable.PILL_ON else WidgetTokens.Drawable.PILL_OFF))
         rv.setOnClickPendingIntent(ids.add, tapIntent(WidgetActions.ADD_BOOST, pill.type.name))
         rv.setViewVisibility(ids.undo, if (pill.canUndo) View.VISIBLE else View.GONE)
         if (pill.canUndo) rv.setOnClickPendingIntent(ids.undo, tapIntent(WidgetActions.UNDO_BOOST, pill.type.name))
@@ -249,39 +531,59 @@ class WidgetRenderer(private val context: Context) {
 
     /**
      * Broadcast to [ClashWidgetReceiver] for a button tap, handled in the background (no activity, no popup).
-     * Every button gets its own PendingIntent: a distinct URI (action + argument) and a distinct request
-     * code, so no two buttons or rows can ever share or overwrite each other's intent (plan 1.1 §3.4).
+     * Every button gets its own PendingIntent: a distinct URI (action + argument + widget) and a distinct
+     * request code, so no two buttons or rows can ever share or overwrite each other's intent (plan 1.1 §3.4).
      */
     private fun tapIntent(action: String, arg: String): PendingIntent {
-        val uri = Uri.Builder().scheme("clashtimer").authority("tap").appendPath(action).appendPath(arg).build()
+        val uri = Uri.Builder().scheme("clashtimer").authority("tap").appendPath(action).appendPath(arg)
+            .appendPath(widgetId.toString()).build()
         val intent = Intent(context, ClashWidgetReceiver::class.java)
             .setAction(ClashWidgetReceiver.ACTION_TAP)
             .setData(uri)
         return PendingIntent.getBroadcast(
-            context, TapCodes.requestCode(action, arg), intent,
+            context, TapCodes.requestCode(action, arg, widgetId), intent,
             PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
         )
     }
 
-    /** Player name + small gold `TH18`. */
-    private fun title(model: WidgetModel): CharSequence {
+    /** Player name + small gold `TH18`, and a small `· auto` while the widget follows the last synced account. */
+    private fun title(model: WidgetModel, p: Painter, baseDp: Float, builders: Boolean = false): CharSequence {
         val sb = SpannableStringBuilder(model.playerName)
+        val ratio = baseDp / Size.TITLE
         model.townHall?.let { th ->
             val start = sb.length
             sb.append(" TH$th")
-            sb.setSpan(AbsoluteSizeSpan(12, true), start, sb.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
-            sb.setSpan(ForegroundColorSpan(COLOR_GOLD), start, sb.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+            sb.setSpan(AbsoluteSizeSpan((Size.TH * ratio * p.scale).roundToInt(), true), start, sb.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+            sb.setSpan(ForegroundColorSpan(p.spanColor(Role.GOLD)), start, sb.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+        }
+        if (model.following) {
+            val start = sb.length
+            sb.append(" · auto")
+            sb.setSpan(AbsoluteSizeSpan((Size.AUTO * ratio * p.scale).roundToInt(), true), start, sb.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+            sb.setSpan(ForegroundColorSpan(p.spanColor(Role.SUB)), start, sb.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+        }
+        if (builders) {
+            val start = sb.length
+            sb.append(" · ${model.buildersBusy}/${model.buildersTotal} builders")
+            sb.setSpan(AbsoluteSizeSpan((Size.TH * ratio * p.scale).roundToInt(), true), start, sb.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+            sb.setSpan(ForegroundColorSpan(p.spanColor(Role.SUB)), start, sb.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+            if (model.goblinWorking) {
+                val g = sb.length
+                sb.append(" + Goblin")
+                sb.setSpan(AbsoluteSizeSpan((Size.TH * ratio * p.scale).roundToInt(), true), g, sb.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+                sb.setSpan(ForegroundColorSpan(p.spanColor(Role.GOBLIN)), g, sb.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+            }
         }
         return sb
     }
 
     /** `BUILDERS 6/6` + green ` + Goblin`. */
-    private fun buildersLabel(model: WidgetModel): CharSequence {
+    private fun buildersLabel(model: WidgetModel, p: Painter): CharSequence {
         val sb = SpannableStringBuilder(model.buildersLabel)
         if (model.goblinWorking) {
             val start = sb.length
             sb.append(" + Goblin")
-            sb.setSpan(ForegroundColorSpan(COLOR_GOBLIN), start, sb.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+            sb.setSpan(ForegroundColorSpan(p.spanColor(Role.GOBLIN)), start, sb.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
         }
         return sb
     }
@@ -296,12 +598,9 @@ class WidgetRenderer(private val context: Context) {
     companion object {
         const val MAX_BUILDER_ROWS = 8
 
-        private const val COLOR_WHITE = 0xFFFFFFFF.toInt()
-        private const val COLOR_GOLD = 0xFFFFD24A.toInt()
-        private const val COLOR_GOBLIN = 0xFF6FD36A.toInt()
-        private const val COLOR_IDLE = 0xFFFFB35C.toInt()
-        private const val COLOR_SUB = 0xFFE9DCC8.toInt()
-        private const val COLOR_ERROR = 0xFFFF7A7A.toInt()
+        /** Narrow rows and 1×1 widgets show `1d 4h` instead of a ticking `1d 04:12:09` above this. */
+        const val SHORT_TIME_SEC = 10 * 3600L
+
         private const val COLOR_SYNC_TEXT = 0xFF5A3500.toInt()
 
         /**
@@ -316,6 +615,20 @@ class WidgetRenderer(private val context: Context) {
 
         fun reportedWidthDp(options: Bundle?): Int? =
             options?.getInt(AppWidgetManager.OPTION_APPWIDGET_MIN_WIDTH)?.takeIf { it > 0 }
+
+        /** Android 12+: every size the launcher may draw the widget at (portrait, landscape), at most 16. */
+        fun reportedSizes(options: Bundle?): List<SizeF> {
+            if (options == null || Build.VERSION.SDK_INT < Build.VERSION_CODES.S) return emptyList()
+            @Suppress("DEPRECATION")
+            val sizes = options.getParcelableArrayList<SizeF>(AppWidgetManager.OPTION_APPWIDGET_SIZES) ?: return emptyList()
+            return sizes.filter { it.width > 0 && it.height > 0 }.distinct().take(16)
+        }
+
+        /** The size class a widget of [kind] is drawn in (portrait). */
+        fun sizeClass(kind: WidgetKind, options: Bundle?): SizeClass = kind.sizeClass(
+            reportedWidthDp(options)?.toFloat() ?: kind.defaultWidthDp,
+            reportedHeightDp(options)?.toFloat() ?: kind.defaultHeightDp,
+        )
 
         /** Row size for a widget of the reported height (normal when the launcher doesn't say). */
         fun layoutMode(options: Bundle?, rows: Int): LayoutMode = WidgetLayout.mode(reportedHeightDp(options), rows)

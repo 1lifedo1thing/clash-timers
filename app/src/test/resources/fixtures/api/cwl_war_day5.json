@@ -1,0 +1,458 @@
+{
+ "state": "preparation",
+ "teamSize": 30,
+ "preparationStartTime": "20261205T210223.000Z",
+ "startTime": "20261206T210221.000Z",
+ "endTime": "20261207T210221.000Z",
+ "clan": {
+  "tag": "#C0001",
+  "name": "Clan 1",
+  "badgeUrls": {
+   "small": "https://api-assets.clashofclans.com/badges/70/Phrxy31wG91AMjULWTROgLCqFZMDTJiFVXq_KBmbSM0.png",
+   "large": "https://api-assets.clashofclans.com/badges/512/Phrxy31wG91AMjULWTROgLCqFZMDTJiFVXq_KBmbSM0.png",
+   "medium": "https://api-assets.clashofclans.com/badges/200/Phrxy31wG91AMjULWTROgLCqFZMDTJiFVXq_KBmbSM0.png"
+  },
+  "clanLevel": 26,
+  "attacks": 0,
+  "stars": 0,
+  "destructionPercentage": 0,
+  "members": [
+   {
+    "tag": "#P0246",
+    "name": "Player 246",
+    "townhallLevel": 18,
+    "mapPosition": 28,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0228",
+    "name": "Player 228",
+    "townhallLevel": 19,
+    "mapPosition": 14,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0229",
+    "name": "Player 229",
+    "townhallLevel": 19,
+    "mapPosition": 5,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0247",
+    "name": "Player 247",
+    "townhallLevel": 19,
+    "mapPosition": 19,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0238",
+    "name": "Player 238",
+    "townhallLevel": 19,
+    "mapPosition": 15,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0250",
+    "name": "Player 250",
+    "townhallLevel": 17,
+    "mapPosition": 47,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0249",
+    "name": "Player 249",
+    "townhallLevel": 19,
+    "mapPosition": 17,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0224",
+    "name": "Player 224",
+    "townhallLevel": 19,
+    "mapPosition": 16,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0222",
+    "name": "Player 222",
+    "townhallLevel": 19,
+    "mapPosition": 3,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0245",
+    "name": "Player 245",
+    "townhallLevel": 18,
+    "mapPosition": 38,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0226",
+    "name": "Player 226",
+    "townhallLevel": 19,
+    "mapPosition": 13,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0227",
+    "name": "Player 227",
+    "townhallLevel": 19,
+    "mapPosition": 10,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0231",
+    "name": "Player 231",
+    "townhallLevel": 19,
+    "mapPosition": 2,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0242",
+    "name": "Player 242",
+    "townhallLevel": 19,
+    "mapPosition": 32,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#TEST007",
+    "name": "Kuswa",
+    "townhallLevel": 19,
+    "mapPosition": 20,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0233",
+    "name": "Player 233",
+    "townhallLevel": 19,
+    "mapPosition": 8,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0234",
+    "name": "Player 234",
+    "townhallLevel": 18,
+    "mapPosition": 36,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0235",
+    "name": "Player 235",
+    "townhallLevel": 19,
+    "mapPosition": 11,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0240",
+    "name": "Player 240",
+    "townhallLevel": 19,
+    "mapPosition": 43,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0239",
+    "name": "Player 239",
+    "townhallLevel": 19,
+    "mapPosition": 24,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0221",
+    "name": "Player 221",
+    "townhallLevel": 19,
+    "mapPosition": 22,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0225",
+    "name": "Player 225",
+    "townhallLevel": 19,
+    "mapPosition": 1,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0236",
+    "name": "Player 236",
+    "townhallLevel": 19,
+    "mapPosition": 18,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0237",
+    "name": "Player 237",
+    "townhallLevel": 19,
+    "mapPosition": 7,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0257",
+    "name": "Player 257",
+    "townhallLevel": 19,
+    "mapPosition": 46,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0253",
+    "name": "Player 253",
+    "townhallLevel": 18,
+    "mapPosition": 41,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0230",
+    "name": "Player 230",
+    "townhallLevel": 19,
+    "mapPosition": 21,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0223",
+    "name": "Player 223",
+    "townhallLevel": 19,
+    "mapPosition": 26,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0243",
+    "name": "Player 243",
+    "townhallLevel": 18,
+    "mapPosition": 39,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0232",
+    "name": "Player 232",
+    "townhallLevel": 19,
+    "mapPosition": 6,
+    "opponentAttacks": 0
+   }
+  ]
+ },
+ "opponent": {
+  "tag": "#C0206",
+  "name": "Clan 206",
+  "badgeUrls": {
+   "small": "https://api-assets.clashofclans.com/badges/70/awUK61zxYqmZHT_5UA4n1f98rULFJLV3AIGvy674fa4.png",
+   "large": "https://api-assets.clashofclans.com/badges/512/awUK61zxYqmZHT_5UA4n1f98rULFJLV3AIGvy674fa4.png",
+   "medium": "https://api-assets.clashofclans.com/badges/200/awUK61zxYqmZHT_5UA4n1f98rULFJLV3AIGvy674fa4.png"
+  },
+  "clanLevel": 21,
+  "attacks": 0,
+  "stars": 0,
+  "destructionPercentage": 0,
+  "members": [
+   {
+    "tag": "#P0442",
+    "name": "Player 442",
+    "townhallLevel": 19,
+    "mapPosition": 24,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0463",
+    "name": "Player 463",
+    "townhallLevel": 19,
+    "mapPosition": 11,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0480",
+    "name": "Player 480",
+    "townhallLevel": 19,
+    "mapPosition": 7,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0469",
+    "name": "Player 469",
+    "townhallLevel": 19,
+    "mapPosition": 12,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0457",
+    "name": "Player 457",
+    "townhallLevel": 19,
+    "mapPosition": 33,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0473",
+    "name": "Player 473",
+    "townhallLevel": 19,
+    "mapPosition": 30,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0453",
+    "name": "Player 453",
+    "townhallLevel": 19,
+    "mapPosition": 18,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0471",
+    "name": "Player 471",
+    "townhallLevel": 19,
+    "mapPosition": 8,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0474",
+    "name": "Player 474",
+    "townhallLevel": 19,
+    "mapPosition": 15,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0483",
+    "name": "Player 483",
+    "townhallLevel": 19,
+    "mapPosition": 10,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0458",
+    "name": "Player 458",
+    "townhallLevel": 19,
+    "mapPosition": 20,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0443",
+    "name": "Player 443",
+    "townhallLevel": 19,
+    "mapPosition": 31,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0482",
+    "name": "Player 482",
+    "townhallLevel": 17,
+    "mapPosition": 48,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0481",
+    "name": "Player 481",
+    "townhallLevel": 19,
+    "mapPosition": 23,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0450",
+    "name": "Player 450",
+    "townhallLevel": 19,
+    "mapPosition": 32,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0455",
+    "name": "Player 455",
+    "townhallLevel": 19,
+    "mapPosition": 25,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0461",
+    "name": "Player 461",
+    "townhallLevel": 19,
+    "mapPosition": 17,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0470",
+    "name": "Player 470",
+    "townhallLevel": 19,
+    "mapPosition": 13,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0475",
+    "name": "Player 475",
+    "townhallLevel": 19,
+    "mapPosition": 27,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0448",
+    "name": "Player 448",
+    "townhallLevel": 19,
+    "mapPosition": 9,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0466",
+    "name": "Player 466",
+    "townhallLevel": 19,
+    "mapPosition": 19,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0479",
+    "name": "Player 479",
+    "townhallLevel": 19,
+    "mapPosition": 22,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0487",
+    "name": "Player 487",
+    "townhallLevel": 18,
+    "mapPosition": 35,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0454",
+    "name": "Player 454",
+    "townhallLevel": 19,
+    "mapPosition": 21,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0451",
+    "name": "Player 451",
+    "townhallLevel": 19,
+    "mapPosition": 26,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0485",
+    "name": "Player 485",
+    "townhallLevel": 19,
+    "mapPosition": 16,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0445",
+    "name": "Player 445",
+    "townhallLevel": 19,
+    "mapPosition": 1,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0472",
+    "name": "Player 472",
+    "townhallLevel": 19,
+    "mapPosition": 2,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0486",
+    "name": "Player 486",
+    "townhallLevel": 19,
+    "mapPosition": 6,
+    "opponentAttacks": 0
+   },
+   {
+    "tag": "#P0456",
+    "name": "Player 456",
+    "townhallLevel": 19,
+    "mapPosition": 29,
+    "opponentAttacks": 0
+   }
+  ]
+ },
+ "warStartTime": "20261206T210221.000Z"
+}

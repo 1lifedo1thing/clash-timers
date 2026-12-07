@@ -35,10 +35,14 @@ object ExportParser {
         val jobs = mutableListOf<Job>()
         val helperOnFinished = mutableSetOf<JobCategory>()
         val items = LinkedHashSet<ExportItem>()
+        val troopLevels = LinkedHashMap<Int, Int>()
 
         /** Adds a job if [obj] has a `timer`; a helper link on an item without one means the helper is idle. */
         fun visit(obj: JsonObject, category: JobCategory, source: JobSource, parentId: Int? = null, typeId: Int? = null) {
-            obj.int("data")?.let { items += ExportItem(source.itemKind, it, typeId ?: parentId) }
+            obj.int("data")?.let { id ->
+                items += ExportItem(source.itemKind, id, typeId ?: parentId)
+                if (source == JobSource.UNIT) obj.int("lvl")?.let { troopLevels[id] = it }
+            }
             val job = obj.toJob(category, source, parentId, typeId)
             if (job != null) jobs += job
             else if (obj.flag("helper_recurrent")) helperOnFinished += category
@@ -89,6 +93,8 @@ object ExportParser {
             VillageExport(
                 tag = tag,
                 timestamp = timestamp,
+                // Not in any export seen so far; used for a new account's name if a future export adds it.
+                playerName = (root["name"] as? JsonPrimitive)?.takeIf { it.isString }?.content?.trim()?.takeIf { it.isNotEmpty() },
                 townHallLevel = townHall,
                 builderHutCount = huts,
                 hasBobsHut = bobsHut,
@@ -99,6 +105,7 @@ object ExportParser {
                 labBoostRemaining = boostLeft("lab_boost"),
                 petBoostRemaining = boostLeft("pet_boost"),
                 items = items.toList(),
+                troopLevels = troopLevels,
             )
         )
     }

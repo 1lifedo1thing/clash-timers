@@ -18,14 +18,20 @@ import com.kuswa.clashtimer.core.FinishNotice
 /** "Builder free: Inferno Tower" / "Lab free" / "Pet house free". */
 object Notifier {
     const val CHANNEL_ID = "finished"
+    /** "War ends in 2h, 1 attack left" (1.2 part 5). */
+    const val WAR_CHANNEL_ID = "war"
     private const val CLASH_PACKAGE = "com.supercell.clashofclans"
 
     fun ensureChannel(context: Context) {
         val nm = context.getSystemService(NotificationManager::class.java) ?: return
-        if (nm.getNotificationChannel(CHANNEL_ID) != null) return
-        nm.createNotificationChannel(
+        if (nm.getNotificationChannel(CHANNEL_ID) == null) nm.createNotificationChannel(
             NotificationChannel(CHANNEL_ID, "Upgrade finished", NotificationManager.IMPORTANCE_HIGH).apply {
                 description = "A builder, the lab or the pet house became free, or a helper is ready"
+            },
+        )
+        if (nm.getNotificationChannel(WAR_CHANNEL_ID) == null) nm.createNotificationChannel(
+            NotificationChannel(WAR_CHANNEL_ID, "War reminder", NotificationManager.IMPORTANCE_HIGH).apply {
+                description = "Two hours before a war ends, if you still have attacks (needs your API key)"
             },
         )
     }
@@ -39,12 +45,12 @@ object Notifier {
     }
 
     /** Posts one notification per finished job; returns false if notifications are blocked. */
-    fun post(context: Context, notices: List<FinishNotice>): Boolean {
+    fun post(context: Context, notices: List<FinishNotice>, channel: String = CHANNEL_ID): Boolean {
         if (!allowed(context)) return false
         ensureChannel(context)
         val nm = NotificationManagerCompat.from(context)
         for (n in notices) {
-            val notification = NotificationCompat.Builder(context, CHANNEL_ID)
+            val notification = NotificationCompat.Builder(context, channel)
                 .setSmallIcon(R.drawable.ic_stat_timer)
                 .setContentTitle(n.title)
                 .setContentText(n.text)

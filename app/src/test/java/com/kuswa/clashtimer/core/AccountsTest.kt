@@ -101,17 +101,19 @@ class AccountsTest {
         assertEquals(migrated, Accounts.decode(migrated.encode()))
     }
 
-    @Test fun `notifications for every account, named by Town Hall when there are several`() {
-        val (ab, _) = sync(sync(Accounts(), textA).first, textB)
+    @Test fun `notifications for every account, named by account when there are several`() {
+        // 1.2: titles carry the account's name (automatic = tag until renamed or named online).
+        val (ab0, _) = sync(sync(Accounts(), textA).first, textB)
+        val ab = ab0.rename("#TEST005", "Main")
         // B is shown, A is in the background. At B's T0 + 3600 B's pet (T0 + 3593) and research (T0 + 3432) are done.
         val now = tB + 3600
         val (marked, notices) = AccountNotices.check(ab, settings, names, now)
-        assertTrue(notices.any { it.title == "Pet house free · TH16" && it.jobKey.startsWith("#TEST006/") })
+        assertTrue(notices.any { it.title == "Pet house free · #TEST006" && it.jobKey.startsWith("#TEST006/") })
         // Marked per account: the next check is quiet.
         assertTrue(AccountNotices.check(marked, settings, names, now + 5).second.isEmpty())
         // A (not shown) keeps counting: its Apprentice is ready at A's T0 + 71069 = B's T0 + 53938.
         val (_, later) = AccountNotices.check(marked, settings, names, tA + 71069)
-        assertTrue(later.any { it.title == "Builder's Apprentice is ready · TH19" && it.jobKey.startsWith("#TEST005/") })
+        assertTrue(later.any { it.title == "Builder's Apprentice is ready · Main" && it.jobKey.startsWith("#TEST005/") })
         // The wake-up alarm is the earliest over both accounts.
         val earliest = listOf(ab.byTag.getValue("#TEST005"), ab.byTag.getValue("#TEST006"))
             .mapNotNull { FinishNotices.alarmAt(it, settings, tB) }.min()

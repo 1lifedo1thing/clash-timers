@@ -19,27 +19,24 @@ import androidx.compose.ui.unit.dp
 import com.kuswa.clashtimer.core.AppSettings
 
 /**
- * Asks for the name shown on the widget header. The village export has no player name, so the app
- * asks on first launch; it can be changed later in Settings. Empty = "Chief".
- *
- * [onDone] gets the cleaned name ("" for Chief). Dismissing without saving also counts as
- * answered on first launch, so the prompt doesn't come back on every start.
+ * Renames one account (1.2: names are per account). Empty = automatic: the online name once the
+ * API has answered, else the tag ([automatic]). [onDone] gets the cleaned name ("" for automatic).
  */
 @Composable
-fun PlayerNameDialog(current: String?, firstLaunch: Boolean, onDone: (String) -> Unit, onDismiss: () -> Unit) {
+fun PlayerNameDialog(current: String?, automatic: String, onDone: (String) -> Unit, onDismiss: () -> Unit) {
     var text by remember { mutableStateOf(current.orEmpty()) }
     val save = { onDone(AppSettings.cleanName(text)) }
     AlertDialog(
         onDismissRequest = onDismiss,
-        title = { Text(if (firstLaunch) "Welcome, Chief!" else "Player name") },
+        title = { Text("Account name") },
         text = {
             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                Text("What name should the widget show? Leave it empty to use \"${AppSettings.DEFAULT_PLAYER_NAME}\".")
+                Text("Name on this account's widgets. Leave it empty to use \"$automatic\".")
                 OutlinedTextField(
                     value = text,
                     onValueChange = { text = it.take(AppSettings.MAX_PLAYER_NAME) },
                     singleLine = true,
-                    placeholder = { Text(AppSettings.DEFAULT_PLAYER_NAME) },
+                    placeholder = { Text(automatic) },
                     supportingText = {
                         Text("${text.length}/${AppSettings.MAX_PLAYER_NAME}", style = MaterialTheme.typography.bodySmall)
                     },
@@ -50,7 +47,7 @@ fun PlayerNameDialog(current: String?, firstLaunch: Boolean, onDone: (String) ->
         },
         confirmButton = { TextButton(onClick = save) { Text("Save") } },
         dismissButton = {
-            TextButton(onClick = onDismiss) { Text(if (firstLaunch) "Skip" else "Cancel") }
+            TextButton(onClick = onDismiss) { Text("Cancel") }
         },
     )
 }
